@@ -8087,18 +8087,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.collectivites-territoriales.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/collectivites-territoriales",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/collectivitesma",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CollectivitesTerritorialesMaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/collectivitesma",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CNEA",
