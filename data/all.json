@@ -5139,9 +5139,9 @@
     "group": "financing",
     "category": "consumer_finance",
     "parent": null,
-    "status": "listed",
+    "status": "activity_transferred",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "https://www.cetelem.ma",
       "verified": false
@@ -5153,7 +5153,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHBLSG",
@@ -5255,9 +5255,9 @@
     "group": "financing",
     "category": "consumer_finance",
     "parent": null,
-    "status": "listed",
+    "status": "dissolved",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "http://www.diac.ma",
       "verified": false
@@ -5483,9 +5483,9 @@
     "group": "financing",
     "category": "microfinance",
     "parent": null,
-    "status": "listed",
+    "status": "licence_withdrawn",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "https://www.inmaa.ma",
       "verified": false
@@ -5497,7 +5497,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "JAIDA",
@@ -5755,9 +5755,9 @@
     "group": "financing",
     "category": "consumer_finance",
     "parent": "SAHAM",
-    "status": "listed",
+    "status": "dissolved",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "https://www.sogefinancement.ma",
       "verified": false
@@ -5769,7 +5769,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SOGLSE",
@@ -5890,9 +5890,9 @@
     "group": "financing",
     "category": "consumer_finance",
     "parent": null,
-    "status": "listed",
+    "status": "activity_transferred",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "https://www.taslif.ma",
       "verified": false
@@ -5907,7 +5907,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "TAWADA",
