@@ -6072,9 +6072,9 @@
     "group": "insurance",
     "category": "insurance",
     "parent": null,
-    "status": "listed",
+    "status": "activity_transferred",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": null,
     "socials": {
       "linkedin": {
@@ -6086,7 +6086,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALLITM",
@@ -6097,7 +6097,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.allianz-trade.com/fr_MA/",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/allianz-trade-maroc",
@@ -6108,7 +6111,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ASKASS",
@@ -6119,18 +6122,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.askassurance.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ask-assurance-gras-savoye",
         "verified": false
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/askgsmaroc",
+        "verified": false
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATLASS",
@@ -6172,18 +6181,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.atlanticre.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/atlanticre",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AXAASS",
@@ -6236,7 +6248,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CATASS",
@@ -6275,9 +6287,9 @@
     "group": "insurance",
     "category": "insurance",
     "parent": null,
-    "status": "listed",
+    "status": "former",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": null,
     "socials": {
       "linkedin": {
@@ -6289,7 +6301,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "EPEASS",
@@ -6311,7 +6323,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAMDA",
@@ -6353,7 +6365,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mamda-mcma.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mamda-mcma",
@@ -6364,7 +6379,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MARASS",
@@ -6448,7 +6463,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "RMAROY",
