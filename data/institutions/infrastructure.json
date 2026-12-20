@@ -291,17 +291,20 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.valendir.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/valendirofficial",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   }
 ]

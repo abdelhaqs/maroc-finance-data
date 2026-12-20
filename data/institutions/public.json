@@ -70,18 +70,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.apdn.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-pour-la-promotion-et-le-d%C3%A9veloppement-du-nord-du-royaume-du-maroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGEDEV",
@@ -178,18 +181,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.amci.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-marocaine-de-coop%C3%A9ration-internationale",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AMMPS",
@@ -316,18 +322,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.anp.org.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-nationale-des-ports-maroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGENNS",
@@ -772,18 +781,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.ccm.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/centrecinematographiquemarocain",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "REGINV",
@@ -1003,18 +1015,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.cnrst.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cnrst",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "COLTER",
@@ -1216,18 +1231,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.csefrs.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/csefrs",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "COUCON",
@@ -1504,18 +1522,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.inh.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/institut-national-d-hygi%C3%A8ne",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INSNAT",
@@ -1546,18 +1567,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.pasteur.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/institut-pasteur-du-maroc-ipm",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INSMED",
@@ -1858,18 +1882,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.sante.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/msps_gov_ma",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MTNRA",
@@ -2023,18 +2050,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://mtaess.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ministere-tourisme-artisanat-ess",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINTRA",
@@ -2613,18 +2643,18 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.tgr.gov.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/tgrmaroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   }
 ]

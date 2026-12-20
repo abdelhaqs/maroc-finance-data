@@ -1739,9 +1739,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/afdal",
-        "verified": false,
-        "last_post": "2026-05",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": {
@@ -1751,7 +1749,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AFRKRD",
@@ -1847,18 +1845,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.aliexpert.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/aliexpert",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALIF",
@@ -2078,14 +2079,12 @@
     "monitor": "high",
     "website": {
       "url": "https://www.cashlessma.com",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cashless-ma",
-        "verified": false,
-        "last_post": "2026-11",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": {
@@ -2098,7 +2097,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHARI",
@@ -2213,16 +2212,14 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cypherleak",
-        "verified": false,
-        "last_post": "2026-05",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DARATM",
@@ -2450,9 +2447,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/dinoinsure",
-        "verified": false,
-        "last_post": "2026-07",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -2462,7 +2457,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DIRDEV",
@@ -3374,16 +3369,14 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/loyapay",
-        "verified": false,
-        "last_post": "2026-04",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAELLY",
@@ -3617,9 +3610,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/nickel-ma",
-        "verified": false,
-        "last_post": "2026-12-15",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -3629,7 +3620,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "NOMMO",
@@ -3781,9 +3772,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/paylik",
-        "verified": false,
-        "last_post": "2026-04",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -3793,7 +3782,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PAYMA",
@@ -3831,10 +3820,8 @@
     },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/paytic-connect",
-        "verified": false,
-        "last_post": "2026-12-15",
-        "last_post_checked": "2026-12-17"
+        "url": "https://www.linkedin.com/company/paytic",
+        "verified": true
       },
       "x": {
         "url": "https://x.com/PayTicConnect",
@@ -3844,7 +3831,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PTS",
@@ -4099,17 +4086,15 @@
     },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/spotter-morocco",
-        "verified": false,
-        "last_post": "no posts",
-        "last_post_checked": "2026-12-17"
+        "url": "https://www.linkedin.com/company/spotter-africa",
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SURLY",
@@ -6301,11 +6286,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.epega.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/epega-assurances",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -6850,18 +6838,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.valendir.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/valendirofficial",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ACAPS",
@@ -6937,18 +6928,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.apdn.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-pour-la-promotion-et-le-d%C3%A9veloppement-du-nord-du-royaume-du-maroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGEDEV",
@@ -7050,18 +7044,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.amci.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-marocaine-de-coop%C3%A9ration-internationale",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AMMPS",
@@ -7194,18 +7191,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.anp.org.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-nationale-des-ports-maroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGENNS",
@@ -7668,18 +7668,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.ccm.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/centrecinematographiquemarocain",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "REGINV",
@@ -7909,18 +7912,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.cnrst.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cnrst",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "COLTER",
@@ -8131,18 +8137,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.csefrs.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/csefrs",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "COUCON",
@@ -8430,18 +8439,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.inh.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/institut-national-d-hygi%C3%A8ne",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INSNAT",
@@ -8474,18 +8486,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.pasteur.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/institut-pasteur-du-maroc-ipm",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INSMED",
@@ -8799,18 +8814,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.sante.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/msps_gov_ma",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MTNRA",
@@ -8970,18 +8988,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://mtaess.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ministere-tourisme-artisanat-ess",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINTRA",
@@ -9585,19 +9606,19 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.tgr.gov.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/tgrmaroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "APEP",
