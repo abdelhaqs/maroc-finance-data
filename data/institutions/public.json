@@ -1,0 +1,2372 @@
+[
+  {
+    "code": "ACAPS",
+    "name": "ACAPS (Autorité de Contrôle des Assurances et de la Prévoyance Sociale)",
+    "category": "regulator",
+    "parent": null,
+    "status": "listed",
+    "activity": "Autorité des assurances (cellule Innovation & Insurtech)",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.acaps.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/acaps-officiel",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/ACAPS_officiel",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/acapsetvous",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/acaps_et_vous/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ADD",
+    "name": "Agence de Développement du Digital",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": "Déploiement du digital",
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.add.gov.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-de-developpement-du-digital",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/ADD_MAROC",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ADDMorocco",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGEPRO",
+    "name": "Agence de Développement du Nord",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-pour-la-promotion-et-le-d%C3%A9veloppement-du-nord-du-royaume-du-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGEDEV",
+    "name": "Agence de Développement Social",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-de-d%C3%A9veloppement-social",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGEBAS",
+    "name": "Agence du Bassin Hydraulique du Loukkos",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/abhloukkos",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGEPAR",
+    "name": "Agence du Partenariat pour le Progrès",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-du-partenariat-pour-le-progres",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGENMA",
+    "name": "Agence Marocaine Antidopage",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-marocaine-antidopage",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/agence-antidopage-marocaine"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGENMC",
+    "name": "Agence Marocaine de Coopération Internationale",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-marocaine-de-coop%C3%A9ration-internationale",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AMMPS",
+    "name": "Agence Marocaine du Médicament",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-marocaine-du-m%C3%A9dicaments-et-des-produits-de-sant%C3%A9-ammps",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGEMAR",
+    "name": "Agence Marocaine du Sang",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/amsd-gov-ma",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AMEE",
+    "name": "Agence Marocaine pour l’Efficacité Énergétique",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ameeofficiel",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ANLCA",
+    "name": "Agence Nationale de Lutte contre l'Analphabétisme",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-nationale-de-lutte-contre-l-analphab%C3%A9tisme",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGENNE",
+    "name": "Agence Nationale des Eaux et Forêts",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/anef-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGENNP",
+    "name": "Agence Nationale des Ports",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-nationale-des-ports-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGENNS",
+    "name": "Agence Nationale du Soutien Social",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/anssmaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGENAT",
+    "name": "Agence pour le Développement de l'Aquaculture",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/andamaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGEURB",
+    "name": "Agence Urbaine d'Essaouira",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-urbaine-d%27essaouira",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGUTET",
+    "name": "Agence Urbaine de Tétouan",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-urbaine-de-t%C3%A9touan-aut",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AMDIE",
+    "name": "AMDIE",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/amdie-agency",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/amdie"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AMSSNU",
+    "name": "AMSSNuR - Sûreté nucléaire",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/amssnur",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ANRE",
+    "name": "ANRE - Régulation de l'électricité",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/anre-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AGENNR",
+    "name": "ANRUR - Rénovation urbaine",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/anrur",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ARETTA",
+    "name": "AREP Tanger-Tétouan-Al Hoceima",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agence-r%C3%A9gionale-d-ex%C3%A9cution-des-projets",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AMMC",
+    "name": "Autorité Marocaine du Marché des Capitaux",
+    "category": "regulator",
+    "parent": null,
+    "status": "listed",
+    "activity": "Autorité du marché des capitaux",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.ammc.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ammc",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/AMMC_News",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ammcnews",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BAM",
+    "name": "Bank Al-Maghrib",
+    "category": "central_bank",
+    "parent": null,
+    "status": "listed",
+    "activity": "Banque centrale, régulateur des paiements",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.bkam.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bank-al-maghrib",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/BankAlMaghrib",
+        "verified": false
+      },
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "POSTE",
+    "name": "Barid Al-Maghrib (Poste Maroc)",
+    "category": "postal_operator",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.poste.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/groupe-poste-maroc",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/gbaridalmaghrib",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/GroupeBaridAlMaghrib",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/baridalmaghrib.officiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CMR",
+    "name": "Caisse Marocaine des Retraites",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cmrmaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CAISNS",
+    "name": "Caisse Nationale de Sécurité Sociale",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cnssmaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CASBAI",
+    "name": "Casablanca Baia",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/casabaiasdl",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CASISK",
+    "name": "Casablanca Iskane et Equipements",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/casablanca-iskane-et-equipements",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CENANT",
+    "name": "Centre Antipoison et de Pharmacovigilance",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/centre-antipoison-et-de-pharmacovigilance-du-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CENCIN",
+    "name": "Centre Cinématographique Marocain",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/centrecinematographiquemarocain",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "REGINV",
+    "name": "Centre Régional d'Investissement Rabat-Salé-Kénitra",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/crirsk",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CHAAGR",
+    "name": "Chambre d'Agriculture Tanger-Tétouan-Al Hoceima",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cartth",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CCISCS",
+    "name": "Chambre de Commerce Casablanca-Settat",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cciscs",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CCISRS",
+    "name": "Chambre de Commerce Rabat-Salé-Kénitra",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ccis-rsk",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CCISTT",
+    "name": "Chambre de Commerce Tanger-Tétouan-Al Hoceima",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ccis-tta",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CHUMOH",
+    "name": "CHU Mohammed VI Marrakech",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/chumohammedvi",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CNDP",
+    "name": "CNDP - Protection des données",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cndp",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CAINAT",
+    "name": "CNOPS",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cnops",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "RCAR",
+    "name": "CNRA - RCAR",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cnra-rcar",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CNRST",
+    "name": "CNRST",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cnrst",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "COLTER",
+    "name": "Collectivités Territoriales",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/collectivites-territoriales",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CNEA",
+    "name": "Comité national de l'environnement des affaires",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cnea1",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CSMD",
+    "name": "Commission Spéciale sur le Modèle de Développement",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/csmd-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "COMFES",
+    "name": "Commune de Fès",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/si%C3%A8ge-de-la-commune-de-f%C3%A8s",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CCME",
+    "name": "Conseil de la communauté marocaine à l'étranger",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/conseil-de-la-communaut%C3%A9-marocaine-%C3%A0-l-%C3%A9tranger",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/conseil-de-la-communaut%C3%A9-marocaine-%C3%A0-l-%C3%A9tranger-ccme"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CONSRT",
+    "name": "Conseil de la Région Tanger-Tétouan-Al Hoceima",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/conseil-r%C3%A9gional-tanger-t%C3%A9touan-al-hoceima",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ECOSOC",
+    "name": "Conseil Economique, Social et Environnemental",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cesemaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CONREG",
+    "name": "Conseil régional de Rabat-Salé-Kénitra",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/regionrsk",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CONSUP",
+    "name": "Conseil Supérieur de l'Education",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/csefrs",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "COUCON",
+    "name": "Cour Constitutionnelle",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cour-constitutionnelle",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CRICAS",
+    "name": "CRI Casablanca-Settat",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cricasablancasettat",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CRIFES",
+    "name": "CRI Fès-Meknès",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/centre-r%C3%A9gional-d-investissement-f%C3%A8s-mekn%C3%A8s",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CRIMAR",
+    "name": "CRI Marrakech-Safi",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/crimarrakechsafi",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CRITTA",
+    "name": "CRI Tanger-Tétouan-Al Hoceima",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/critta",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ENA",
+    "name": "Ecole Nationale de l'Administration",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ensadminmaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SOLFUN",
+    "name": "Fonds de Solidarité contre les Evénements Catastrophiques",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/fonds-de-solidarit%C3%A9-contre-les-ev%C3%A9nements-catastrophiques",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "FEDCHA",
+    "name": "Fédération des Chambres de Commerce",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/fcmcis",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "GROAL",
+    "name": "Groupe Al Omrane",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/groupe-al-omrane",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "HAUTCP",
+    "name": "Haut Commissariat au Plan",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/hcp-maroc",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/haut-commissariat-au-plan"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "INSTNH",
+    "name": "Institut National d'Hygiène",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/institut-national-d-hygi%C3%A8ne",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "INSNAT",
+    "name": "Institut National des Conditions de Vie au Travail",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/institut-national-des-conditions-de-vie-au-travail",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "INSPAS",
+    "name": "Institut Pasteur du Maroc",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/institut-pasteur-du-maroc-ipm",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "INSMED",
+    "name": "Institution du Médiateur du Royaume",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/imediateurmaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "IRCMAR",
+    "name": "IRCAM",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ircammaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MAIART",
+    "name": "Maison de l'Artisan",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/maison-de-l-artisan-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MARPME",
+    "name": "Maroc PME",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/marocpme",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MARPRO",
+    "name": "MarocPME Pro",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/marocpmepro",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MILCHA",
+    "name": "Millennium Challenge Account-Morocco",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mca-morocco",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MICEPP",
+    "name": "Ministry of Investment, Convergence and Evaluation of Public Policies",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/micepp",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MENPFP",
+    "name": "Ministère de l'Education nationale",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/menpfpqgov",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/ministry-of-education-morocco"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINEQU",
+    "name": "Ministère de l'Equipement, de l'Eau et des Forêts",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ministere-equipement-eau",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINII",
+    "name": "Ministère de l'Intérieur",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/minist%C3%A8re-de-lint%C3%A9rieur",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/minist-re-de-l%27int-rieur-maroc"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MEF",
+    "name": "Ministère de l'Économie et des Finances (DTFE)",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": "Point de contact fintech",
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.finances.gov.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/financesmaroc",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/financesmaroc",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/financesmaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/financesmaroc/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINJUS",
+    "name": "Ministère de la Justice",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/justice.gov.ma",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINSAN",
+    "name": "Ministère de la Santé et de la Protection Sociale",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/msps_gov_ma",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MTNRA",
+    "name": "Ministère de la Transition Numérique et de la Réforme de l'Administration",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": "Transformation digitale",
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.mmsp.gov.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/reformeadministration",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/Ministere_TNRA",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/Reformeadministration",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ministere_tnra/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINIET",
+    "name": "Ministère de la Transition énergétique et du Développement durable",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mtedd",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/memdd"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINLEM",
+    "name": "Ministère de l’Emploi",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/miepeec",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINLIN",
+    "name": "Ministère de l’Industrie et du Commerce",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/miicen",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/ministry-of-industry-investment-trade-and-digital-economy-morocco"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINHAB",
+    "name": "Ministère des Habous et des Affaires Islamiques",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/minist%C3%A8re-des-habous-et-des-affaires-islamiques-royaume-du-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINTOU",
+    "name": "Ministère du Tourisme, de l'Artisanat et de l'ESS",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ministere-tourisme-artisanat-ess",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MINTRA",
+    "name": "Ministère du Transport et de la Logistique",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/minist%C3%A8re-du-transport-et-de-la-logistique",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MORNOW",
+    "name": "Morocco Now",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/morocconow",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "NARSA",
+    "name": "NARSA - Sécurité routière",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/narsa-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "OBSNAT",
+    "name": "Observatoire National du Développement Humain",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ondh",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ORVSIT",
+    "name": "Observatoire Régional de Veille (ORVSIT-TTA)",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/orvsit-tta",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "OFFDEV",
+    "name": "Office du Développement de la Coopération",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/odco-officiel",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "OFFNAT",
+    "name": "Office National du Conseil Agricole",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/onca2024",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "OFPPT",
+    "name": "OFPPT",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ofpptpageofficielle",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "OFPTET",
+    "name": "OFPPT Tétouan",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ofppttetoaun",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "OMPIC",
+    "name": "OMPIC",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ompic",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ONEBRA",
+    "name": "ONEE - Branche Eau",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/onep",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ONEE",
+    "name": "ONEE - Programme National d'Assainissement Liquide",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/onee-pna",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ONSSA",
+    "name": "ONSSA",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/onssamorocco",
+        "verified": false,
+        "other_pages": [
+          "https://www.linkedin.com/company/onssamaroc"
+        ]
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "PARCHA",
+    "name": "Parlement - Chambre des Représentants",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/parlement-chambre-des-repr%C3%A9sentants-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "PORTAN",
+    "name": "Port de Tanger Ville",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/tangier-city-port-management-company",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SECETA",
+    "name": "Pêche maritime (ministère délégué)",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/secr%C3%A9tariat-d-etat-charg%C3%A9-de-la-p%C3%AAche-maritime-mpm",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "RABPAR",
+    "name": "Rabat Parking SA",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/rabat-parking-sa",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "RABREG",
+    "name": "Rabat Région Aménagements",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/rabat-region-amenagements",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "RADEEM",
+    "name": "RADEEMA",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/la-radeema",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SETTAT",
+    "name": "Région Casablanca-Settat",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/r%C3%A9gion-casablanca-settat",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "REGRAB",
+    "name": "Région Rabat-Salé-Kénitra",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/r%C3%A9gion-rabat-sal%C3%A9-kenitra-%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%B3%D9%84%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SONARG",
+    "name": "SONARGES",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/sonarges",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SRMMAR",
+    "name": "SRM Marrakech-Safi",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/srmmarrakech-safi",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "TMSA",
+    "name": "TMSA - Tanger Med",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/tmsa",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "TGR",
+    "name": "Trésorerie Générale du Royaume",
+    "category": "public_body",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.tgr.gov.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/tgrmaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  }
+]

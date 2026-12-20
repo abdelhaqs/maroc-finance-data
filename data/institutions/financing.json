@@ -1,0 +1,1277 @@
+[
+  {
+    "code": "AMANA",
+    "name": "Al Amana Microfinance",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.alamana.org.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/alamana-microfinance-maroc",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/AlamanaMaroc",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/AlAmanamicrofinanceMaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/alamana_microfinance/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "KARAMA",
+    "name": "Al Karama",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/fondation-al-karama",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Alkarama.microfinance",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AMOS",
+    "name": "AMOS (Association Oued Serou)",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "AMSSF",
+    "name": "AMSSF",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/AMSSF-100066992568984",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "ASLAKH",
+    "name": "Assalaf Al Akhdar",
+    "category": "consumer_finance",
+    "parent": "CAM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "AIMC",
+    "name": "Association Ismailia de Micro-Crédit",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "ATIL",
+    "name": "Atil Microcrédit",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "ATDMN",
+    "name": "Attadamoune Micro-Finance",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/Association-attadamoune-micro-finance-100069892610750",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "ATWFQ",
+    "name": "Attawfiq Micro-Finance (ex Fondation BP)",
+    "category": "microfinance",
+    "parent": "BCP",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.groupebcp.com/en/Pages/attawfiq-micro-finance.aspx",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/AttawfiqOfficiel",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/attawfiqmicrofinance/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "ATTFAC",
+    "name": "Attijari Factoring Maroc",
+    "category": "factoring",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.attijarifactoring.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "AXACR",
+    "name": "AXA Crédit (ex Acred)",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/stellantissalaf",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BABRZQ",
+    "name": "Bab Rizq Jameel",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.babrizqjameel.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/BabRizqJameelMaroc",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "BMCICC",
+    "name": "BMCI Crédit Conso",
+    "category": "consumer_finance",
+    "parent": "BMCI",
+    "status": "merged_into_parent",
+    "activity": null,
+    "monitor": "off",
+    "website": {
+      "url": "https://www.bmci.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "BMCILS",
+    "name": "BMCI Leasing",
+    "category": "leasing",
+    "parent": "BMCI",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.bmci.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "CDG",
+    "name": "Caisse de Dépôt et de Gestion",
+    "category": "public_financial_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.cdg.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cdgmaroc",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/GroupeCDG",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/www.cdg.ma",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CAMLSG",
+    "name": "CAM Leasing",
+    "category": "leasing",
+    "parent": "CAM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "CDGINV",
+    "name": "CDG Invest",
+    "category": "public_financial_institution",
+    "parent": "CDG",
+    "status": "listed",
+    "activity": "Investissement dans les startups (212Founders)",
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.cdginvest.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cdg-invest",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/CdgInvest",
+        "verified": false
+      },
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CETLM",
+    "name": "Cetelem Maroc",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.cetelem.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "CHBLSG",
+    "name": "Chaabi Leasing",
+    "category": "leasing",
+    "parent": "BCP",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "CDMLSG",
+    "name": "Crédit du Maroc Leasing et Factoring",
+    "category": "leasing",
+    "parent": "CDM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "DARDMN",
+    "name": "Dar Ad-Damane",
+    "category": "financing_company",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.daraddamane.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dar-ad-damane",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "DRSLF",
+    "name": "Dar Salaf",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dar-salaf",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/darsalaf",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/darsalaf/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "DIAC",
+    "name": "Diac Salaf",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "http://www.diac.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/diac-salaf-s-a-",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "EQDOM",
+    "name": "Eqdom",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.eqdom.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/eqdom",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/EQDOM.OFFICIEL",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/eqdom_maroc/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "FINCRD",
+    "name": "Finacred",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "FINEA",
+    "name": "Finéa (ex CMM)",
+    "category": "public_financial_institution",
+    "parent": "CDG",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.finea.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/finea-groupe-cdg",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Finea.CDG",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "FNACC",
+    "name": "FNAC (société de crédit)",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "former",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "ARDI",
+    "name": "Fondation Ardi",
+    "category": "microfinance",
+    "parent": "CAM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.ardi.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ardi-microfinance",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/Fondation-Ardi-100063718763355",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ardimicrofinance/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ARWAJ",
+    "name": "Fondation Arrawaj",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.arrawaj.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/fondation-arrawaj",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/La-fondation-arrawaj-100083451850735",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/fondationarrawaj/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "FMCN",
+    "name": "Fondation Micro-Crédit du Nord",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "FMVI",
+    "name": "Fonds Mohammed VI pour l'Investissement",
+    "category": "public_financial_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": "Catalyseur de l'investissement productif",
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.fm6i.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/fonds-mohammed-vi-pour-l-investissement",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "INMAA",
+    "name": "Inmaa",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.inmaa.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "JAIDA",
+    "name": "Jaïda",
+    "category": "financing_company",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.jaida.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/fonds-jaida",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/jaida.maroc1",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MGRBL",
+    "name": "Maghrebail",
+    "category": "leasing",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.maghrebail.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/maghrebail",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Maghrebail",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/maghrebail/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MARFAC",
+    "name": "Maroc Factoring",
+    "category": "factoring",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/maroc-factoring-sa",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MARLSG",
+    "name": "Maroc Leasing",
+    "category": "leasing",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.marocleasing.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/maroc-leasing",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "RCIFM",
+    "name": "RCI Finance Maroc",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "SAFAC",
+    "name": "Safacred (CAM Leasing)",
+    "category": "consumer_finance",
+    "parent": "CAM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "SALAF",
+    "name": "Salaf",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "SALMST",
+    "name": "Salaf Al Moustakbal",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "licence_withdrawn",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "SALFIN",
+    "name": "Salafin",
+    "category": "consumer_finance",
+    "parent": "BOA",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.salafin.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/salafin-sa-groupe-bmce-bank",
+        "verified": true
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/SalafinMaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/salafin.officiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SOFAC",
+    "name": "Sofac Crédit",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.sofac.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/sofac-sa",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/SofacMaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/sofac.officiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SOGFIN",
+    "name": "Sogefinancement",
+    "category": "consumer_finance",
+    "parent": "SAHAM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.sogefinancement.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "SOGLSE",
+    "name": "Sogelease Maroc (Saham Leasing)",
+    "category": "leasing",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.sogelease.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "SONAC",
+    "name": "Sonac",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/societe-nordafricaine-de-credit-sonac",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SOREC",
+    "name": "Sorec Crédit",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.sorec.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "TMWFEL",
+    "name": "Tamwil El Fellah",
+    "category": "financing_company",
+    "parent": "CAM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "TMWLC",
+    "name": "Tamwilcom (ex CCG)",
+    "category": "public_financial_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": "Garantie et financement des startups",
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.tamwilcom.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/tamwilcom-maroc",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/tamwilcom_maroc",
+        "verified": false
+      },
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "TASLIF",
+    "name": "Taslif",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.taslif.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/taslif",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "TAWADA",
+    "name": "Tawada",
+    "category": "microfinance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "VIVAL",
+    "name": "Vivalis (ex Assalaf Chaabi)",
+    "category": "consumer_finance",
+    "parent": "BCP",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.vivalis.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/vivalis-salaf---groupe-banque-populaire",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/salafvivalis",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/vivalis_salaf/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "WAFIMM",
+    "name": "Wafa Immobilier (Attijari Immobilier)",
+    "category": "financing_company",
+    "parent": "AWB",
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.wafaimmobilier.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/wafa-immobilier-officiel",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Wafaimmobiliermaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wafaimmobilier.officiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "WAFBL",
+    "name": "Wafabail",
+    "category": "leasing",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.wafabail.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/wafa-bail",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/Wafabail-61578488752957",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wafabailofficiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "WAFSLF",
+    "name": "Wafasalaf",
+    "category": "consumer_finance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.wafasalaf.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/wafasalaf",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/Wafasalaf",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/wafasalaf",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wafasalaf/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ZAKOUR",
+    "name": "Zakoura (microcrédit)",
+    "category": "microfinance",
+    "parent": null,
+    "status": "activity_transferred",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  }
+]

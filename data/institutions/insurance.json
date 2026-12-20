@@ -1,0 +1,422 @@
+[
+  {
+    "code": "AFMGRO",
+    "name": "AFMA Group",
+    "category": "insurance_broker",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/afmagroup",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AFRFIR",
+    "name": "Africa First Assist",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/saham-assistance",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ALLMAR",
+    "name": "Allianz Maroc",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/allianz-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ALLITM",
+    "name": "Allianz Trade au Maroc",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/allianz-trade-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ASKASS",
+    "name": "ASK Assurance",
+    "category": "insurance_broker",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ask-assurance-gras-savoye",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ATLASS",
+    "name": "AtlantaSanad Assurance",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/atlantasanad",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ATLRE",
+    "name": "Atlantic Re",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/atlanticre",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "AXAASS",
+    "name": "AXA Assurance Maroc",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/axa-assurance-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BABFES",
+    "name": "Bab Fes Assurances",
+    "category": "insurance_broker",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bab-fes-assurances",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CATASS",
+    "name": "CAT Assurance et Réassurance",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/catassuranceetreassurance",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CNISAA",
+    "name": "CNIA Saada Assurance",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cnia-saada-assurance",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "EPEASS",
+    "name": "Epega Assurances",
+    "category": "insurance_broker",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/epega-assurances",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MAMDA",
+    "name": "MAMDA",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mamda",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MAMMCM",
+    "name": "MAMDA-MCMA",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mamda-mcma",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MARASS",
+    "name": "Maroc Assistance Internationale",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/maroc-assistanceinternationale",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MCMA",
+    "name": "MCMA",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mcma",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "PHEASS",
+    "name": "Phénix Assurances",
+    "category": "insurance_broker",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/phenixassurances",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "RMAROY",
+    "name": "RMA - Royale Marocaine d'Assurance",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/rma-assurance",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SANMAR",
+    "name": "SanlamAllianz Maroc",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/sanlammaroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "WAFASS",
+    "name": "Wafa Assurance",
+    "category": "insurance",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/wafa-assurance",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  }
+]

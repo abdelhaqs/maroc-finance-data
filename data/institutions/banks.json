@@ -1,0 +1,884 @@
+[
+  {
+    "code": "AKHDAR",
+    "name": "Al Akhdar Bank",
+    "category": "participatory_bank",
+    "parent": "CAM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.alakhdarbank.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/al-akhdar-bank",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/alakhdarbanque",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/al_akhdar_bank/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ABB",
+    "name": "Al Barid Bank",
+    "category": "bank",
+    "parent": "POSTE",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.albaridbank.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/al-barid-bank",
+        "verified": true
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/albaridbankofficiel",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/albaridbank.officiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ARAB",
+    "name": "Arab Bank Maroc",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.arabbank.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "ARREDA",
+    "name": "Arreda",
+    "category": "participatory_window",
+    "parent": "CDM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.arreda.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/ArredaBank",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "AIB",
+    "name": "Attijari International Bank",
+    "category": "offshore_bank",
+    "parent": "AWB",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://attijariwafabank.com/en/brands-and-Moroccan-subsidiaries/attijari-international-bank",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "AWB",
+    "name": "Attijariwafa bank",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.attijariwafabank.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/attijariwafa-bank",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/AttijariwafaB",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/AttijariwafabankGroupe",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/attijariwafabank.officiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ATTBAN",
+    "name": "Attijariwafa bank CIB",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/attijari-cib",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SABAD",
+    "name": "Banco Sabadell (succursale Casablanca)",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://negociointernacional.bancsabadell.com/en/country/morocco/",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "ALAMAL",
+    "name": "Bank Al Amal",
+    "category": "bank",
+    "parent": "BCP",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.groupebcp.com/en/Pages/bank-al-amal.aspx",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "YOUSR",
+    "name": "Bank Al Yousr",
+    "category": "participatory_bank",
+    "parent": "BCP",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.bankalyousr.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bank-al-yousr-recrutement",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/AlYousrBank",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/bank_al_yousr/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ASSAFA",
+    "name": "Bank Assafa",
+    "category": "participatory_bank",
+    "parent": "AWB",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.bankassafa.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bank-assafa",
+        "verified": true
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/BankAssafaOfficielle",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/bank_assafa/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BOA",
+    "name": "Bank of Africa (ex BMCE Bank)",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.bankofafrica.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bank-of-africa-bmce-group",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/Bank_OfAfrica",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/BMCEBankOfAfrica",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/bank_of_africa/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BCP",
+    "name": "Banque Centrale Populaire (Groupe BCP)",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.groupebcp.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bcp-bank",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/BP_Maroc",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/PopulaireEtDigitale",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/banque_populaire_officiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BANPOP",
+    "name": "Banque Populaire du Maroc (Groupe)",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/banque-populaire-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BCPSS",
+    "name": "BCP Securities Services (ex Mediafinance)",
+    "category": "bank",
+    "parent": "BCP",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://bcp2s.com",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mediafinance",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BMCEK",
+    "name": "BMCE Capital",
+    "category": "investment_bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.bmcecapital.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bmce-capital",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/bmcecapitalBOA",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "BMCI",
+    "name": "BMCI",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.bmci.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bmciofficiel",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/BMCI_BNPP",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/bmcigroupebnpparibas",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/bmciofficiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "NAJMAH",
+    "name": "BMCI Najmah",
+    "category": "participatory_window",
+    "parent": "BMCI",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.bmci.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "BMCIOF",
+    "name": "BMCI Offshore",
+    "category": "offshore_bank",
+    "parent": "BMCI",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.bmci.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "BTI",
+    "name": "BTI Bank",
+    "category": "participatory_bank",
+    "parent": "BOA",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.btibank.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/bankalkaram",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CAIXA",
+    "name": "CaixaBank (succursale Maroc)",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.caixabank.es/empresa/internacional/si/marruecos_en.html",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "CDGK",
+    "name": "CDG Capital",
+    "category": "bank",
+    "parent": "CDG",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.cdgcapital.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cdg-capital",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/CDGCapital_News",
+        "verified": false
+      },
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CFG",
+    "name": "CFG Bank",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.cfgbank.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cfg-bank",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/CFG_Bank",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CFGBank",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/cfg_bank/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CIBO",
+    "name": "Chaabi International Bank Offshore",
+    "category": "offshore_bank",
+    "parent": "BCP",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.groupebcp.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/chaabi-international-bank-offshore",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CIH",
+    "name": "CIH Bank",
+    "category": "bank",
+    "parent": "CDG",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.cihbank.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cihbank",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/cihbank",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/cihbank",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/cihbankma/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CITI",
+    "name": "Citibank Maghreb",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.citigroup.com/global/about-us/global-presence/morocco",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "CAM",
+    "name": "Crédit Agricole du Maroc",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.creditagricole.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/credit-agricole-du-maroc",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/Credit_Agri_mar",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CreditAgricoleduMaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/creditagricolemaroc/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CDM",
+    "name": "Crédit du Maroc",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.creditdumaroc.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/credit-du-maroc",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/creditdumaroc",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/creditdumaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/credit_du_maroc/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "DAMANE",
+    "name": "Dar Al Amane",
+    "category": "participatory_window",
+    "parent": "SAHAM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.daralamane.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dar-al-amane",
+        "verified": false
+      },
+      "x": {
+        "url": "https://x.com/DarAlAmane",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/DarAlAmane.ma",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/daralamane.ma/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "FEC",
+    "name": "Fonds d'Équipement Communal",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.fec.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-09"
+  },
+  {
+    "code": "SAHAM",
+    "name": "Saham Bank (ex Société Générale Maroc)",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.sahambank.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/saham-bank-officiel",
+        "verified": true
+      },
+      "x": {
+        "url": "https://x.com/saham_bank",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/sahambankofficiel",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/sahambankofficiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "UMNIA",
+    "name": "Umnia Bank",
+    "category": "participatory_bank",
+    "parent": "CIH",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.umniabank.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/umniabank",
+        "verified": false
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/UmniaBank",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/umnia_bank/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "UMB",
+    "name": "Union Marocaine de Banques",
+    "category": "bank",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/union-marocaine-de-banques-s-a-",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  }
+]

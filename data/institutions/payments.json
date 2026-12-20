@@ -1,0 +1,636 @@
+[
+  {
+    "code": "FILAHI",
+    "name": "Al Filahi Cash",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ATTPAY",
+    "name": "Attijari Payment",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/attijaripayment",
+        "verified": false,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "BARCSH",
+    "name": "Barid Cash",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.baridcash.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/baridcashofficiel",
+        "verified": true,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/baridcashofficiel",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/baridcashofficiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CSHPLS",
+    "name": "Cash Plus",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.cashplus.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cash-plus",
+        "verified": false,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/CashPlusMaroc",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/Cashplusmaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/cashplusmaroc/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CDMPAY",
+    "name": "CdM Pay",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "CHBCSH",
+    "name": "Chaabi Cash",
+    "category": "payment_brand",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/chaabi-cash",
+        "verified": false,
+        "last_post": "2026-12-03",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CHBPAY",
+    "name": "Chaabi Payment",
+    "category": "payment_brand",
+    "parent": "MTT",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/chaabi-payment",
+        "verified": false,
+        "last_post": "2026-12-12",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CHARIM",
+    "name": "Chari Money",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/chari-pay",
+        "verified": false,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DMNCSH",
+    "name": "Damane Cash",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.damanecash.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/damane-cash",
+        "verified": false,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/DamanecashOfficiel",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/damanecash_bmcegroup/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DMNPAY",
+    "name": "Damane Payment",
+    "category": "payment_brand",
+    "parent": "DMNCSH",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "DIGIFI",
+    "name": "Digifi",
+    "category": "payment_institution",
+    "parent": "BMCI",
+    "status": "dissolved",
+    "activity": null,
+    "monitor": "off",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "ESPCAS",
+    "name": "Espace Cash",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/espace-cash",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "INWIM",
+    "name": "inwi money",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.inwimoney.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "LANAC",
+    "name": "Lana Cash",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/lana-cash",
+        "verified": false,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MTT",
+    "name": "M2T (Maroc Traitement de Transactions)",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.m2t.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/maroc-traitement-de-transactions",
+        "verified": true,
+        "last_post": "2026-12-03",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MAYCSH",
+    "name": "May Cash",
+    "category": "payment_brand",
+    "parent": "MAYMNA",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MAYMNA",
+    "name": "Maymouna Services Financiers",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/maymouna-services-financiers",
+        "verified": false,
+        "last_post": "2026-12-12",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/maymounafinance",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MTCSH",
+    "name": "MT Cash",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mtcash-morocco",
+        "verified": false,
+        "last_post": "2026-11-19",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "NAPS",
+    "name": "NAPS",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.naps.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/naps-maroc-officiel",
+        "verified": false,
+        "last_post": "2026-12-03",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/napsmaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/naps.maroc/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "NAPSPR",
+    "name": "Naps Pro",
+    "category": "payment_brand",
+    "parent": "NAPS",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ORANGE",
+    "name": "Orange Money",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.orangemoney.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-11-21"
+  },
+  {
+    "code": "PAYTEN",
+    "name": "Pay10",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/pay10-maroc",
+        "verified": false,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "SAHAMP",
+    "name": "Saham Paiements",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/saham-paiements",
+        "verified": false,
+        "last_post": "2026-06",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "TSHLT",
+    "name": "Tasshilat",
+    "category": "payment_brand",
+    "parent": "MTT",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "TRFEXP",
+    "name": "Transfert Express",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "VPS",
+    "name": "Vantage Payment Systems (Payzone)",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/vantage-payment-systems",
+        "verified": false,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "WAFCSH",
+    "name": "Wafacash",
+    "category": "payment_institution",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://www.wafacash.com",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/wafacash",
+        "verified": false,
+        "last_post": "2026-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/WafacashMaroc",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/WafacashMaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wafacash_officiel/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  }
+]

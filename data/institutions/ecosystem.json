@@ -1,0 +1,52 @@
+[
+  {
+    "code": "APEP",
+    "name": "APEP (Association Professionnelle des Etablissements de Paiement)",
+    "category": "ecosystem",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "normal",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/apep.ma",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MFC",
+    "name": "Morocco Fintech Center",
+    "category": "ecosystem",
+    "parent": null,
+    "status": "listed",
+    "activity": "Catalyseur de l'écosystème fintech",
+    "monitor": "normal",
+    "website": {
+      "url": "https://www.mfc.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/morocco-fintech-center",
+        "verified": false,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/moroccofintechcenter/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  }
+]

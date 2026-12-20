@@ -1,0 +1,2871 @@
+[
+  {
+    "code": "9OR3A",
+    "name": "9or3a Cash",
+    "category": "fintech",
+    "segment": "savings",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/9or3a-cash",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ACAL",
+    "name": "ACAL Solutions",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Automatisation du paiement en libre-service",
+    "monitor": "high",
+    "website": {
+      "url": "https://acal.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/acal-solutions",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/acalsolutions",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "AFDAL",
+    "name": "AFDAL",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": "Simulation et pré-attribution de crédit habitat (white label)",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.afdal.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/afdal",
+        "verified": false,
+        "last_post": "2026-05",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/MeilleurCredit.ma",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "AFRKRD",
+    "name": "AFRIKARD Maroc",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/afrikardmaroc",
+        "verified": false,
+        "last_post": "2026-12-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "AGROCF",
+    "name": "AgroConform",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/agroconform",
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "AKKAN",
+    "name": "Akkan Crowdfunding",
+    "category": "crowdfunding",
+    "segment": "crowdfunding",
+    "parent": null,
+    "status": "listed",
+    "activity": "Financement collaboratif (don / prêt)",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.akkan.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/akkan-crowdfunding",
+        "verified": false,
+        "last_post": "2026-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/akkan.crowdfunding",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/akkan.ma",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ALIEXP",
+    "name": "ALIEXPERT",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/aliexpert",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ALIF",
+    "name": "Alif Invest (Alif Crowd)",
+    "category": "fintech",
+    "segment": "crowdfunding",
+    "parent": null,
+    "status": "listed",
+    "activity": "Financement collaboratif PME",
+    "monitor": "high",
+    "website": {
+      "url": "https://alifcrowd.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/alifcrowd",
+        "verified": true,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/alifcrowd",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/alifcrowd",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/alifcrowd/",
+        "verified": true
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ALYA",
+    "name": "Alya (Alya Pay)",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": "Paiement fractionné 2/3/4x sans frais",
+    "monitor": "high",
+    "website": {
+      "url": "https://alyapay.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/alyapay",
+        "verified": true,
+        "last_post": "2026-12-03",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/Alya-Pay-61578693584761/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/alya.pay/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ARCHN",
+    "name": "ARchain",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/archain-trusttech",
+        "verified": false,
+        "last_post": "2026-12-13",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ARKEO",
+    "name": "Arkeo Partners",
+    "category": "fintech",
+    "segment": "investment",
+    "parent": null,
+    "status": "listed",
+    "activity": "Plateforme de financement sur titres / pensions livrées",
+    "monitor": "high",
+    "website": {
+      "url": "https://arkeopartners.com",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/arkeopartners",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "BABAA",
+    "name": "Babaa",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/babaa-maroc",
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "BREEDJ",
+    "name": "Breedj",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/breedj",
+        "verified": false,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CSHCLK",
+    "name": "CashClick",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Tiers de confiance e-commerce / réseaux sociaux",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.cashclick.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cashclick-ma",
+        "verified": true,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/cashclick.ma",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/cashclick.ma/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CSHLSS",
+    "name": "Cashless MA",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Billetterie, contrôle d'accès, paiement cashless événementiel",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.cashlessma.com",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cashless-ma",
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/profile.php?id=61559768834380",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/cashlessma/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CHARI",
+    "name": "Chari",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Super-app commerçants, compte de paiement, BaaS",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.chari.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/gochari",
+        "verified": true,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/ChariMaroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/charimaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/chari.maroc/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CORAIL",
+    "name": "CorailBusiness",
+    "category": "fintech",
+    "segment": "business_tools",
+    "parent": null,
+    "status": "listed",
+    "activity": "Intelligence décisionnelle retail/finance (IA)",
+    "monitor": "high",
+    "website": {
+      "url": "https://business.corail.co.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/corail",
+        "verified": true,
+        "last_post": "2026-06",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/getCorail",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://instagram.com/corail",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CRTZN",
+    "name": "CourtiZen",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "SaaS pour intermédiaires d'assurance (programme Émergence ACAPS)",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/courtizen-ma",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "CYPHER",
+    "name": "Cypherleak",
+    "category": "fintech",
+    "segment": "regtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Notation et surveillance du risque cyber",
+    "monitor": "high",
+    "website": {
+      "url": "https://cypherleak.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/cypherleak",
+        "verified": false,
+        "last_post": "2026-05",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DARATM",
+    "name": "Dar Attamwil",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": "Courtage en financement participatif",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dar-attamwil",
+        "verified": false,
+        "last_post": "2026-04",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/Dar-Attamwil-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-100057570934359",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/darattamwil",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DARET",
+    "name": "Daret",
+    "category": "fintech",
+    "segment": "savings",
+    "parent": null,
+    "status": "listed",
+    "activity": "Tontine digitale",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/daretapp",
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DASHY",
+    "name": "Dashy",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Vente et paiement via WhatsApp",
+    "monitor": "high",
+    "website": {
+      "url": "https://dashypay.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dashypay",
+        "verified": true,
+        "last_post": "2026-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/Dashypay1",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/profile.php?id=61590146800050",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/dashypay/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DEALKH",
+    "name": "Dealkhir",
+    "category": "fintech",
+    "segment": "crowdfunding",
+    "parent": null,
+    "status": "listed",
+    "activity": "Infrastructure de dons intégrés",
+    "monitor": "high",
+    "website": {
+      "url": "https://dealkhir.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dealkhir",
+        "verified": true,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://web.facebook.com/Dealkhir/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/dealkhir.ma/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DETROI",
+    "name": "Detroit Funding",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/detroit-funding",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DEVIZ",
+    "name": "Deviz",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/deviz-app",
+        "verified": false,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DIGASR",
+    "name": "DigiAssur",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Intermédiation d'assurance en ligne",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.digiassur.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/digiassur",
+        "verified": true,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/digiassur.ma/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/digiassur.ma/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DINO",
+    "name": "Dino",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Courtier en assurance IA vocal (darija)",
+    "monitor": "high",
+    "website": {
+      "url": "https://dino.insure",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dinoinsure",
+        "verified": false,
+        "last_post": "2026-07",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/dinoassure",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DIRDEV",
+    "name": "Direct Devise",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/direct-devise",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "DOKAN",
+    "name": "DOKAN",
+    "category": "fintech",
+    "segment": "commerce",
+    "parent": null,
+    "status": "listed",
+    "activity": "Plateforme B2B2C commerce alimentaire de proximité",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dokanma",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/DokanMaroc",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "DONE",
+    "name": "Done.ma",
+    "category": "fintech",
+    "segment": "commerce",
+    "parent": null,
+    "status": "listed",
+    "activity": "Super-app de services du quotidien",
+    "monitor": "high",
+    "website": {
+      "url": "https://done.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/donedotma",
+        "verified": true,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/donedotma/",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://facebook.com/donedotma/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/donedotma/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ECOFIN",
+    "name": "EcoFinance Analytics",
+    "category": "fintech",
+    "segment": "investment",
+    "parent": null,
+    "status": "listed",
+    "activity": "EcoINVEST + EcoTALKS",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.ecofinanceanalytics.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ecofinance-analytics-ma",
+        "verified": true,
+        "last_post": "2026-08",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/ecofinanceanalytics/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "EGLE",
+    "name": "Egle Invest",
+    "category": "fintech",
+    "segment": "investment",
+    "parent": null,
+    "status": "listed",
+    "activity": "Micro-investissement en bourse dès 30 MAD",
+    "monitor": "high",
+    "website": {
+      "url": "https://egle-invest.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/egle-invest",
+        "verified": true,
+        "last_post": "2026-11-19",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Egle.invest",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/egle_invest/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "EPROG",
+    "name": "eProgram",
+    "category": "fintech",
+    "segment": "loyalty_benefits",
+    "parent": null,
+    "status": "listed",
+    "activity": "Avantages sociaux des collaborateurs",
+    "monitor": "high",
+    "website": {
+      "url": "https://eprogram.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/eprogram4perks",
+        "verified": false,
+        "last_post": "2026-04",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/eprogram.morocco",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/eprogram_ma/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ESTALY",
+    "name": "Estaly",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Assurance embarquée retail / e-commerce",
+    "monitor": "high",
+    "website": {
+      "url": "https://estaly.co",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/estaly",
+        "verified": true,
+        "last_post": "2026-06",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://twitter.com/join_estaly",
+        "verified": true
+      },
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/estaly.co/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "FANTAS",
+    "name": "Fantastic",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/fantastic.app",
+        "verified": false,
+        "last_post": "2026-12-14",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "FAYZP",
+    "name": "FAYZPAY",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/fayzpay",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "FINAMN",
+    "name": "Finamina",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/finamina",
+        "verified": false,
+        "last_post": "2026-11-26",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "FINTHR",
+    "name": "FinThread AI",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/finthread",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "FUTSGT",
+    "name": "FutureSight",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/futuresight-ma",
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "GTS",
+    "name": "Global Transactions Solutions (GTS)",
+    "category": "fintech",
+    "segment": "banking_software",
+    "parent": null,
+    "status": "listed",
+    "activity": "SaaS de maîtrise des flux et de réconciliation",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.gtx-solutions.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/trainvestment",
+        "verified": true,
+        "last_post": "2026-09",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/GTS20182018",
+        "verified": true
+      },
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "GUPPY",
+    "name": "Guppy",
+    "category": "fintech",
+    "segment": "banking_software",
+    "parent": null,
+    "status": "listed",
+    "activity": "IA agentique pour la modernisation bancaire",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.guppy-ai.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/aiguppy",
+        "verified": true,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "GWALA",
+    "name": "Gwala",
+    "category": "fintech",
+    "segment": "loyalty_benefits",
+    "parent": null,
+    "status": "listed",
+    "activity": "Salaire à la demande",
+    "monitor": "high",
+    "website": {
+      "url": "https://gwala.co",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/gwalaco",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/gwala_co",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "HPTAUX",
+    "name": "HappyTaux",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/happytaux",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "HSABTI",
+    "name": "Hsabati",
+    "category": "fintech",
+    "segment": "business_tools",
+    "parent": null,
+    "status": "listed",
+    "activity": "Gestion et financement de PME/TPE",
+    "monitor": "high",
+    "website": {
+      "url": "https://hsabati.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/hsabati",
+        "verified": true,
+        "last_post": "2026-06",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://twitter.com/hsabati_maroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/hsabati",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/hsabati_maroc/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "INDATA",
+    "name": "INDATACORE",
+    "category": "fintech",
+    "segment": "regtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "eKYC (Sky ID), conformité documentaire IA",
+    "monitor": "high",
+    "website": {
+      "url": "https://indatacore.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/indatacore",
+        "verified": true,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Indatacore",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/indatacore/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "INEO",
+    "name": "INEO",
+    "category": "fintech",
+    "segment": "business_tools",
+    "parent": null,
+    "status": "listed",
+    "activity": "Assistant IA administratif pour PME",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.ineo.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ineo-app",
+        "verified": true,
+        "last_post": "2026-12-12",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/profile.php?id=100076477209235",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ineo_app/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "INYAD",
+    "name": "inyad",
+    "category": "fintech",
+    "segment": "commerce",
+    "parent": null,
+    "status": "listed",
+    "activity": "Gestion et paiements pour commerçants",
+    "monitor": "high",
+    "website": {
+      "url": "https://inyad.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/inyad",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/inyad.inc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/inyad_morocco",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "JORO",
+    "name": "Joro Cash",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Wallet et réseau d'agents commerçants",
+    "monitor": "high",
+    "website": {
+      "url": "https://joro.cash",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/Joro-Cash-61573850802680",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/jorocash_officiel",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "KAYROS",
+    "name": "Kayros",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "SaaS de parcours de souscription",
+    "monitor": "high",
+    "website": {
+      "url": "https://kayros.tech",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/kayrosinsurtech",
+        "verified": true,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "KENZUP",
+    "name": "Kenz’up",
+    "category": "fintech",
+    "segment": "loyalty_benefits",
+    "parent": null,
+    "status": "listed",
+    "activity": "Fidélisation, cashback, wallet (Kenz'up M-Pay)",
+    "monitor": "high",
+    "website": {
+      "url": "https://kenzup.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/kenz-up",
+        "verified": true,
+        "last_post": "2026-12-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Kenzupofficiel/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/kenzup.officiel",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "KIWI",
+    "name": "Kiwi Collecte",
+    "category": "crowdfunding",
+    "segment": "crowdfunding",
+    "parent": null,
+    "status": "listed",
+    "activity": "Crowdfunding par don (agréé BAM)",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.kiwicollecte.ma/fr",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/kiwi-collecte",
+        "verified": true,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/profile.php?id=100088435016613",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/kiwi_collecte",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "KWCRWD",
+    "name": "KiwiCrowd (49KOENING)",
+    "category": "crowdfunding",
+    "segment": "crowdfunding",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "KLAIM",
+    "name": "Klaim.ai",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Réclamations et paiements santé",
+    "monitor": "high",
+    "website": {
+      "url": "https://klaim.ai",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/klaim-ai",
+        "verified": true,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/AiKlaim",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://facebook.com/profile.php?id=100063848329885",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://instagram.com/klaim.ai/",
+        "verified": true
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "KONTA",
+    "name": "KONTA",
+    "category": "fintech",
+    "segment": "business_tools",
+    "parent": null,
+    "status": "listed",
+    "activity": "Digitalisation de la facturation (SaaS)",
+    "monitor": "high",
+    "website": {
+      "url": "https://getkonta.tech",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/kontatech",
+        "verified": true,
+        "last_post": "2026-12-12",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/kontatech",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/konta.tech/",
+        "verified": true
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "LINKA",
+    "name": "Linka (PROCIA)",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/wprocia",
+        "verified": false,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "LOTUS",
+    "name": "Lotus Capital",
+    "category": "fintech",
+    "segment": "investment",
+    "parent": null,
+    "status": "listed",
+    "activity": "Trading discrétionnaire et quantitatif",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/lotus-capital-gestion",
+        "verified": false,
+        "last_post": "2026-12-03",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "LOWTEK",
+    "name": "Low-tech Farm",
+    "category": "fintech",
+    "segment": "investment",
+    "parent": null,
+    "status": "listed",
+    "activity": "Obligations durables indexées sur des fermes",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "LOYAP",
+    "name": "loyaPay",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Caisse, passerelle de paiement, wallet, TPE",
+    "monitor": "high",
+    "website": {
+      "url": "https://loyapay.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/loyapay",
+        "verified": false,
+        "last_post": "2026-04",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MAELLY",
+    "name": "Maelly",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MANAGO",
+    "name": "Manageo",
+    "category": "fintech",
+    "segment": "business_tools",
+    "parent": null,
+    "status": "listed",
+    "activity": "Gestion cloud pour TPME",
+    "monitor": "high",
+    "website": {
+      "url": "https://manageo.io",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/manageoio",
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/manageo_ma",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/manageo.io",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/manageo.io",
+        "verified": true
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MAZMA",
+    "name": "Mazma",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Agrégation et distribution de services digitaux",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.mazma.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mazma",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Mazma.Maroc",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MEDCLC",
+    "name": "MEDICLIC",
+    "category": "fintech",
+    "segment": "other",
+    "parent": null,
+    "status": "listed",
+    "activity": "Santé numérique, parcours de soins",
+    "monitor": "high",
+    "website": {
+      "url": "https://mediclic.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mediclicpro",
+        "verified": false,
+        "last_post": "2026-09",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/mediclic.ma",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/mediclic.maroc/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MO7SB",
+    "name": "Mo7asib",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "MOASHR",
+    "name": "MOASHEER.MA",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/moasheer-ma-li",
+        "verified": false,
+        "last_post": "2026-12-12",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "MYLEG",
+    "name": "MyLegal",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/mylegal-maroc",
+        "verified": false,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "NFCRTL",
+    "name": "NFC Retail",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/nfc-retail",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "NICKEL",
+    "name": "Nickel",
+    "category": "fintech",
+    "segment": "business_tools",
+    "parent": null,
+    "status": "listed",
+    "activity": "Gestion des dépenses, compte pro, cartes corporate",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.nickel.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/nickel-ma",
+        "verified": false,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/nickel.ma",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "NOMMO",
+    "name": "Nommo",
+    "category": "fintech",
+    "segment": "investment",
+    "parent": null,
+    "status": "listed",
+    "activity": "Plateforme d'investissement en Bourse de Casablanca",
+    "monitor": "high",
+    "website": {
+      "url": "https://nommo.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/nommo1",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/nommo.ma/",
+        "verified": true
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ORA",
+    "name": "ORA Technologies",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Wallet ORA Cash, Kooul (livraison), Cathedis",
+    "monitor": "high",
+    "website": {
+      "url": "https://ora.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ora-technologies-sas",
+        "verified": false,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/oratechnologiesma",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ora.technologies",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ORCHED",
+    "name": "Orchedia",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ORKI",
+    "name": "ORKI",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/orki-money",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-19"
+  },
+  {
+    "code": "PAYCOV",
+    "name": "Paycov",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Paiements instantanés QR/NFC, cartes",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/paycov",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "PAYLIK",
+    "name": "PayLik",
+    "category": "fintech",
+    "segment": "loyalty_benefits",
+    "parent": null,
+    "status": "listed",
+    "activity": "Salaire à la demande, avantages RH",
+    "monitor": "high",
+    "website": {
+      "url": "https://paylik.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/paylik",
+        "verified": false,
+        "last_post": "2026-04",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/paylik.ma",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "PAYMA",
+    "name": "Payma",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "PAYTIC",
+    "name": "PayTic",
+    "category": "fintech",
+    "segment": "banking_software",
+    "parent": null,
+    "status": "listed",
+    "activity": "Automatisation monétique (réconciliation, chargebacks)",
+    "monitor": "high",
+    "website": {
+      "url": "https://paytic.ai",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/paytic-connect",
+        "verified": false,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/PayTicConnect",
+        "verified": false
+      },
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "PTS",
+    "name": "Premium Technology and Services (PTS)",
+    "category": "fintech",
+    "segment": "banking_software",
+    "parent": null,
+    "status": "listed",
+    "activity": "Solutions monétiques pour banques et établissements de paiement",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.premium-tech.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/ptsmaroc",
+        "verified": true,
+        "last_post": "2026-12-14",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "RAPID",
+    "name": "Rapid Intelligence",
+    "category": "fintech",
+    "segment": "investment",
+    "parent": null,
+    "status": "listed",
+    "activity": "Trading quantitatif IA (Rapid Intelligence Fund)",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SADAD",
+    "name": "SADAD",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SAHLF",
+    "name": "Sahl Financial",
+    "category": "fintech",
+    "segment": "banking_software",
+    "parent": null,
+    "status": "listed",
+    "activity": "Infrastructure d'open banking",
+    "monitor": "high",
+    "website": {
+      "url": "https://sahlfinancial.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/sahl-financial",
+        "verified": true,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "SAWTPY",
+    "name": "Sawt Pay (Dyadeo)",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/dyadeomaroc",
+        "verified": false,
+        "last_post": "2026-12-03",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "SKLSM",
+    "name": "Skills & Smart",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Modernisation de l'assurance (IA, IoT)",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.skillsnsmartassurtech.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/skills-and-smart",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Skillsandsmart",
+        "verified": false
+      },
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "SKLSMA",
+    "name": "Skills & Smart Assurtech Maroc",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": "SKLSM",
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/skills-smart-assurtech-maroc",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-19"
+  },
+  {
+    "code": "SOLYA",
+    "name": "Solya",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/solyafintech",
+        "verified": false,
+        "last_post": "2026-06",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "SOWIT",
+    "name": "SOWIT",
+    "category": "fintech",
+    "segment": "other",
+    "parent": null,
+    "status": "listed",
+    "activity": "Agritech : IoT, satellite, IA pour agriculteurs",
+    "monitor": "high",
+    "website": {
+      "url": "https://sowit.co",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/sowit",
+        "verified": true,
+        "last_post": "2026-12-03",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/sowit_",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://web.facebook.com/sowitcompany/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/sowit_fr/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "SPOTR",
+    "name": "Spotter",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": "BNPL pour salariés",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.spotter.ma",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/spotter-morocco",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "SURLY",
+    "name": "SURELIYA.MA",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/sureliya-ma",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "SYGMA",
+    "name": "SYGMA.AI",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Gestion des sinistres auto par IA",
+    "monitor": "high",
+    "website": {
+      "url": "https://sygma.ai",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/sygma-ai",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "TALATY",
+    "name": "Talaty",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": "Scoring IA crédit PME",
+    "monitor": "high",
+    "website": {
+      "url": "https://talatypay.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/talaty",
+        "verified": true,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "TESSEL",
+    "name": "tesselate Group",
+    "category": "fintech",
+    "segment": "banking_software",
+    "parent": null,
+    "status": "listed",
+    "activity": "IA agentique corporate & trade finance",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.tesselategroup.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/tesselategroup",
+        "verified": true,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "TOOKZ",
+    "name": "Tookeez",
+    "category": "fintech",
+    "segment": "loyalty_benefits",
+    "parent": null,
+    "status": "listed",
+    "activity": "Agrégateur de points de fidélité (blockchain)",
+    "monitor": "high",
+    "website": {
+      "url": "https://tookeez.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/tookeez",
+        "verified": false,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/tookeez.officiel",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/tookeez.officiel/",
+        "verified": true
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "TRINNV",
+    "name": "Trinnova Solutions",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "UPAY",
+    "name": "UPay",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": {
+      "url": "https://upay.ma",
+      "verified": false
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/upaymaroc",
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/UPayMaroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/upaymaroc",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "VOVE",
+    "name": "VOVE ID",
+    "category": "fintech",
+    "segment": "regtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Vérification d'identité KYC/KYB/AML",
+    "monitor": "high",
+    "website": {
+      "url": "https://voveid.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/voveid",
+        "verified": true,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": {
+        "url": "https://www.instagram.com/voveid/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "WAFR",
+    "name": "Waly Cash (ex WafR)",
+    "category": "fintech",
+    "segment": "payments",
+    "parent": null,
+    "status": "listed",
+    "activity": "Wallet pour petits commerçants (hanouts)",
+    "monitor": "high",
+    "website": {
+      "url": "https://wafr.co",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/walycash",
+        "verified": false,
+        "last_post": "2026-09",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Wafr.maroc",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wafr.app/",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "WASIT",
+    "name": "Wasit",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": "Financement d'exploitations agricoles (partage de revenus)",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/wasit-green",
+        "verified": false,
+        "last_post": "2026-09",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "WETMWL",
+    "name": "WeTamwil",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "WISAPY",
+    "name": "Wisapay",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": "BNPL et scoring",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.wisapay.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/wisapay-bnpl",
+        "verified": true,
+        "last_post": "2026-04",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/WisaPay_BNPL",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/people/WisaPay/61569287107451/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wisapay/",
+        "verified": true
+      }
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "WOLIZ",
+    "name": "WOLIZ",
+    "category": "fintech",
+    "segment": "commerce",
+    "parent": null,
+    "status": "listed",
+    "activity": "Digitalisation du commerce de proximité",
+    "monitor": "high",
+    "website": {
+      "url": "https://woliz.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/woliz",
+        "verified": true,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": {
+        "url": "https://www.facebook.com/p/Woliz-61582023994578",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wolizglobal",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "YAKEEY",
+    "name": "Yakeey",
+    "category": "fintech",
+    "segment": "lending",
+    "parent": null,
+    "status": "listed",
+    "activity": "Crédit immobilier digital, marketplace, iBuying",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.yakeey.com",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/yakeey",
+        "verified": false,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": {
+        "url": "https://x.com/_Yakeey",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/Yakeey",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/yakeey.officiel",
+        "verified": false
+      }
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "YUNAAN",
+    "name": "Yuna Analytics",
+    "category": "fintech",
+    "segment": "investment",
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/yuna-analytics",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ZSYS",
+    "name": "z.systems",
+    "category": "fintech",
+    "segment": "commerce",
+    "parent": null,
+    "status": "listed",
+    "activity": "Marketplace distribution, fidélité, wallet",
+    "monitor": "high",
+    "website": {
+      "url": "https://www.z.systems",
+      "verified": true
+    },
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/zsystems1",
+        "verified": true,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": true,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ZARI",
+    "name": "ZARI",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/zaripartners",
+        "verified": false
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-16"
+  },
+  {
+    "code": "ZIRYA",
+    "name": "Zirya",
+    "category": "fintech",
+    "segment": null,
+    "parent": null,
+    "status": "listed",
+    "activity": null,
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/zirya",
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  },
+  {
+    "code": "ZYPLOW",
+    "name": "Zyplow",
+    "category": "fintech",
+    "segment": "insurtech",
+    "parent": null,
+    "status": "listed",
+    "activity": "Détection de fraude et gestion des sinistres",
+    "monitor": "high",
+    "website": null,
+    "socials": {
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/zyplow",
+        "verified": false,
+        "last_post": "2026-04",
+        "last_post_checked": "2026-12-17"
+      },
+      "x": null,
+      "facebook": null,
+      "instagram": null
+    },
+    "verified": false,
+    "last_update": "2026-12-17"
+  }
+]

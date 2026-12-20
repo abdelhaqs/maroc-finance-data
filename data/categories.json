@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "banks": ["bank", "participatory_bank", "participatory_window", "offshore_bank", "investment_bank"],
+    "payments": ["payment_institution", "payment_brand"],
+    "fintechs": ["fintech", "crowdfunding"],
+    "financing": ["consumer_finance", "leasing", "factoring", "microfinance", "financing_company", "public_financial_institution"],
+    "insurance": ["insurance", "insurance_broker"],
+    "infrastructure": ["market_infrastructure", "credit_bureau", "technology_provider"],
+    "public": ["central_bank", "regulator", "public_body", "postal_operator"],
+    "ecosystem": ["ecosystem"]
+  },
+  "fintech_segments": {
+    "payments": "Wallets, acceptance, transfers, cashless",
+    "lending": "Credit, BNPL, scoring, credit brokerage",
+    "investment": "Stock market, trading, asset management, market data",
+    "savings": "Savings circles (daret / tontine)",
+    "crowdfunding": "Crowdfunding and donations",
+    "insurtech": "Insurance distribution, claims, insurance software",
+    "regtech": "KYC, compliance, cyber risk",
+    "banking_software": "Software and AI sold to banks and payment companies, open banking",
+    "business_tools": "Invoicing, expenses and management for small businesses",
+    "commerce": "Shop and retail platforms",
+    "loyalty_benefits": "Loyalty, cashback, employee benefits, salary on demand",
+    "other": "Outside the segments above"
+  },
+  "monitor": ["high", "normal", "off"],
+  "status": ["listed", "merged_into_parent", "former", "licence_withdrawn", "activity_transferred", "dissolved"]
+}
