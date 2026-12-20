@@ -923,15 +923,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.alfilahicash.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/alfilahicash/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATTPAY",
@@ -1129,7 +1135,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://chari.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/chari-pay",
@@ -1137,12 +1146,21 @@
         "last_post": "2026-12-10",
         "last_post_checked": "2026-12-17"
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/ChariMaroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/charimaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/chari.maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DMNCSH",
@@ -1367,7 +1385,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://maycash.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maymouna-services-financiers",
@@ -1380,10 +1401,13 @@
         "url": "https://www.facebook.com/maymounafinance",
         "verified": false
       },
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/maycashofficiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MTCSH",
@@ -5294,26 +5318,26 @@
     "activity": null,
     "monitor": "normal",
     "website": {
-      "url": "https://www.arrawaj.ma",
-      "verified": false
+      "url": "https://fondation-arrawaj.ma",
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/fondation-arrawaj",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": {
-        "url": "https://www.facebook.com/p/La-fondation-arrawaj-100083451850735",
-        "verified": false
+        "url": "https://www.facebook.com/fondationarrawaj",
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/fondationarrawaj/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FMCN",
@@ -5350,14 +5374,14 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/fonds-mohammed-vi-pour-l-investissement",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INMAA",
@@ -5478,14 +5502,14 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maroc-leasing",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "RCIFM",
