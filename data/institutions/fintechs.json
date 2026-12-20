@@ -152,15 +152,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/akkan.crowdfunding",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/akkan.ma",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALIEXP",
@@ -218,7 +218,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALYA",
@@ -477,15 +477,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/getCorail",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://instagram.com/corail",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "CRTZN",
@@ -941,15 +941,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/eprogram.morocco",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/eprogram_ma/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ESTALY",
@@ -1272,15 +1272,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Indatacore",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/indatacore/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "INEO",
@@ -1338,15 +1338,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/inyad.inc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/inyad_morocco",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "JORO",
@@ -1366,15 +1366,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/p/Joro-Cash-61573850802680",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/jorocash_officiel",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "KAYROS",
@@ -1522,7 +1522,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "KONTA",
@@ -1704,7 +1704,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAZMA",
@@ -1759,15 +1759,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/mediclic.ma",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/mediclic.maroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MO7SB",
@@ -1941,15 +1941,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/oratechnologiesma",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/ora.technologies",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ORCHED",
@@ -2484,7 +2484,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "TRINNV",
@@ -2516,7 +2516,7 @@
     "monitor": "high",
     "website": {
       "url": "https://upay.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -2528,15 +2528,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/UPayMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/upaymaroc",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "VOVE",
@@ -2591,15 +2591,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Wafr.maroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wafr.app/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WASIT",
@@ -2703,15 +2703,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/p/Woliz-61582023994578",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wolizglobal",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "YAKEEY",

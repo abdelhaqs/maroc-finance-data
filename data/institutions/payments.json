@@ -25,7 +25,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://attijaripayment.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/attijaripayment",
@@ -34,11 +37,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/AttijariPayment",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/attijaripayment/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BARCSH",
@@ -62,15 +71,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/baridcashofficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/baridcashofficiel/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "CSHPLS",
@@ -97,15 +106,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/Cashplusmaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/cashplusmaroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CDMPAY",
@@ -133,7 +142,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.chaabicash.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/chaabi-cash",
@@ -142,11 +154,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/chaabicashMA",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/chaabicash/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHBPAY",
@@ -156,7 +174,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://chaabipayment.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/chaabi-payment",
@@ -165,11 +186,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/61577747652468",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/chaabipayment/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHARIM",
@@ -203,8 +230,8 @@
     "activity": null,
     "monitor": "high",
     "website": {
-      "url": "https://www.damanecash.ma",
-      "verified": false
+      "url": "https://damanecash.ma",
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -216,15 +243,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/DamanecashOfficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/damanecash_bmcegroup/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DMNPAY",
@@ -234,15 +261,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://damanepayment.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/61589947897425",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/damanepayment/",
+        "verified": true
+      }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "DIGIFI",
@@ -314,7 +350,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://lanacash.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/lana-cash",
@@ -323,11 +362,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/100066796906694",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/lanacash_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MTT",
@@ -363,15 +408,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://maycash.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/maymounafinance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/maycashofficiel/",
+        "verified": true
+      }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAYMNA",
@@ -443,16 +497,16 @@
       },
       "x": null,
       "facebook": {
-        "url": "https://www.facebook.com/napsmaroc",
-        "verified": false
+        "url": "https://www.facebook.com/naps.maroc.officiel1",
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/naps.maroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "NAPSPR",
@@ -501,7 +555,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.pay10.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/pay10-maroc",
@@ -510,11 +567,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/people/Pay10-Maroc/61592065059029/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/pay10_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SAHAMP",
