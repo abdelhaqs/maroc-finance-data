@@ -20,7 +20,7 @@ Database of banks, fintechs and public institutions in Morocco, with their websi
 2. Run `python scripts/build.py` (Python 3.9+, nothing to install). It checks the data and rebuilds `data/all.json`.
 3. Commit both files.
 
-GitHub runs the same check on every push.
+GitHub checks the data on every pull request. After a merge into `main`, the **Update data** workflow rebuilds `data/all.json` if you forgot step 2, and closes the `needs-verification` issue of every institution now marked `verified: true`.
 
 ## Review a candidate
 
