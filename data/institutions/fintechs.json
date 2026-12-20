@@ -324,11 +324,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://babaa.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/babaa-maroc",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-11",
         "last_post_checked": "2026-12-17"
       },
@@ -337,7 +340,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BREEDJ",
@@ -563,11 +566,14 @@
     "status": "listed",
     "activity": "Courtage en financement participatif",
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.darattamwil.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/dar-attamwil",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-04",
         "last_post_checked": "2026-12-17"
       },
@@ -582,7 +588,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DARET",
@@ -593,20 +599,27 @@
     "status": "listed",
     "activity": "Tontine digitale",
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://daret.io",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/daretapp",
-        "verified": false,
-        "last_post": "2026-11",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
-      "x": null,
+      "x": {
+        "url": "https://x.com/daretapp",
+        "verified": true
+      },
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/daret.io",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DASHY",
@@ -1074,11 +1087,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://finamina.io",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/finamina",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-11-26",
         "last_post_checked": "2026-12-17"
       },
@@ -1087,7 +1103,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FINTHR",
@@ -1210,7 +1226,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/gwalaco",
-        "verified": false,
+        "verified": true,
         "last_post": "no posts",
         "last_post_checked": "2026-12-17"
       },
@@ -1222,7 +1238,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "HPTAUX",
@@ -1233,20 +1249,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://happytaux.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/happytaux",
-        "verified": false,
-        "last_post": "no posts",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/people/HappyTaux/61571821655811/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/happytaux",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "HSABTI",
@@ -1513,7 +1536,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://kiwicrowd.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
@@ -1521,7 +1547,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "KLAIM",
@@ -1764,7 +1790,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mazma",
-        "verified": false,
+        "verified": true,
         "last_post": "no posts",
         "last_post_checked": "2026-12-17"
       },
@@ -1776,7 +1802,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MEDCLC",
@@ -1820,15 +1846,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://mo7asib.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/mo7asib.ma",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MOASHR",
@@ -1839,11 +1871,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.moasheer.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/moasheer-ma-li",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-12",
         "last_post_checked": "2026-12-17"
       },
@@ -1852,7 +1887,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MYLEG",
@@ -2009,7 +2044,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://orchedia.net",
+      "verified": false
+    },
     "socials": {
       "linkedin": null,
       "x": null,
@@ -2017,7 +2055,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ORKI",
@@ -2105,7 +2143,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://payma.io",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
@@ -2113,7 +2154,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PAYTIC",
@@ -2198,15 +2239,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://sadad.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/sadad.ma",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SAHLF",
@@ -2244,11 +2291,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://sawtpay.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/dyadeomaroc",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-03",
         "last_post_checked": "2026-12-17"
       },
@@ -2257,7 +2307,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SKLSM",
@@ -2547,15 +2597,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.trinnova-solutions.com",
+      "verified": true
+    },
     "socials": {
-      "linkedin": null,
+      "linkedin": {
+        "url": "https://www.linkedin.com/company/tinnova-solutions",
+        "verified": true
+      },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "UPAY",
@@ -2689,15 +2745,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://wetamwil.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/wetamwil",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WISAPY",
@@ -2865,18 +2927,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://zaricover.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/zaripartners",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ZIRYA",
