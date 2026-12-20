@@ -100,23 +100,23 @@
     "activity": null,
     "monitor": "normal",
     "website": {
-      "url": "https://ma.creditinfo.com",
+      "url": "https://creditinfo.co.ma",
       "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/creditinfomaroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": {
-        "url": "https://www.facebook.com/Creditinfomorocco",
-        "verified": false
+        "url": "https://www.facebook.com/Creditinfomorocco/",
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "HPS",
@@ -126,20 +126,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.hps-worldwide.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/hps",
-        "verified": false,
-        "last_post": "2026-12-16",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
-      "x": null,
+      "x": {
+        "url": "https://x.com/HPS_worldwide",
+        "verified": true
+      },
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MMGRP",

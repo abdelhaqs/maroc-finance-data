@@ -288,21 +288,19 @@
     "monitor": "high",
     "website": {
       "url": "https://arkeopartners.com",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/arkeopartners",
-        "verified": false,
-        "last_post": "no posts",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BABAA",
@@ -375,7 +373,7 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/cashclick.ma",
-        "verified": true
+        "verified": false
       },
       "instagram": {
         "url": "https://www.instagram.com/cashclick.ma/",
@@ -383,7 +381,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CSHLSS",
@@ -993,7 +991,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.fantastic.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/fantastic.app",
@@ -1002,11 +1003,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/Fantastic.Application/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/fantastic.app/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FAYZP",
@@ -1555,7 +1562,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "LINKA",
@@ -1916,7 +1923,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ORA",
@@ -2359,18 +2366,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://sureliya.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/sureliya-ma",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/sureliya.ma/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SYGMA",

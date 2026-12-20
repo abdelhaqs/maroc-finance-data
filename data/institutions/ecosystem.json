@@ -35,9 +35,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/morocco-fintech-center",
-        "verified": false,
-        "last_post": "2026-12-10",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -47,6 +45,6 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   }
 ]
