@@ -94,8 +94,8 @@
     },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/allianz-trade-maroc",
-        "verified": false
+        "url": "https://www.linkedin.com/company/eulerhermesacmar",
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -118,13 +118,13 @@
     },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/ask-assurance-gras-savoye",
-        "verified": false
+        "url": "https://www.linkedin.com/company/ask-gras-savoye",
+        "verified": true
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/askgsmaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },
@@ -295,11 +295,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.epega.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/epega-assurances",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -353,7 +356,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mamda-mcma",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,

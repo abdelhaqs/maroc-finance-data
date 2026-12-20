@@ -100,23 +100,23 @@
     "activity": null,
     "monitor": "normal",
     "website": {
-      "url": "https://ma.creditinfo.com",
+      "url": "https://creditinfo.co.ma",
       "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/creditinfomaroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": {
-        "url": "https://www.facebook.com/Creditinfomorocco",
-        "verified": false
+        "url": "https://www.facebook.com/Creditinfomorocco/",
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "HPS",
@@ -126,20 +126,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.hps-worldwide.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/hps",
-        "verified": false,
-        "last_post": "2026-12-16",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
-      "x": null,
+      "x": {
+        "url": "https://x.com/HPS_worldwide",
+        "verified": true
+      },
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MMGRP",
@@ -185,17 +189,17 @@
     "activity": null,
     "monitor": "normal",
     "website": {
-      "url": "https://www.maroclear.ma",
-      "verified": false
+      "url": "https://www.maroclear.com",
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maroclear",
-        "verified": false
+        "verified": true
       },
       "x": {
-        "url": "https://x.com/Maroclear_CSD",
-        "verified": false
+        "url": "https://x.com/maroclear_csd",
+        "verified": true
       },
       "facebook": {
         "url": "https://www.facebook.com/p/Maroclear-100063506682731",
@@ -204,7 +208,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "QNTIK",
@@ -241,20 +245,26 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://s2mworldwide.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/s2m",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-10",
         "last_post_checked": "2026-12-17"
       },
-      "x": null,
+      "x": {
+        "url": "https://x.com/s2mworldwide",
+        "verified": true
+      },
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SWAM",
@@ -264,11 +274,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.swam.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/switch-al-maghrib",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-11",
         "last_post_checked": "2026-12-17"
       },
@@ -277,7 +290,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "VALEND",
@@ -287,17 +300,20 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.valendir.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/valendirofficial",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   }
 ]

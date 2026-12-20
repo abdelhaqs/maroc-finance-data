@@ -67,9 +67,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/afdal",
-        "verified": false,
-        "last_post": "2026-05",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": {
@@ -79,7 +77,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AFRKRD",
@@ -90,11 +88,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://afrikard.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/afrikardmaroc",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-11",
         "last_post_checked": "2026-12-17"
       },
@@ -103,7 +104,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGROCF",
@@ -114,11 +115,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://agroconform.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agroconform",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-11",
         "last_post_checked": "2026-12-17"
       },
@@ -127,7 +131,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AKKAN",
@@ -171,18 +175,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.aliexpert.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/aliexpert",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALIF",
@@ -262,20 +269,26 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://archain.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/archain-trusttech",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-13",
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/ARchainIA",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ARKEO",
@@ -288,21 +301,19 @@
     "monitor": "high",
     "website": {
       "url": "https://arkeopartners.com",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/arkeopartners",
-        "verified": false,
-        "last_post": "no posts",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BABAA",
@@ -337,20 +348,26 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.breedj.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/breedj",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-16",
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Breedj.africa/",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CSHCLK",
@@ -375,7 +392,7 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/cashclick.ma",
-        "verified": true
+        "verified": false
       },
       "instagram": {
         "url": "https://www.instagram.com/cashclick.ma/",
@@ -383,7 +400,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CSHLSS",
@@ -396,14 +413,12 @@
     "monitor": "high",
     "website": {
       "url": "https://www.cashlessma.com",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cashless-ma",
-        "verified": false,
-        "last_post": "2026-11",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": {
@@ -416,7 +431,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHARI",
@@ -496,11 +511,14 @@
     "status": "listed",
     "activity": "SaaS pour intermédiaires d'assurance (programme Émergence ACAPS)",
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.courtizen.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/courtizen-ma",
-        "verified": false,
+        "verified": true,
         "last_post": "no posts",
         "last_post_checked": "2026-12-17"
       },
@@ -509,7 +527,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CYPHER",
@@ -527,16 +545,14 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cypherleak",
-        "verified": false,
-        "last_post": "2026-05",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DARATM",
@@ -670,18 +686,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://d3f.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/detroit-funding",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DEVIZ",
@@ -692,20 +711,26 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://deviz.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/deviz-app",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-16",
         "last_post_checked": "2026-12-17"
       },
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/deviz.app",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DIGASR",
@@ -756,9 +781,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/dinoinsure",
-        "verified": false,
-        "last_post": "2026-07",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -768,7 +791,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DIRDEV",
@@ -779,18 +802,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://directdevise.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/direct-devise",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DOKAN",
@@ -993,7 +1019,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.fantastic.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/fantastic.app",
@@ -1002,11 +1031,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/Fantastic.Application/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/fantastic.app/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FAYZP",
@@ -1555,7 +1590,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "LINKA",
@@ -1590,20 +1625,29 @@
     "status": "listed",
     "activity": "Trading discrétionnaire et quantitatif",
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://lotuscapital-invest.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/lotus-capital-gestion",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-03",
         "last_post_checked": "2026-12-17"
       },
-      "x": null,
+      "x": {
+        "url": "https://x.com/LotusCapitalinv",
+        "verified": true
+      },
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/lotuscapitalinvest/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "LOWTEK",
@@ -1640,16 +1684,14 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/loyapay",
-        "verified": false,
-        "last_post": "2026-04",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAELLY",
@@ -1821,20 +1863,26 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://mylegal.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mylegal-maroc",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-12-10",
         "last_post_checked": "2026-12-17"
       },
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/mylegal_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "NFCRTL",
@@ -1845,18 +1893,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://nfcretails.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/nfc-retail",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "NICKEL",
@@ -1874,9 +1925,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/nickel-ma",
-        "verified": false,
-        "last_post": "2026-12-15",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -1886,7 +1935,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "NOMMO",
@@ -1916,7 +1965,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ORA",
@@ -1979,18 +2028,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://orki.io",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/orki-money",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-19"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PAYCOV",
@@ -2032,9 +2084,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/paylik",
-        "verified": false,
-        "last_post": "2026-04",
-        "last_post_checked": "2026-12-17"
+        "verified": true
       },
       "x": null,
       "facebook": null,
@@ -2044,7 +2094,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PAYMA",
@@ -2080,10 +2130,8 @@
     },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/paytic-connect",
-        "verified": false,
-        "last_post": "2026-12-15",
-        "last_post_checked": "2026-12-17"
+        "url": "https://www.linkedin.com/company/paytic",
+        "verified": true
       },
       "x": {
         "url": "https://x.com/PayTicConnect",
@@ -2093,7 +2141,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PTS",
@@ -2338,17 +2386,15 @@
     },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/spotter-morocco",
-        "verified": false,
-        "last_post": "no posts",
-        "last_post_checked": "2026-12-17"
+        "url": "https://www.linkedin.com/company/spotter-africa",
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SURLY",
@@ -2359,18 +2405,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://sureliya.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/sureliya-ma",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/sureliya.ma/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SYGMA",
@@ -2610,11 +2662,14 @@
     "status": "listed",
     "activity": "Financement d'exploitations agricoles (partage de revenus)",
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://wasit.green",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/wasit-green",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-09",
         "last_post_checked": "2026-12-17"
       },
@@ -2623,7 +2678,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WETMWL",
@@ -2758,18 +2813,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://yuna.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/yuna-analytics",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ZSYS",
@@ -2829,11 +2887,14 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://zirya.ai",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/zirya",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-11",
         "last_post_checked": "2026-12-17"
       },
@@ -2842,7 +2903,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ZYPLOW",

@@ -42,16 +42,16 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.add.gov.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-de-developpement-du-digital",
-        "verified": false
+        "verified": true
       },
       "x": {
         "url": "https://x.com/ADD_MAROC",
-        "verified": false
+        "verified": true
       },
       "facebook": {
         "url": "https://www.facebook.com/ADDMorocco",
@@ -60,7 +60,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGEPRO",
@@ -70,18 +70,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.apdn.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-pour-la-promotion-et-le-d%C3%A9veloppement-du-nord-du-royaume-du-maroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGEDEV",
@@ -154,21 +157,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://amad.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-marocaine-antidopage",
-        "verified": false,
+        "verified": true,
         "other_pages": [
           "https://www.linkedin.com/company/agence-antidopage-marocaine"
         ]
       },
-      "x": null,
+      "x": {
+        "url": "https://x.com/amad_maroc",
+        "verified": true
+      },
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/amad_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGENMC",
@@ -178,18 +190,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.amci.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-marocaine-de-coop%C3%A9ration-internationale",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AMMPS",
@@ -241,18 +256,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.amee.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ameeofficiel",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/AMEEOFFICIEL",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/profile.php?id=100095425092246",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ameeofficiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ANLCA",
@@ -304,18 +331,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.anp.org.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-nationale-des-ports-maroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGENNS",
@@ -325,18 +355,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.anss.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/anssmaroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
-      "instagram": null
+      "instagram": {
+        "url": "https://www.instagram.com/anss.ma/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGENAT",
@@ -346,18 +382,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.anda.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/andamaroc",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/ANDAMaroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ANDA.aquaculture",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/andamaroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGEURB",
@@ -367,18 +415,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://auessaouira.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-urbaine-d%27essaouira",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/aur_essaouira/",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/Agence.Urbaine.dEssaouira",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/auessaouira",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGUTET",
@@ -388,18 +448,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://aute.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-urbaine-de-t%C3%A9touan-aut",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
+      "x": {
+        "url": "https://x.com/AuTetouan",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/auteofficiel/",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AMDIE",
@@ -433,18 +502,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://amssnur.org.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/amssnur",
         "verified": false
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/AMSSNuR",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/amssnour/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/amssnur/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ANRE",
@@ -454,18 +535,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.anre.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/anre-maroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AGENNR",
@@ -475,18 +559,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://anrur.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/anrur",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
+      "x": {
+        "url": "https://x.com/ANRUR_MAROC",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ANRUR-103067645642497",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ARETTA",
@@ -524,11 +617,11 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ammc",
-        "verified": false
+        "verified": true
       },
       "x": {
-        "url": "https://x.com/AMMC_News",
-        "verified": false
+        "url": "https://x.com/ammc_news",
+        "verified": true
       },
       "facebook": {
         "url": "https://www.facebook.com/ammcnews",
@@ -537,7 +630,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BAM",
@@ -554,17 +647,17 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bank-al-maghrib",
-        "verified": false
+        "verified": true
       },
       "x": {
         "url": "https://x.com/BankAlMaghrib",
-        "verified": false
+        "verified": true
       },
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "POSTE",
@@ -607,18 +700,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.cmr.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cmrmaroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/CMRMAROC",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CAISNS",
@@ -628,18 +727,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.cnss.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cnssmaroc",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/CnssMaroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CNSS.Officiel/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/cnss.maroc",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CASBAI",
@@ -649,18 +760,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.casabaia.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/casabaiasdl",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/Casabaiasdl",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/casabaiasdl/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CASISK",
@@ -691,18 +811,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.capm-sante.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/centre-antipoison-et-de-pharmacovigilance-du-maroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CENCIN",
@@ -712,18 +835,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.ccm.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/centrecinematographiquemarocain",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "REGINV",
@@ -733,18 +859,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.rabatinvest.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/crirsk",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/CRIRSK",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/crirsk/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHAAGR",
@@ -796,18 +931,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://ccis-rsk.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ccis-rsk",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CCISTT",
@@ -817,18 +955,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.ccistta.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ccis-tta",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
+      "x": {
+        "url": "https://x.com/ccistta",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ccistta",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHUMOH",
@@ -838,18 +985,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.chumarrakech.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/chumohammedvi",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/CHUMohammedVI",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CHUMohammedVI",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/CHUMohammedVI",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CNDP",
@@ -859,18 +1018,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.cndp.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cndp",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/CNDP_Maroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CNDP.Maroc/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/cndpmaroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CAINAT",
@@ -922,18 +1093,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.cnrst.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cnrst",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "COLTER",
@@ -943,18 +1117,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.collectivites-territoriales.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/collectivites-territoriales",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/collectivitesma",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CollectivitesTerritorialesMaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/collectivitesma",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CNEA",
@@ -1027,21 +1213,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.ccme.org.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/conseil-de-la-communaut%C3%A9-marocaine-%C3%A0-l-%C3%A9tranger",
-        "verified": false,
-        "other_pages": [
-          "https://www.linkedin.com/company/conseil-de-la-communaut%C3%A9-marocaine-%C3%A0-l-%C3%A9tranger-ccme"
-        ]
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/CCMEOfficiel",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ccme.officiel",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ccme_officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CONSRT",
@@ -1051,18 +1246,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.crtta.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/conseil-r%C3%A9gional-tanger-t%C3%A9touan-al-hoceima",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
+      "x": {
+        "url": "https://x.com/crtta_ma",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CRTTA.ma",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ECOSOC",
@@ -1072,18 +1276,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.cese.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cesemaroc",
         "verified": false
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/CESEMaroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/CESEMaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/cese.maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CONREG",
@@ -1114,18 +1330,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.csefrs.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/csefrs",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "COUCON",
@@ -1135,18 +1354,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.cour-constitutionnelle.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cour-constitutionnelle",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/people/Cour-constitutionnelle-du-MAROC/61576080636386/",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CRICAS",
@@ -1156,18 +1381,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.casainvest.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/cricasablancasettat",
-        "verified": false
+        "url": "https://www.linkedin.com/company/centre-r-gional-d%27investissement-du-grand-casablanca-cri-",
+        "verified": true
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/CRICASABLANCASETTAT/",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CRIFES",
@@ -1177,18 +1408,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.fesmeknesinvest.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/centre-r%C3%A9gional-d-investissement-f%C3%A8s-mekn%C3%A8s",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/CRIFESMEKNES/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/crifes_meknes/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CRIMAR",
@@ -1198,18 +1438,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://marrakechinvest.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/crimarrakechsafi",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/crimarrakechsaf",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/crimarrakechsafi",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/crimarrakechsafi/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CRITTA",
@@ -1219,18 +1471,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.investangier.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/critta",
-        "verified": false
+        "verified": true
       },
-      "x": null,
+      "x": {
+        "url": "https://x.com/Cri_TTA",
+        "verified": true
+      },
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ENA",
@@ -1240,18 +1498,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://ensa.org.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/ensadminmaroc",
-        "verified": false
+        "url": "https://www.linkedin.com/company/craapena",
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/ensa_ma",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ENSA.GOV.MA/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ensa.maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SOLFUN",
@@ -1303,18 +1573,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.alomrane.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/groupe-al-omrane",
         "verified": false
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/GroupeAlOmrane",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/GroupeALOmraneGAO",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/groupealomrane",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "HAUTCP",
@@ -1324,21 +1606,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.hcp.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/hcp-maroc",
-        "verified": false,
-        "other_pages": [
-          "https://www.linkedin.com/company/haut-commissariat-au-plan"
-        ]
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/hcpmaroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/HCPMaroc/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/hcp.maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INSTNH",
@@ -1348,18 +1639,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.inh.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/institut-national-d-hygi%C3%A8ne",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INSNAT",
@@ -1369,18 +1663,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://incvt.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/institut-national-des-conditions-de-vie-au-travail",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/IncvtM",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/incvtmaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/incvt_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INSPAS",
@@ -1390,18 +1696,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.pasteur.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/institut-pasteur-du-maroc-ipm",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "INSMED",
@@ -1411,18 +1720,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.mediateur.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/imediateurmaroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "IRCMAR",
@@ -1432,18 +1744,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.ircam.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ircammaroc",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
+      "x": {
+        "url": "https://x.com/IRCAM_Maroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ircammaroc/",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAIART",
@@ -1453,18 +1774,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://mda.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maison-de-l-artisan-maroc",
         "verified": false
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/SArtisanat",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/maisondelartisan.ma",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/maison_delartisan/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MARPME",
@@ -1558,21 +1891,33 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.men.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/menpfpqgov",
-        "verified": false,
+        "verified": true,
         "other_pages": [
           "https://www.linkedin.com/company/ministry-of-education-morocco"
         ]
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/MENPFPQGov",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/MENPFPQGov/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/menpfpqgov/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINEQU",
@@ -1582,18 +1927,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.equipement.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ministere-equipement-eau",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/Equipement_Eau",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/equipement.eau.maroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/equipement_eau/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINII",
@@ -1660,18 +2017,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.justice.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/justice.gov.ma",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/justice.gov.ma/",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINSAN",
@@ -1681,18 +2044,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.sante.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/msps_gov_ma",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MTNRA",
@@ -1735,7 +2101,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.mem.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mtedd",
@@ -1744,12 +2113,15 @@
           "https://www.linkedin.com/company/memdd"
         ]
       },
-      "x": null,
+      "x": {
+        "url": "https://x.com/MTEDDMAROC",
+        "verified": true
+      },
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINLEM",
@@ -1759,18 +2131,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.emploi.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/miepeec",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINLIN",
@@ -1780,21 +2155,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.mcinet.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/miicen",
-        "verified": false,
-        "other_pages": [
-          "https://www.linkedin.com/company/ministry-of-industry-investment-trade-and-digital-economy-morocco"
-        ]
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/mcinetgov_ma",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/miciengov",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/mcinet.gov.ma",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINHAB",
@@ -1804,18 +2188,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.habous.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/minist%C3%A8re-des-habous-et-des-affaires-islamiques-royaume-du-maroc",
         "verified": false
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/ministere.habous",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINTOU",
@@ -1825,18 +2215,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://mtaess.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ministere-tourisme-artisanat-ess",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINTRA",
@@ -1846,18 +2239,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.transport.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/minist%C3%A8re-du-transport-et-de-la-logistique",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/ministeretransportlogistiquemaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ministere_transport_logistique/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MORNOW",
@@ -1888,18 +2290,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.narsa.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/narsa-maroc",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/NARSA_ma",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/NARSA20/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/narsamaroc",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "OBSNAT",
@@ -1930,18 +2344,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://orvsit.crtta.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/orvsit-tta",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "OFFDEV",
@@ -1951,18 +2368,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.odco.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/odco-officiel",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/odco_maroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/office.developpement.cooperation",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/odco_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "OFFNAT",
@@ -1972,18 +2401,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://onca.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/onca2024",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
+      "x": {
+        "url": "https://x.com/Oncaofficiel",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ONCAOFFICIEL",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "OFPPT",
@@ -2035,18 +2473,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.ompic.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ompic",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/ompicmaroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/ompicmaroc/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/ompicmaroc",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ONEBRA",
@@ -2056,18 +2506,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.onee.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/onep",
-        "verified": false
+        "url": "https://www.linkedin.com/company/office-national-de-l%E2%80%99%C3%A9lectricit%C3%A9-et-de-l%E2%80%99eau-potable-onee",
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ONEE",
@@ -2098,21 +2551,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.onssa.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/onssamorocco",
-        "verified": false,
-        "other_pages": [
-          "https://www.linkedin.com/company/onssamaroc"
-        ]
+        "url": "https://www.linkedin.com/company/onssamaroc",
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/onssamaroc",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/onssamaroc/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/onssamaroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PARCHA",
@@ -2122,18 +2584,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.chambredesrepresentants.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/parlement-chambre-des-repr%C3%A9sentants-maroc",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/Parlement_ma",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/parlement.ma",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/parlement.ma",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PORTAN",
@@ -2143,18 +2617,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.tangerport.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/tangier-city-port-management-company",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SECETA",
@@ -2164,18 +2641,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.mpm.gov.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/secr%C3%A9tariat-d-etat-charg%C3%A9-de-la-p%C3%AAche-maritime-mpm",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "RABPAR",
@@ -2206,18 +2686,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.rra.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/rabat-region-amenagements",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "RADEEM",
@@ -2248,18 +2731,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.regioncasablancasettat.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/r%C3%A9gion-casablanca-settat",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/regioncasasettat",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/regioncasablancasettat/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "REGRAB",
@@ -2290,18 +2782,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.sonarges.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/sonarges",
-        "verified": false
+        "verified": true
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/sonarges",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/sonarges.ma/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/sonarges_officiel",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SRMMAR",
@@ -2332,18 +2836,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "off",
-    "website": null,
+    "website": {
+      "url": "https://www.tangermed.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/tmsa",
         "verified": false
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/TM_Officiel",
+        "verified": true
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/Tanger-Med-425104474339470",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/tangermed_officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "TGR",
@@ -2355,18 +2871,18 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.tgr.gov.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/tgrmaroc",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   }
 ]
