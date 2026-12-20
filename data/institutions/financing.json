@@ -40,7 +40,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://alkarama-mc.org.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/fondation-al-karama",
@@ -49,12 +52,12 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Alkarama.microfinance",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AMOS",
@@ -157,18 +160,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://attadamounemicrofinance.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/p/Association-attadamoune-micro-finance-100069892610750",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATWFQ",
@@ -362,8 +368,8 @@
     "activity": "Investissement dans les startups (212Founders)",
     "monitor": "normal",
     "website": {
-      "url": "https://www.cdginvest.ma",
-      "verified": false
+      "url": "https://cdginvest.ma",
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -378,7 +384,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CETLM",
@@ -501,7 +507,7 @@
     "monitor": "normal",
     "website": {
       "url": "http://www.diac.ma",
-      "verified": true
+      "verified": false
     },
     "socials": {
       "linkedin": {
@@ -513,7 +519,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "EQDOM",
@@ -583,12 +589,12 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Finea.CDG",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FNACC",
@@ -740,8 +746,8 @@
     "activity": null,
     "monitor": "normal",
     "website": {
-      "url": "https://www.jaida.ma",
-      "verified": false
+      "url": "https://jaida.ma",
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -751,12 +757,12 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/jaida.maroc1",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MGRBL",
@@ -1036,10 +1042,7 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": {
-      "url": "https://www.sorec.ma",
-      "verified": false
-    },
+    "website": null,
     "socials": {
       "linkedin": null,
       "x": null,
@@ -1047,7 +1050,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "TMWFEL",
@@ -1088,11 +1091,14 @@
         "url": "https://x.com/tamwilcom_maroc",
         "verified": false
       },
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/TamwilcomMaroc",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "TASLIF",
@@ -1156,15 +1162,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/salafvivalis",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/vivalis_salaf/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WAFIMM",
