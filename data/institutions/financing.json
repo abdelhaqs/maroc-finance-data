@@ -236,14 +236,17 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/stellantissalaf",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Stellantissalaf",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BABRZQ",
@@ -802,18 +805,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://marocfactoring.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maroc-factoring-sa",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MARLSG",
@@ -847,7 +853,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mobilize-fs.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
@@ -855,7 +864,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SAFAC",
@@ -1001,8 +1010,8 @@
     "activity": null,
     "monitor": "normal",
     "website": {
-      "url": "https://www.sogelease.ma",
-      "verified": false
+      "url": "https://sahamleasing.com",
+      "verified": true
     },
     "socials": {
       "linkedin": null,
@@ -1011,7 +1020,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SONAC",
