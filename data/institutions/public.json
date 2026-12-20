@@ -22,15 +22,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/acapsetvous",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/acaps_et_vous/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ADD",
@@ -576,7 +576,7 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.poste.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -589,15 +589,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/GroupeBaridAlMaghrib",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/baridalmaghrib.officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CMR",
@@ -1642,15 +1642,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/financesmaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/financesmaroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINJUS",
@@ -1704,7 +1704,7 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.mmsp.gov.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -1717,15 +1717,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/Reformeadministration",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/ministere_tnra/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINIET",

@@ -19,15 +19,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/alakhdarbanque",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/al_akhdar_bank/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ABB",
@@ -49,15 +49,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/albaridbankofficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/albaridbank.officiel/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "ARAB",
@@ -148,15 +148,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/AttijariwafabankGroupe",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/attijariwafabank.officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATTBAN",
@@ -271,15 +271,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/BankAssafaOfficielle",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/bank_assafa/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "BOA",
@@ -304,15 +304,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/BMCEBankOfAfrica",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/bank_of_africa/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BCP",
@@ -337,15 +337,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/PopulaireEtDigitale",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/banque_populaire_officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BANPOP",
@@ -589,15 +589,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/CFGBank",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/cfg_bank/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CIBO",
@@ -633,7 +633,7 @@
     "monitor": "high",
     "website": {
       "url": "https://www.cihbank.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -646,15 +646,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/cihbank",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/cihbankma/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CITI",
@@ -700,15 +700,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/CreditAgricoleduMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/creditagricolemaroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CDM",
@@ -733,15 +733,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/creditdumaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/credit_du_maroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DAMANE",
@@ -766,15 +766,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/DarAlAmane.ma",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/daralamane.ma/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FEC",
@@ -820,15 +820,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/sahambankofficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/sahambankofficiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "UMNIA",

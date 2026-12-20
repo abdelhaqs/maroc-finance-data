@@ -7,18 +7,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://afma.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/afmagroup",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/AfmaGroup",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/afma.group/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AFRFIR",
@@ -28,18 +37,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.africafirstassist.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/saham-assistance",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/100057399611387",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/africafirstassist/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALLMAR",
@@ -112,18 +130,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.atlantasanad.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/atlantasanad",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/AtlantaSanad",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/atlantasanad/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATLRE",
@@ -154,18 +181,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.axa.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/axa-assurance-maroc",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/AXAAssuranceMaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/axaassurancemaroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BABFES",
@@ -196,18 +232,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.cat.co.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/catassuranceetreassurance",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/CATAssuranceEtReassurance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/catassuranceetreassurance/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CNISAA",
@@ -259,18 +304,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mamda-mcma.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mamda",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/mutuellemamda",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/mamda.officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAMMCM",
@@ -301,18 +355,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mai.co.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maroc-assistanceinternationale",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/mai.assistance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/marocassistance.officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MCMA",
@@ -322,18 +385,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mamda-mcma.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mcma",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/mutuellemcma",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/mcma.officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PHEASS",
@@ -364,18 +436,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.rmaassurance.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/rma-assurance",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/royalemarocainedassurance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/rma.assurance/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SANMAR",
@@ -385,18 +466,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://sanlamallianz.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/sanlammaroc",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/sanlamallianzmaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/sanlamallianz_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WAFASS",
@@ -406,17 +496,26 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.wafaassurance.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/wafa-assurance",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/Wafa.Assurance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wafassurance/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   }
 ]

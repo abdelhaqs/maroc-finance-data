@@ -20,15 +20,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/alakhdarbanque",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/al_akhdar_bank/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ABB",
@@ -51,15 +51,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/albaridbankofficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/albaridbank.officiel/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "ARAB",
@@ -154,15 +154,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/AttijariwafabankGroupe",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/attijariwafabank.officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATTBAN",
@@ -282,15 +282,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/BankAssafaOfficielle",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/bank_assafa/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "BOA",
@@ -316,15 +316,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/BMCEBankOfAfrica",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/bank_of_africa/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BCP",
@@ -350,15 +350,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/PopulaireEtDigitale",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/banque_populaire_officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BANPOP",
@@ -612,15 +612,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/CFGBank",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/cfg_bank/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CIBO",
@@ -658,7 +658,7 @@
     "monitor": "high",
     "website": {
       "url": "https://www.cihbank.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -671,15 +671,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/cihbank",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/cihbankma/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CITI",
@@ -727,15 +727,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/CreditAgricoleduMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/creditagricolemaroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CDM",
@@ -761,15 +761,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/creditdumaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/credit_du_maroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DAMANE",
@@ -795,15 +795,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/DarAlAmane.ma",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/daralamane.ma/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FEC",
@@ -851,15 +851,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/sahambankofficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/sahambankofficiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "UMNIA",
@@ -942,7 +942,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://attijaripayment.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/attijaripayment",
@@ -951,11 +954,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/AttijariPayment",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/attijaripayment/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BARCSH",
@@ -980,15 +989,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/baridcashofficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/baridcashofficiel/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "CSHPLS",
@@ -1016,15 +1025,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/Cashplusmaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/cashplusmaroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CDMPAY",
@@ -1054,7 +1063,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.chaabicash.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/chaabi-cash",
@@ -1063,11 +1075,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/chaabicashMA",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/chaabicash/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHBPAY",
@@ -1078,7 +1096,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://chaabipayment.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/chaabi-payment",
@@ -1087,11 +1108,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/61577747652468",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/chaabipayment/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHARIM",
@@ -1127,8 +1154,8 @@
     "activity": null,
     "monitor": "high",
     "website": {
-      "url": "https://www.damanecash.ma",
-      "verified": false
+      "url": "https://damanecash.ma",
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -1140,15 +1167,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/DamanecashOfficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/damanecash_bmcegroup/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DMNPAY",
@@ -1159,15 +1186,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://damanepayment.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/61589947897425",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/damanepayment/",
+        "verified": true
+      }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "DIGIFI",
@@ -1243,7 +1279,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://lanacash.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/lana-cash",
@@ -1252,11 +1291,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/100066796906694",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/lanacash_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MTT",
@@ -1294,15 +1339,24 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://maycash.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/maymounafinance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/maycashofficiel/",
+        "verified": true
+      }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAYMNA",
@@ -1377,16 +1431,16 @@
       },
       "x": null,
       "facebook": {
-        "url": "https://www.facebook.com/napsmaroc",
-        "verified": false
+        "url": "https://www.facebook.com/naps.maroc.officiel1",
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/naps.maroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "NAPSPR",
@@ -1438,7 +1492,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.pay10.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/pay10-maroc",
@@ -1447,11 +1504,17 @@
         "last_post_checked": "2026-12-17"
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/people/Pay10-Maroc/61592065059029/",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/pay10_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SAHAMP",
@@ -1734,15 +1797,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/akkan.crowdfunding",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/akkan.ma",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALIEXP",
@@ -1802,7 +1865,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALYA",
@@ -2070,15 +2133,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/getCorail",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://instagram.com/corail",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "CRTZN",
@@ -2550,15 +2613,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/eprogram.morocco",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/eprogram_ma/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ESTALY",
@@ -2893,15 +2956,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Indatacore",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/indatacore/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "INEO",
@@ -2961,15 +3024,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/inyad.inc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/inyad_morocco",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "JORO",
@@ -2990,15 +3053,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/p/Joro-Cash-61573850802680",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/jorocash_officiel",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "KAYROS",
@@ -3151,7 +3214,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "KONTA",
@@ -3340,7 +3403,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAZMA",
@@ -3397,15 +3460,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/mediclic.ma",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/mediclic.maroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MO7SB",
@@ -3586,15 +3649,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/oratechnologiesma",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/ora.technologies",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ORCHED",
@@ -4150,7 +4213,7 @@
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "TRINNV",
@@ -4184,7 +4247,7 @@
     "monitor": "high",
     "website": {
       "url": "https://upay.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -4196,15 +4259,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/UPayMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/upaymaroc",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "VOVE",
@@ -4261,15 +4324,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Wafr.maroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wafr.app/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WASIT",
@@ -4377,15 +4440,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/p/Woliz-61582023994578",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wolizglobal",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "YAKEEY",
@@ -4572,15 +4635,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/AlAmanamicrofinanceMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/alamana_microfinance/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "KARAMA",
@@ -4745,15 +4808,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/AttawfiqOfficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/attawfiqmicrofinance/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-09"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATTFAC",
@@ -5040,7 +5103,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.darsalaf.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/dar-salaf",
@@ -5049,15 +5115,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/darsalaf",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/darsalaf/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DIAC",
@@ -5105,15 +5171,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/EQDOM.OFFICIEL",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/eqdom_maroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FINCRD",
@@ -5358,15 +5424,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Maghrebail",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/maghrebail/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MARFAC",
@@ -5512,15 +5578,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/SalafinMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/salafin.officiel/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "SOFAC",
@@ -5543,15 +5609,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/SofacMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/sofac.officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SOGFIN",
@@ -5784,15 +5850,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Wafaimmobiliermaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wafaimmobilier.officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WAFBL",
@@ -5815,15 +5881,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/p/Wafabail-61578488752957",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wafabailofficiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WAFSLF",
@@ -5849,15 +5915,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/wafasalaf",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wafasalaf/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ZAKOUR",
@@ -5887,18 +5953,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://afma.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/afmagroup",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/AfmaGroup",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/afma.group/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AFRFIR",
@@ -5909,18 +5984,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.africafirstassist.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/saham-assistance",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/100057399611387",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/africafirstassist/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ALLMAR",
@@ -5997,18 +6081,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.atlantasanad.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/atlantasanad",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/AtlantaSanad",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/atlantasanad/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATLRE",
@@ -6041,18 +6134,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.axa.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/axa-assurance-maroc",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/AXAAssuranceMaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/axaassurancemaroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BABFES",
@@ -6085,18 +6187,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.cat.co.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/catassuranceetreassurance",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/CATAssuranceEtReassurance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/catassuranceetreassurance/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CNISAA",
@@ -6151,18 +6262,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mamda-mcma.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mamda",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/mutuellemamda",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/mamda.officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MAMMCM",
@@ -6195,18 +6315,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mai.co.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maroc-assistanceinternationale",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/mai.assistance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/marocassistance.officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MCMA",
@@ -6217,18 +6346,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mamda-mcma.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mcma",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/mutuellemcma",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/mcma.officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "PHEASS",
@@ -6261,18 +6399,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.rmaassurance.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/rma-assurance",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/royalemarocainedassurance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/rma.assurance/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SANMAR",
@@ -6283,18 +6430,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://sanlamallianz.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/sanlammaroc",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/sanlamallianzmaroc",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/sanlamallianz_maroc/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WAFASS",
@@ -6305,18 +6461,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.wafaassurance.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/wafa-assurance",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/Wafa.Assurance",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/wafassurance/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CASBOU",
@@ -6327,18 +6492,27 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.casablanca-bourse.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/casablancabourse",
         "verified": false
       },
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/BourseDeCasablanca",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/bourse_de_casablanca/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CMI",
@@ -6363,15 +6537,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/cmi.co.ma",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/cmimaroc/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-17"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHKINF",
@@ -6384,7 +6558,7 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.checkinfo.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -6394,15 +6568,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/checkinfo.ma",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/checkinfomaroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CRDINF",
@@ -6467,7 +6641,7 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.m2mgroup.com",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -6482,15 +6656,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/m2mgroupcompany",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/m2m_group/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-17"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MARCLR",
@@ -6645,15 +6819,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/acapsetvous",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/acaps_et_vous/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ADD",
@@ -7224,7 +7398,7 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.poste.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -7237,15 +7411,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/GroupeBaridAlMaghrib",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/baridalmaghrib.officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CMR",
@@ -8339,15 +8513,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/financesmaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/financesmaroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINJUS",
@@ -8404,7 +8578,7 @@
     "monitor": "normal",
     "website": {
       "url": "https://www.mmsp.gov.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": {
@@ -8417,15 +8591,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/Reformeadministration",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/ministere_tnra/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MINIET",

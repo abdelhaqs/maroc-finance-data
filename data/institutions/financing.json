@@ -22,15 +22,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/AlAmanamicrofinanceMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/alamana_microfinance/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "KARAMA",
@@ -187,15 +187,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/AttawfiqOfficiel",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/attawfiqmicrofinance/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-09"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "ATTFAC",
@@ -469,7 +469,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.darsalaf.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/dar-salaf",
@@ -478,15 +481,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/darsalaf",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/darsalaf/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "DIAC",
@@ -532,15 +535,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/EQDOM.OFFICIEL",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/eqdom_maroc/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "FINCRD",
@@ -775,15 +778,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Maghrebail",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/maghrebail/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MARFAC",
@@ -922,15 +925,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/SalafinMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/salafin.officiel/",
-        "verified": false
+        "verified": true
       }
     },
-    "verified": false,
-    "last_update": "2026-12-16"
+    "verified": true,
+    "last_update": "2026-12-20"
   },
   {
     "code": "SOFAC",
@@ -952,15 +955,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/SofacMaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/sofac.officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SOGFIN",
@@ -1183,15 +1186,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Wafaimmobiliermaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wafaimmobilier.officiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WAFBL",
@@ -1213,15 +1216,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/p/Wafabail-61578488752957",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wafabailofficiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "WAFSLF",
@@ -1246,15 +1249,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/wafasalaf",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/wafasalaf/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ZAKOUR",
