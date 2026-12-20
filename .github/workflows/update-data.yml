@@ -1,0 +1,68 @@
+name: Update data
+# After a pull request is merged (or anything is pushed to main):
+# rebuild data/all.json, commit it if it changed, and close the
+# verification issues of institutions that are now fully verified.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/institutions/**"
+      - "data/categories.json"
+      - "scripts/build.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild data/all.json
+        run: python scripts/build.py
+
+      - name: Commit data/all.json if it changed
+        run: |
+          if git diff --quiet -- data/all.json; then
+            echo "data/all.json already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/all.json
+          git commit -m "Rebuild data/all.json after ${GITHUB_SHA::7}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Close issues of verified institutions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'EOF'
+          import json, re, subprocess
+          repo = subprocess.os.environ["GITHUB_REPOSITORY"]
+          verified = {e["code"] for e in json.load(open("data/all.json", encoding="utf-8")) if e.get("verified")}
+          issues = json.loads(subprocess.check_output(
+              ["gh", "issue", "list", "-R", repo, "--state", "open", "--label", "needs-verification",
+               "--limit", "1000", "--json", "number,title"]))
+          for i in issues:
+              m = re.search(r"\(([A-Z0-9]{3,6})\)$", i["title"])
+              if m and m.group(1) in verified:
+                  subprocess.run(["gh", "issue", "close", str(i["number"]), "-R", repo, "--reason", "completed",
+                                  "--comment", f"Closed automatically: `{m.group(1)}` is now `verified: true` in data/all.json."],
+                                 check=True)
+                  print(f"closed #{i['number']} {m.group(1)}")
+          EOF
