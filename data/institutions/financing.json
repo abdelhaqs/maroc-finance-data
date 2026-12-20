@@ -330,16 +330,16 @@
       },
       "x": {
         "url": "https://x.com/GroupeCDG",
-        "verified": false
+        "verified": true
       },
       "facebook": {
-        "url": "https://www.facebook.com/www.cdg.ma",
-        "verified": false
+        "url": "https://www.facebook.com/GroupeCDG",
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CAMLSG",
@@ -378,7 +378,7 @@
       },
       "x": {
         "url": "https://x.com/CdgInvest",
-        "verified": false
+        "verified": true
       },
       "facebook": null,
       "instagram": null

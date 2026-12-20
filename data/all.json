@@ -610,7 +610,7 @@
       },
       "x": {
         "url": "https://x.com/CDGCapital_News",
-        "verified": false
+        "verified": true
       },
       "facebook": null,
       "instagram": null
@@ -4987,16 +4987,16 @@
       },
       "x": {
         "url": "https://x.com/GroupeCDG",
-        "verified": false
+        "verified": true
       },
       "facebook": {
-        "url": "https://www.facebook.com/www.cdg.ma",
-        "verified": false
+        "url": "https://www.facebook.com/GroupeCDG",
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CAMLSG",
@@ -5037,7 +5037,7 @@
       },
       "x": {
         "url": "https://x.com/CdgInvest",
-        "verified": false
+        "verified": true
       },
       "facebook": null,
       "instagram": null
@@ -6104,13 +6104,13 @@
     },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/ask-assurance-gras-savoye",
-        "verified": false
+        "url": "https://www.linkedin.com/company/ask-gras-savoye",
+        "verified": true
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/askgsmaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },

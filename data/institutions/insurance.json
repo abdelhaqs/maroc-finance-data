@@ -118,13 +118,13 @@
     },
     "socials": {
       "linkedin": {
-        "url": "https://www.linkedin.com/company/ask-assurance-gras-savoye",
-        "verified": false
+        "url": "https://www.linkedin.com/company/ask-gras-savoye",
+        "verified": true
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/askgsmaroc",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },
