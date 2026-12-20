@@ -69,16 +69,22 @@
     "monitor": "high",
     "website": {
       "url": "https://www.arabbank.ma",
-      "verified": false
+      "verified": true
     },
     "socials": {
       "linkedin": null,
       "x": null,
-      "facebook": null,
-      "instagram": null
+      "facebook": {
+        "url": "https://www.facebook.com/ArabBank",
+        "verified": false
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/arabbank/",
+        "verified": false
+      }
     },
     "verified": false,
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ARREDA",
@@ -97,12 +103,12 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/ArredaBank",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-20"
   },
   {
     "code": "AIB",
@@ -166,18 +172,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://attijaricib.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/attijari-cib",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SABAD",
@@ -230,7 +239,7 @@
     "activity": null,
     "monitor": "high",
     "website": {
-      "url": "https://www.bankalyousr.ma",
+      "url": "https://www.alyousr.ma",
       "verified": false
     },
     "socials": {
@@ -241,15 +250,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/AlYousrBank",
-        "verified": false
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/bank_al_yousr/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "ASSAFA",
@@ -355,18 +364,30 @@
     "status": "listed",
     "activity": null,
     "monitor": "high",
-    "website": null,
+    "website": {
+      "url": "https://www.groupebcp.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/banque-populaire-maroc",
         "verified": false
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/BP_Maroc",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/PopulaireEtDigitale",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/banque_populaire_officiel/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BCPSS",
@@ -390,7 +411,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BMCEK",
@@ -412,12 +433,12 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/bmcecapitalBOA",
-        "verified": false
+        "verified": true
       },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BMCI",
@@ -441,16 +462,16 @@
         "verified": false
       },
       "facebook": {
-        "url": "https://www.facebook.com/bmcigroupebnpparibas",
-        "verified": false
+        "url": "https://www.facebook.com/bmciofficiel",
+        "verified": true
       },
       "instagram": {
         "url": "https://www.instagram.com/bmciofficiel/",
-        "verified": false
+        "verified": true
       }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "NAJMAH",
@@ -496,27 +517,36 @@
   },
   {
     "code": "BTI",
-    "name": "BTI Bank",
+    "name": "Bank Al Karam (ex BTI Bank)",
     "category": "participatory_bank",
     "parent": "BOA",
     "status": "listed",
     "activity": null,
     "monitor": "high",
     "website": {
-      "url": "https://www.btibank.ma",
-      "verified": true
+      "url": "https://www.bankalkaram.ma",
+      "verified": false
     },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bankalkaram",
         "verified": false
       },
-      "x": null,
-      "facebook": null,
-      "instagram": null
+      "x": {
+        "url": "https://x.com/BankAlKaram",
+        "verified": false
+      },
+      "facebook": {
+        "url": "https://www.facebook.com/BankAlKaram",
+        "verified": true
+      },
+      "instagram": {
+        "url": "https://www.instagram.com/bankalkaram/",
+        "verified": true
+      }
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CAIXA",
@@ -564,7 +594,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CFG",
@@ -621,7 +651,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CIH",
@@ -879,6 +909,6 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   }
 ]
