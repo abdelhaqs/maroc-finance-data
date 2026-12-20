@@ -13,13 +13,26 @@
 | `activity` | Short description |
 | `monitor` | `high`, `normal` or `off`: how closely the skills follow it |
 | `website` | `{url, verified}` or `null` |
-| `socials` | `linkedin`, `x`, `facebook`, `instagram`: each `{url, verified}` or `null` |
+| `socials` | `linkedin`, `x`, `facebook`, `instagram`: each `{url, verified}` or `null`, plus the optional activity fields below |
 | `verified` | `true` only when every link of the institution is verified |
 | `last_update` | Last change, `YYYY-MM-DD` |
 
 `group` is not written in the institution files: it is the file name, and the script adds it to `all.json`.
 
-LinkedIn can also have `last_post` (a date, a month, or `no posts`), `last_post_checked`, and `other_pages` (extra pages of the same institution).
+Every social page (LinkedIn, X, Facebook, Instagram) can also have:
+
+| Field | Meaning |
+|---|---|
+| `last_post` | Date of the latest post: `YYYY-MM-DD`, `YYYY-MM` when only the month is known, or `no posts` |
+| `last_post_checked` | Day the page was last looked at, `YYYY-MM-DD` |
+
+The two go together: a page has both or neither. A page with neither shows as *not checked* in [social-activity.md](social-activity.md). Update `last_post_checked` every time the page is checked, even when `last_post` stays the same.
+
+LinkedIn can also have `other_pages` (extra pages of the same institution).
+
+## Social activity report
+
+`python scripts/build.py` also writes [docs/social-activity.md](social-activity.md): the latest post of every social page of the institutions whose `monitor` is not `off`. A page is *quiet* when its latest post is `social_quiet_months` (in `data/categories.json`, 6 by default) or more months older than `last_post_checked`, or when it has `no posts`.
 
 ## Post
 

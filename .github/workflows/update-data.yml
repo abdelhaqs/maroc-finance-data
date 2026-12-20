@@ -1,7 +1,7 @@
 name: Update data
 # After a pull request is merged (or anything is pushed to main):
-# rebuild data/all.json, commit it if it changed, and close the
-# verification issues of institutions that are now fully verified.
+# rebuild data/all.json and docs/social-activity.md, commit them if they
+# changed, and close the verification issues of institutions that are now fully verified.
 on:
   push:
     branches: [main]
@@ -31,19 +31,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Rebuild data/all.json
+      - name: Rebuild data/all.json and docs/social-activity.md
         run: python scripts/build.py
 
-      - name: Commit data/all.json if it changed
+      - name: Commit the built files if they changed
         run: |
-          if git diff --quiet -- data/all.json; then
-            echo "data/all.json already up to date"
+          git add -N docs/social-activity.md
+          if git diff --quiet -- data/all.json docs/social-activity.md; then
+            echo "data/all.json and docs/social-activity.md already up to date"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/all.json
-          git commit -m "Rebuild data/all.json after ${GITHUB_SHA::7}"
+          git add data/all.json docs/social-activity.md
+          git commit -m "Rebuild data/all.json and docs/social-activity.md after ${GITHUB_SHA::7}"
           git pull --rebase origin main
           git push origin HEAD:main
 

@@ -24,5 +24,6 @@
     "other": "Outside the segments above"
   },
   "monitor": ["high", "normal", "off"],
-  "status": ["listed", "merged_into_parent", "former", "licence_withdrawn", "activity_transferred", "dissolved"]
+  "status": ["listed", "merged_into_parent", "former", "licence_withdrawn", "activity_transferred", "dissolved"],
+  "social_quiet_months": 6
 }
