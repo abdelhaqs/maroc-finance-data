@@ -11,7 +11,9 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/apep.ma",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": null,
@@ -35,13 +37,17 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/morocco-fintech-center",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-20",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": null,
       "instagram": {
         "url": "https://www.instagram.com/moroccofintechcenter/",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-09-27",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,

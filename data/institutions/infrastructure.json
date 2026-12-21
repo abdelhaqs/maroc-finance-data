@@ -14,16 +14,22 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/casablancabourse",
-        "verified": false
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/BourseDeCasablanca",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/bourse_de_casablanca/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -51,11 +57,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/cmi.co.ma",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/cmimaroc/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": true,
@@ -76,16 +86,22 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/checkinfo",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/checkinfo.ma",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-10-31",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/checkinfomaroc/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-10-31",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -106,12 +122,16 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/creditinfomaroc",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-14",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/Creditinfomorocco/",
-        "verified": true
+        "verified": true,
+        "last_post": "2025-03-31",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": null
     },
@@ -133,11 +153,15 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/hps",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/HPS_worldwide",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": null,
       "instagram": null
@@ -166,15 +190,21 @@
       },
       "x": {
         "url": "https://x.com/M2MGroup",
-        "verified": false
+        "verified": false,
+        "last_post": "2013-03-13",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/m2mgroupcompany",
-        "verified": true
+        "verified": true,
+        "last_post": "2020-04-25",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/m2m_group/",
-        "verified": true
+        "verified": true,
+        "last_post": "2018-05-16",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -195,15 +225,21 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maroclear",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/maroclear_csd",
-        "verified": true
+        "verified": true,
+        "last_post": "2024-06-14",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/p/Maroclear-100063506682731",
-        "verified": false
+        "verified": false,
+        "last_post": "2024-04-10",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": null
     },
@@ -225,12 +261,16 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/quantik-dbcb",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/p/Quantik-Credit-Bureau-Maroc-100067873759393",
-        "verified": false
+        "verified": false,
+        "last_post": "2018-03-07",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": null
     },
@@ -258,7 +298,9 @@
       },
       "x": {
         "url": "https://x.com/s2mworldwide",
-        "verified": true
+        "verified": true,
+        "last_post": "2025-08-04",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": null,
       "instagram": null
@@ -307,7 +349,9 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/valendirofficial",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": null,

@@ -14,19 +14,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/acaps-officiel",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-14",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/ACAPS_officiel",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-04",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/acapsetvous",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/acaps_et_vous/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -47,11 +55,15 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/agence-de-developpement-du-digital",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/ADD_MAROC",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/ADDMorocco",
@@ -617,15 +629,21 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/ammc",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/ammc_news",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/ammcnews",
-        "verified": false
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": null
     },
@@ -647,11 +665,15 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bank-al-maghrib",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/BankAlMaghrib",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": null,
       "instagram": null
@@ -674,19 +696,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/groupe-poste-maroc",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/gbaridalmaghrib",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/GroupeBaridAlMaghrib",
-        "verified": true
+        "verified": true,
+        "last_post": "2022-11-06",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/baridalmaghrib.officiel/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -1991,19 +2021,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/financesmaroc",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/financesmaroc",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/financesmaroc",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/financesmaroc/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -2075,19 +2113,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/reformeadministration",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/Ministere_TNRA",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/Reformeadministration",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/ministere_tnra/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -2876,7 +2922,9 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/tgrmaroc",
-        "verified": true
+        "verified": true,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": null,

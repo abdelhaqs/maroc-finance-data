@@ -14,16 +14,22 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/al-akhdar-bank",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-11-29",
+        "last_post_checked": "2026-12-20"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/alakhdarbanque",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-01",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/al_akhdar_bank/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-01",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -44,16 +50,22 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/al-barid-bank",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-20"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/albaridbankofficiel",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/albaridbank.officiel/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": true,
@@ -76,11 +88,15 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/ArabBank",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/arabbank/",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-20",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -103,7 +119,9 @@
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/ArredaBank",
-        "verified": true
+        "verified": true,
+        "last_post": "2019-10-11",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": null
     },
@@ -146,19 +164,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/attijariwafa-bank",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-13",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/AttijariwafaB",
-        "verified": false
+        "verified": false,
+        "last_post": "2016-01-19",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/AttijariwafabankGroupe",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/attijariwafabank.officiel/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -179,7 +205,9 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/attijari-cib",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "x": null,
       "facebook": null,
@@ -245,16 +273,22 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bank-al-yousr-recrutement",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-20"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/AlYousrBank",
-        "verified": true
+        "verified": true,
+        "last_post": "2025-12-20",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/bank_al_yousr/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-11-13",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -275,16 +309,22 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bank-assafa",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-13",
+        "last_post_checked": "2026-12-20"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/BankAssafaOfficielle",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/bank_assafa/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": true,
@@ -305,19 +345,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bank-of-africa-bmce-group",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/Bank_OfAfrica",
-        "verified": false
+        "verified": false,
+        "last_post": "2025-07-08",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/BMCEBankOfAfrica",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/bank_of_africa/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -338,19 +386,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bcp-bank",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/BP_Maroc",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/PopulaireEtDigitale",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/banque_populaire_officiel/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -371,19 +427,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/banque-populaire-maroc",
-        "verified": false
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-21"
       },
       "x": {
         "url": "https://x.com/BP_Maroc",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/PopulaireEtDigitale",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/banque_populaire_officiel/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -404,7 +468,9 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/mediafinance",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-11",
+        "last_post_checked": "2026-12-20"
       },
       "x": null,
       "facebook": null,
@@ -428,12 +494,16 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bmce-capital",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-13",
+        "last_post_checked": "2026-12-20"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/bmcecapitalBOA",
-        "verified": true
+        "verified": true,
+        "last_post": "2025-04-09",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": null
     },
@@ -455,7 +525,9 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bmciofficiel",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-06",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/BMCI_BNPP",
@@ -463,11 +535,15 @@
       },
       "facebook": {
         "url": "https://www.facebook.com/bmciofficiel",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/bmciofficiel/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -530,19 +606,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/bankalkaram",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/BankAlKaram",
-        "verified": false
+        "verified": false,
+        "last_post": "2025-09-05",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/BankAlKaram",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/bankalkaram/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -584,11 +668,15 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cdg-capital",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-07",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/CDGCapital_News",
-        "verified": true
+        "verified": true,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": null,
       "instagram": null
@@ -611,19 +699,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cfg-bank",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/CFG_Bank",
-        "verified": false
+        "verified": false,
+        "last_post": "2022-06-02",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/CFGBank",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/cfg_bank/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-10",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -644,7 +740,9 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/chaabi-international-bank-offshore",
-        "verified": false
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": null,
@@ -668,19 +766,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/cihbank",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/cihbank",
-        "verified": false
+        "verified": false,
+        "last_post": "2024-11-07",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/cihbank",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/cihbankma/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -722,19 +828,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/credit-agricole-du-maroc",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-13",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/Credit_Agri_mar",
-        "verified": false
+        "verified": false,
+        "last_post": "2021-10-06",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/CreditAgricoleduMaroc",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/creditagricolemaroc/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-11",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -755,19 +869,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/credit-du-maroc",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/creditdumaroc",
-        "verified": false
+        "verified": false,
+        "last_post": "2018-07-25",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/creditdumaroc",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/credit_du_maroc/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -788,19 +910,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/dar-al-amane",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-17",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/DarAlAmane",
-        "verified": true
+        "verified": true,
+        "last_post": "2020-08-19",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/DarAlAmane.ma",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/daralamane.ma/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-16",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -842,19 +972,27 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/saham-bank-officiel",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-18",
+        "last_post_checked": "2026-12-20"
       },
       "x": {
         "url": "https://x.com/saham_bank",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-02-18",
+        "last_post_checked": "2026-12-21"
       },
       "facebook": {
         "url": "https://www.facebook.com/sahambankofficiel",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/sahambankofficiel/",
-        "verified": true
+        "verified": true,
+        "last_post": "2026-12-19",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -875,16 +1013,22 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/umniabank",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-12-15",
+        "last_post_checked": "2026-12-20"
       },
       "x": null,
       "facebook": {
         "url": "https://www.facebook.com/UmniaBank",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-11-11",
+        "last_post_checked": "2026-12-20"
       },
       "instagram": {
         "url": "https://www.instagram.com/umnia_bank/",
-        "verified": false
+        "verified": false,
+        "last_post": "2026-11-11",
+        "last_post_checked": "2026-12-21"
       }
     },
     "verified": false,
@@ -902,7 +1046,9 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/union-marocaine-de-banques-s-a-",
-        "verified": false
+        "verified": false,
+        "last_post": "no posts",
+        "last_post_checked": "2026-12-21"
       },
       "x": null,
       "facebook": null,
