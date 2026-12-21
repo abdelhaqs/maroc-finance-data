@@ -2,18 +2,18 @@
 
 Built by `python scripts/build.py` from `data/institutions/`. Do not edit by hand.
 
-Latest post on each social page of the 253 institutions with `monitor` set to `high` or `normal`. The 107 institutions with `monitor: off` are left out.
+Latest post on each social page of the 248 institutions with `monitor` set to `high` or `normal`. The 112 institutions with `monitor: off` are left out.
 
 A page is **quiet** when its latest post is 6 months or more older than the day it was checked, or when it has no posts. Change the limit with `social_quiet_months` in `data/categories.json`. A month-only date counts as the last day of that month.
 
 | Pages | Count |
 |---|---|
 | Active | 329 |
-| Quiet | 142 |
-| Not checked yet | 6 |
-| No page in the data | 535 |
+| Quiet | 140 |
+| Not checked yet | 15 |
+| No page in the data | 508 |
 
-## Quiet pages (142)
+## Quiet pages (140)
 
 | Institution | Code | Group | Page | Last post | Checked |
 |---|---|---|---|---|---|
@@ -43,7 +43,6 @@ A page is **quiet** when its latest post is 6 months or more older than the day 
 | Bab Rizq Jameel | `BABRZQ` | financing | [Facebook](https://www.facebook.com/BabRizqJameelMaroc) | 2025-04-22 | 2026-12-20 |
 | CDG Invest | `CDGINV` | financing | [X](https://x.com/CdgInvest) | 2021-10-19 | 2026-12-21 |
 | Dar Ad-Damane | `DARDMN` | financing | [LinkedIn](https://www.linkedin.com/company/dar-ad-damane) | no posts | 2026-12-21 |
-| Diac Salaf | `DIAC` | financing | [LinkedIn](https://www.linkedin.com/company/diac-salaf-s-a-) | no posts | 2026-12-21 |
 | Fondation Ardi | `ARDI` | financing | [Facebook](https://www.facebook.com/p/Fondation-Ardi-100063718763355) | 2016-12-31 | 2026-12-20 |
 | Fondation Ardi | `ARDI` | financing | [Instagram](https://www.instagram.com/ardimicrofinance/) | 2025-06-07 | 2026-12-21 |
 | Jaïda | `JAIDA` | financing | [Facebook](https://www.facebook.com/jaida.maroc1) | 2018-03-20 | 2026-12-20 |
@@ -54,7 +53,6 @@ A page is **quiet** when its latest post is 6 months or more older than the day 
 | Maroc Leasing | `MARLSG` | financing | [LinkedIn](https://www.linkedin.com/company/maroc-leasing) | no posts | 2026-12-21 |
 | Sonac | `SONAC` | financing | [LinkedIn](https://www.linkedin.com/company/societe-nordafricaine-de-credit-sonac) | no posts | 2026-12-21 |
 | Tamwilcom (ex CCG) | `TMWLC` | financing | [Facebook](https://www.facebook.com/TamwilcomMaroc) | 2023-09-09 | 2026-12-20 |
-| Taslif | `TASLIF` | financing | [LinkedIn](https://www.linkedin.com/company/taslif) | no posts | 2026-12-21 |
 | Wafasalaf | `WAFSLF` | financing | [X](https://x.com/Wafasalaf) | 2024-02-16 | 2026-12-21 |
 | 9or3a Cash | `9OR3A` | fintechs | [LinkedIn](https://www.linkedin.com/company/9or3a-cash) | no posts | 2026-12-21 |
 | ACAL Solutions | `ACAL` | fintechs | [LinkedIn](https://www.linkedin.com/company/acal-solutions) | no posts | 2026-12-17 |
@@ -211,18 +209,16 @@ Each cell is the date of the latest post, linked to the page. `not checked` mean
 | Attadamoune Micro-Finance | `ATDMN` | financing | normal | – | [2026-11-18](https://www.facebook.com/p/Association-attadamoune-micro-finance-100069892610750) | – | – |
 | Attawfiq Micro-Finance (ex Fondation BP) | `ATWFQ` | financing | normal | – | **[2024-03-11](https://www.facebook.com/AttawfiqOfficiel)** quiet | **[2023-09-20](https://www.instagram.com/attawfiqmicrofinance/)** quiet | – |
 | Attijari Factoring Maroc | `ATTFAC` | financing | normal | – | – | – | – |
-| AXA Crédit (ex Acred) | `AXACR` | financing | normal | [2026-12-14](https://www.linkedin.com/company/stellantissalaf) | – | – | – |
+| AXA Crédit (ex Acred) | `AXACR` | financing | normal | [2026-12-14](https://www.linkedin.com/company/stellantissalaf) | [not checked](https://www.facebook.com/Stellantissalaf) | – | – |
 | Bab Rizq Jameel | `BABRZQ` | financing | normal | – | **[2025-04-22](https://www.facebook.com/BabRizqJameelMaroc)** quiet | – | – |
 | BMCI Leasing | `BMCILS` | financing | normal | – | – | – | – |
 | Caisse de Dépôt et de Gestion | `CDG` | financing | normal | [2026-12-16](https://www.linkedin.com/company/cdgmaroc) | [2026-11-27](https://www.facebook.com/GroupeCDG) | – | [2026-12-08](https://x.com/GroupeCDG) |
 | CAM Leasing | `CAMLSG` | financing | normal | – | – | – | – |
 | CDG Invest | `CDGINV` | financing | normal | [2026-12-14](https://www.linkedin.com/company/cdg-invest) | – | – | **[2021-10-19](https://x.com/CdgInvest)** quiet |
-| Cetelem Maroc | `CETLM` | financing | normal | – | – | – | – |
 | Chaabi Leasing | `CHBLSG` | financing | normal | – | – | – | – |
 | Crédit du Maroc Leasing et Factoring | `CDMLSG` | financing | normal | – | – | – | – |
 | Dar Ad-Damane | `DARDMN` | financing | normal | **[no posts](https://www.linkedin.com/company/dar-ad-damane)** quiet | – | – | – |
 | Dar Salaf | `DRSLF` | financing | normal | [2026-10](https://www.linkedin.com/company/dar-salaf) | [2026-10-11](https://www.facebook.com/darsalaf) | [2026-10-11](https://www.instagram.com/darsalaf/) | – |
-| Diac Salaf | `DIAC` | financing | normal | **[no posts](https://www.linkedin.com/company/diac-salaf-s-a-)** quiet | – | – | – |
 | Eqdom | `EQDOM` | financing | normal | [2026-12-20](https://www.linkedin.com/company/eqdom) | [2026-12-18](https://www.facebook.com/EQDOM.OFFICIEL) | [2026-12-18](https://www.instagram.com/eqdom_maroc/) | – |
 | Finacred | `FINCRD` | financing | normal | – | – | – | – |
 | Finéa (ex CMM) | `FINEA` | financing | normal | [2026-12-18](https://www.linkedin.com/company/finea-groupe-cdg) | [2026-12-17](https://www.facebook.com/Finea.CDG) | – | – |
@@ -230,7 +226,6 @@ Each cell is the date of the latest post, linked to the page. `not checked` mean
 | Fondation Arrawaj | `ARWAJ` | financing | normal | [2026-12-17](https://www.linkedin.com/company/fondation-arrawaj) | [2026-12-18](https://www.facebook.com/fondationarrawaj) | [2026-12-18](https://www.instagram.com/fondationarrawaj/) | – |
 | Fondation Micro-Crédit du Nord | `FMCN` | financing | normal | – | – | – | – |
 | Fonds Mohammed VI pour l'Investissement | `FMVI` | financing | normal | [2026-12-13](https://www.linkedin.com/company/fonds-mohammed-vi-pour-l-investissement) | – | – | – |
-| Inmaa | `INMAA` | financing | normal | – | – | – | – |
 | Jaïda | `JAIDA` | financing | normal | [2026-11](https://www.linkedin.com/company/fonds-jaida) | **[2018-03-20](https://www.facebook.com/jaida.maroc1)** quiet | – | – |
 | Maghrebail | `MGRBL` | financing | normal | **[no posts](https://www.linkedin.com/company/maghrebail)** quiet | **[2025-05-20](https://www.facebook.com/Maghrebail)** quiet | **[2024-08-21](https://www.instagram.com/maghrebail/)** quiet | – |
 | Maroc Factoring | `MARFAC` | financing | normal | **[no posts](https://www.linkedin.com/company/maroc-factoring-sa)** quiet | – | – | – |
@@ -240,13 +235,11 @@ Each cell is the date of the latest post, linked to the page. `not checked` mean
 | Salaf | `SALAF` | financing | normal | – | – | – | – |
 | Salafin | `SALFIN` | financing | normal | [2026-11-30](https://www.linkedin.com/company/salafin-sa-groupe-bmce-bank) | [2026-12-20](https://www.facebook.com/SalafinMaroc) | [2026-12-20](https://www.instagram.com/salafin.officiel/) | – |
 | Sofac Crédit | `SOFAC` | financing | normal | [2026-12-18](https://www.linkedin.com/company/sofac-sa) | [2026-12-17](https://www.facebook.com/SofacMaroc) | [2026-12-17](https://www.instagram.com/sofac.officiel/) | – |
-| Sogefinancement | `SOGFIN` | financing | normal | – | – | – | – |
 | Sogelease Maroc (Saham Leasing) | `SOGLSE` | financing | normal | – | – | – | – |
 | Sonac | `SONAC` | financing | normal | **[no posts](https://www.linkedin.com/company/societe-nordafricaine-de-credit-sonac)** quiet | – | – | – |
 | Sorec Crédit | `SOREC` | financing | normal | – | – | – | – |
 | Tamwil El Fellah | `TMWFEL` | financing | normal | – | – | – | – |
 | Tamwilcom (ex CCG) | `TMWLC` | financing | normal | [2026-12-19](https://www.linkedin.com/company/tamwilcom-maroc) | **[2023-09-09](https://www.facebook.com/TamwilcomMaroc)** quiet | – | [2026-12-18](https://x.com/tamwilcom_maroc) |
-| Taslif | `TASLIF` | financing | normal | **[no posts](https://www.linkedin.com/company/taslif)** quiet | – | – | – |
 | Tawada | `TAWADA` | financing | normal | – | – | – | – |
 | Vivalis (ex Assalaf Chaabi) | `VIVAL` | financing | normal | [2026-12-18](https://www.linkedin.com/company/vivalis-salaf---groupe-banque-populaire) | [2026-06-26](https://www.facebook.com/salafvivalis) | [2026-06-26](https://www.instagram.com/vivalis_salaf/) | – |
 | Wafa Immobilier (Attijari Immobilier) | `WAFIMM` | financing | normal | [2026-12-19](https://www.linkedin.com/company/wafa-immobilier-officiel) | [2026-12-18](https://www.facebook.com/Wafaimmobiliermaroc) | [2026-12-18](https://www.instagram.com/wafaimmobilier.officiel/) | – |
@@ -272,7 +265,7 @@ Each cell is the date of the latest post, linked to the page. `not checked` mean
 | CourtiZen | `CRTZN` | fintechs | high | **[no posts](https://www.linkedin.com/company/courtizen-ma)** quiet | – | – | – |
 | Cypherleak | `CYPHER` | fintechs | high | **[2026-05](https://www.linkedin.com/company/cypherleak)** quiet | – | – | – |
 | Dar Attamwil | `DARATM` | fintechs | high | **[2026-04](https://www.linkedin.com/company/dar-attamwil)** quiet | [2026-12-16](https://www.facebook.com/p/Dar-Attamwil-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-100057570934359) | **[2025-01-17](https://www.instagram.com/darattamwil)** quiet | – |
-| Daret | `DARET` | fintechs | high | [2026-11](https://www.linkedin.com/company/daretapp) | – | – | – |
+| Daret | `DARET` | fintechs | high | [2026-11](https://www.linkedin.com/company/daretapp) | – | [not checked](https://www.instagram.com/daret.io) | [not checked](https://x.com/daretapp) |
 | Dashy | `DASHY` | fintechs | high | [2026-10](https://www.linkedin.com/company/dashypay) | [2026-12-11](https://www.facebook.com/profile.php?id=61590146800050) | [2026-12-13](https://www.instagram.com/dashypay/) | [2026-10-19](https://x.com/Dashypay1) |
 | Dealkhir | `DEALKH` | fintechs | high | [2026-11](https://www.linkedin.com/company/dealkhir) | [2026-06-23](https://web.facebook.com/Dealkhir/) | [2026-06-23](https://www.instagram.com/dealkhir.ma/) | – |
 | Detroit Funding | `DETROI` | fintechs | high | [2026-09](https://www.linkedin.com/company/detroit-funding) | – | – | – |
@@ -294,7 +287,7 @@ Each cell is the date of the latest post, linked to the page. `not checked` mean
 | Global Transactions Solutions (GTS) | `GTS` | fintechs | high | [2026-09](https://www.linkedin.com/company/trainvestment) | – | – | **[no posts](https://x.com/GTS20182018)** quiet |
 | Guppy | `GUPPY` | fintechs | high | [2026-11](https://www.linkedin.com/company/aiguppy) | – | – | – |
 | Gwala | `GWALA` | fintechs | high | **[no posts](https://www.linkedin.com/company/gwalaco)** quiet | – | **[2025-03-30](https://www.instagram.com/gwala_co)** quiet | – |
-| HappyTaux | `HPTAUX` | fintechs | high | **[no posts](https://www.linkedin.com/company/happytaux)** quiet | – | – | – |
+| HappyTaux | `HPTAUX` | fintechs | high | **[no posts](https://www.linkedin.com/company/happytaux)** quiet | [not checked](https://www.facebook.com/people/HappyTaux/61571821655811/) | [not checked](https://www.instagram.com/happytaux) | – |
 | Hsabati | `HSABTI` | fintechs | high | [2026-06](https://www.linkedin.com/company/hsabati) | **[2026-05-27](https://www.facebook.com/hsabati)** quiet | **[2026-04-21](https://www.instagram.com/hsabati_maroc/)** quiet | **[no posts](https://twitter.com/hsabati_maroc)** quiet |
 | INDATACORE | `INDATA` | fintechs | high | [2026-12-16](https://www.linkedin.com/company/indatacore) | **[no posts](https://www.facebook.com/Indatacore)** quiet | **[2022-02-22](https://www.instagram.com/indatacore/)** quiet | – |
 | INEO | `INEO` | fintechs | high | [2026-12-12](https://www.linkedin.com/company/ineo-app) | [2026-12-09](https://www.facebook.com/profile.php?id=100076477209235) | [2026-12-09](https://www.instagram.com/ineo_app/) | – |
@@ -314,7 +307,7 @@ Each cell is the date of the latest post, linked to the page. `not checked` mean
 | Manageo | `MANAGO` | fintechs | high | [2026-11](https://www.linkedin.com/company/manageoio) | [2026-12-17](https://www.facebook.com/manageo.io) | [2026-12-17](https://www.instagram.com/manageo.io) | **[2016-09-08](https://x.com/manageo_ma)** quiet |
 | Mazma | `MAZMA` | fintechs | high | **[no posts](https://www.linkedin.com/company/mazma)** quiet | **[2024-10-25](https://www.facebook.com/Mazma.Maroc)** quiet | – | – |
 | MEDICLIC | `MEDCLC` | fintechs | high | [2026-09](https://www.linkedin.com/company/mediclicpro) | **[no posts](https://www.facebook.com/mediclic.ma)** quiet | [2026-09-17](https://www.instagram.com/mediclic.maroc/) | – |
-| Mo7asib | `MO7SB` | fintechs | high | – | – | – | – |
+| Mo7asib | `MO7SB` | fintechs | high | – | – | [not checked](https://www.instagram.com/mo7asib.ma) | – |
 | MOASHEER.MA | `MOASHR` | fintechs | high | [2026-12-12](https://www.linkedin.com/company/moasheer-ma-li) | – | – | – |
 | MyLegal | `MYLEG` | fintechs | high | [2026-12-10](https://www.linkedin.com/company/mylegal-maroc) | – | [2026-11-30](https://www.instagram.com/mylegal_maroc/) | – |
 | NFC Retail | `NFCRTL` | fintechs | high | [2026-11](https://www.linkedin.com/company/nfc-retail) | – | – | – |
@@ -329,7 +322,7 @@ Each cell is the date of the latest post, linked to the page. `not checked` mean
 | PayTic | `PAYTIC` | fintechs | high | [2026-12-15](https://www.linkedin.com/company/paytic) | – | – | [2026-09-03](https://x.com/PayTicConnect) |
 | Premium Technology and Services (PTS) | `PTS` | fintechs | high | [2026-12-14](https://www.linkedin.com/company/ptsmaroc) | – | – | – |
 | Rapid Intelligence | `RAPID` | fintechs | high | – | – | – | – |
-| SADAD | `SADAD` | fintechs | high | – | – | – | – |
+| SADAD | `SADAD` | fintechs | high | – | – | [not checked](https://www.instagram.com/sadad.ma) | – |
 | Sahl Financial | `SAHLF` | fintechs | high | [2026-12-10](https://www.linkedin.com/company/sahl-financial) | – | – | – |
 | Sawt Pay (Dyadeo) | `SAWTPY` | fintechs | high | [2026-12-03](https://www.linkedin.com/company/dyadeomaroc) | – | – | – |
 | Skills & Smart | `SKLSM` | fintechs | high | **[no posts](https://www.linkedin.com/company/skills-and-smart)** quiet | **[2024-06-16](https://www.facebook.com/Skillsandsmart)** quiet | – | – |
@@ -342,12 +335,12 @@ Each cell is the date of the latest post, linked to the page. `not checked` mean
 | Talaty | `TALATY` | fintechs | high | **[no posts](https://www.linkedin.com/company/talaty)** quiet | – | – | – |
 | tesselate Group | `TESSEL` | fintechs | high | [2026-12-15](https://www.linkedin.com/company/tesselategroup) | – | – | – |
 | Tookeez | `TOOKZ` | fintechs | high | [2026-12-10](https://www.linkedin.com/company/tookeez) | [2026-12-18](https://www.facebook.com/tookeez.officiel) | [2026-12-18](https://www.instagram.com/tookeez.officiel/) | – |
-| Trinnova Solutions | `TRINNV` | fintechs | high | – | – | – | – |
+| Trinnova Solutions | `TRINNV` | fintechs | high | [not checked](https://www.linkedin.com/company/tinnova-solutions) | – | – | – |
 | UPay | `UPAY` | fintechs | high | **[no posts](https://www.linkedin.com/company/upaymaroc)** quiet | **[2026-02-12](https://www.facebook.com/UPayMaroc)** quiet | **[2026-02-12](https://www.instagram.com/upaymaroc)** quiet | – |
 | VOVE ID | `VOVE` | fintechs | high | [2026-12-16](https://www.linkedin.com/company/voveid) | – | **[2024-04-19](https://www.instagram.com/voveid/)** quiet | – |
 | Waly Cash (ex WafR) | `WAFR` | fintechs | high | [2026-09](https://www.linkedin.com/company/walycash) | **[2024-02-19](https://www.facebook.com/Wafr.maroc)** quiet | **[2024-02-19](https://www.instagram.com/wafr.app/)** quiet | – |
 | Wasit | `WASIT` | fintechs | high | [2026-09](https://www.linkedin.com/company/wasit-green) | – | – | – |
-| WeTamwil | `WETMWL` | fintechs | high | – | – | – | – |
+| WeTamwil | `WETMWL` | fintechs | high | – | – | [not checked](https://www.instagram.com/wetamwil) | – |
 | Wisapay | `WISAPY` | fintechs | high | **[2026-04](https://www.linkedin.com/company/wisapay-bnpl)** quiet | **[2025-01-20](https://www.facebook.com/people/WisaPay/61569287107451/)** quiet | **[2025-01-20](https://www.instagram.com/wisapay/)** quiet | **[2025-01-20](https://x.com/WisaPay_BNPL)** quiet |
 | WOLIZ | `WOLIZ` | fintechs | high | [2026-12-10](https://www.linkedin.com/company/woliz) | [2026-11-04](https://www.facebook.com/p/Woliz-61582023994578) | [2026-12-09](https://www.instagram.com/wolizglobal) | – |
 | Yakeey | `YAKEEY` | fintechs | high | [2026-12-16](https://www.linkedin.com/company/yakeey) | [2026-12-18](https://www.facebook.com/Yakeey) | [2026-12-18](https://www.instagram.com/yakeey.officiel) | **[2024-02-27](https://x.com/_Yakeey)** quiet |

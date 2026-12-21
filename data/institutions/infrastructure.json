@@ -261,7 +261,7 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/quantik-dbcb",
-        "verified": false,
+        "verified": true,
         "last_post": "2026-11",
         "last_post_checked": "2026-12-21"
       },
@@ -275,7 +275,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "S2M",
