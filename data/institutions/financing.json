@@ -236,14 +236,17 @@
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/stellantissalaf",
-        "verified": false
+        "verified": true
       },
       "x": null,
-      "facebook": null,
+      "facebook": {
+        "url": "https://www.facebook.com/Stellantissalaf",
+        "verified": true
+      },
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "BABRZQ",
@@ -391,9 +394,9 @@
     "name": "Cetelem Maroc",
     "category": "consumer_finance",
     "parent": null,
-    "status": "listed",
+    "status": "activity_transferred",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "https://www.cetelem.ma",
       "verified": false
@@ -405,7 +408,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "CHBLSG",
@@ -502,9 +505,9 @@
     "name": "Diac Salaf",
     "category": "consumer_finance",
     "parent": null,
-    "status": "listed",
+    "status": "dissolved",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "http://www.diac.ma",
       "verified": false
@@ -721,9 +724,9 @@
     "name": "Inmaa",
     "category": "microfinance",
     "parent": null,
-    "status": "listed",
+    "status": "licence_withdrawn",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "https://www.inmaa.ma",
       "verified": false
@@ -735,7 +738,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "JAIDA",
@@ -802,18 +805,21 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://marocfactoring.com",
+      "verified": true
+    },
     "socials": {
       "linkedin": {
         "url": "https://www.linkedin.com/company/maroc-factoring-sa",
-        "verified": false
+        "verified": true
       },
       "x": null,
       "facebook": null,
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "MARLSG",
@@ -847,7 +853,10 @@
     "status": "listed",
     "activity": null,
     "monitor": "normal",
-    "website": null,
+    "website": {
+      "url": "https://www.mobilize-fs.ma",
+      "verified": true
+    },
     "socials": {
       "linkedin": null,
       "x": null,
@@ -855,7 +864,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SAFAC",
@@ -976,9 +985,9 @@
     "name": "Sogefinancement",
     "category": "consumer_finance",
     "parent": "SAHAM",
-    "status": "listed",
+    "status": "dissolved",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "https://www.sogefinancement.ma",
       "verified": false
@@ -990,7 +999,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SOGLSE",
@@ -1001,8 +1010,8 @@
     "activity": null,
     "monitor": "normal",
     "website": {
-      "url": "https://www.sogelease.ma",
-      "verified": false
+      "url": "https://sahamleasing.com",
+      "verified": true
     },
     "socials": {
       "linkedin": null,
@@ -1011,7 +1020,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-11-21"
+    "last_update": "2026-12-20"
   },
   {
     "code": "SONAC",
@@ -1105,9 +1114,9 @@
     "name": "Taslif",
     "category": "consumer_finance",
     "parent": null,
-    "status": "listed",
+    "status": "activity_transferred",
     "activity": null,
-    "monitor": "normal",
+    "monitor": "off",
     "website": {
       "url": "https://www.taslif.ma",
       "verified": false
@@ -1122,7 +1131,7 @@
       "instagram": null
     },
     "verified": false,
-    "last_update": "2026-12-16"
+    "last_update": "2026-12-20"
   },
   {
     "code": "TAWADA",
