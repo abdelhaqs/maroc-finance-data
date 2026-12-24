@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "code": "APEP",
+    "name": "APEP (Association Professionnelle des Etablissements de Paiement)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/apep.ma/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MFC",
+    "name": "Morocco Fintech Center",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/morocco-fintech-center/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  }
+]

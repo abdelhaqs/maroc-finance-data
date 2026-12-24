@@ -6,7 +6,33 @@
       "url": "https://recrutement.alamana.org.ma/AgirhCV/ihmg/Mycv/Login/GRecrut_Offres2.aspx",
       "verified": false
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/alamana-microfinance-maroc/jobs/",
+      "verified": true
+    },
     "note": "Linked from alamana.org.ma, but the address did not load on 2026-12-24",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "KARAMA",
+    "name": "Al Karama",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/fondation-al-karama/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AXACR",
+    "name": "AXA Crédit (ex Acred)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/stellantissalaf/jobs/",
+      "verified": true
+    },
+    "note": null,
     "last_update": "2026-12-24"
   },
   {
@@ -17,7 +43,121 @@
       "verified": true,
       "offers_url": "https://recrutement.cdg.ma/Agirhcv/ihmg/Mycv/Login/GRecrut_Offres2.aspx"
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cdgmaroc/jobs/",
+      "verified": true
+    },
     "note": "Offers are on recrutement.cdg.ma, which showed a maintenance notice",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CDGINV",
+    "name": "CDG Invest",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cdg-invest/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "DARDMN",
+    "name": "Dar Ad-Damane",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/dar-ad-damane/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "DRSLF",
+    "name": "Dar Salaf",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/dar-salaf/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "DIAC",
+    "name": "Diac Salaf",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/diac-salaf-s-a-/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "EQDOM",
+    "name": "Eqdom",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/eqdom/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "FINEA",
+    "name": "Finéa (ex CMM)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/finea-groupe-cdg/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ARDI",
+    "name": "Fondation Ardi",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ardi-microfinance/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ARWAJ",
+    "name": "Fondation Arrawaj",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/fondation-arrawaj/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "FMVI",
+    "name": "Fonds Mohammed VI pour l'Investissement",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/fonds-mohammed-vi-pour-l-investissement/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "JAIDA",
+    "name": "Jaïda",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/fonds-jaida/jobs/",
+      "verified": false
+    },
+    "note": null,
     "last_update": "2026-12-24"
   },
   {
@@ -30,6 +170,32 @@
       "last_post": "2026-03-09",
       "last_post_checked": "2026-12-24",
       "open_offers": 6
+    },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/maghrebail/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MARFAC",
+    "name": "Maroc Factoring",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/maroc-factoring-sa/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MARLSG",
+    "name": "Maroc Leasing",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/maroc-leasing/jobs/",
+      "verified": true
     },
     "note": null,
     "last_update": "2026-12-24"
@@ -44,6 +210,10 @@
       "last_post_checked": "2026-12-24",
       "open_offers": 0
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/salafin-sa-groupe-bmce-bank/jobs/",
+      "verified": true
+    },
     "note": null,
     "last_update": "2026-12-24"
   },
@@ -57,7 +227,22 @@
       "last_post_checked": "2026-12-24",
       "open_offers": 5
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/sofac-sa/jobs/",
+      "verified": false
+    },
     "note": "Offers show an expiry date, not a publication date",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SONAC",
+    "name": "Sonac",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/societe-nordafricaine-de-credit-sonac/jobs/",
+      "verified": false
+    },
+    "note": null,
     "last_update": "2026-12-24"
   },
   {
@@ -70,7 +255,44 @@
       "last_post_checked": "2026-12-24",
       "open_offers": 3
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/tamwilcom-maroc/jobs/",
+      "verified": true
+    },
     "note": "The 3 offers closed on 2026-12-17",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "TASLIF",
+    "name": "Taslif",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/taslif/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "VIVAL",
+    "name": "Vivalis (ex Assalaf Chaabi)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/vivalis-salaf---groupe-banque-populaire/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "WAFIMM",
+    "name": "Wafa Immobilier (Attijari Immobilier)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/wafa-immobilier-officiel/jobs/",
+      "verified": false
+    },
+    "note": null,
     "last_update": "2026-12-24"
   },
   {
@@ -80,7 +302,22 @@
       "url": "https://www.wafabail.ma/talents-carriere",
       "verified": true
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/wafa-bail/jobs/",
+      "verified": false
+    },
     "note": "No list of offers; applications go by email",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "WAFSLF",
+    "name": "Wafasalaf",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/wafasalaf/jobs/",
+      "verified": false
+    },
+    "note": null,
     "last_update": "2026-12-24"
   }
 ]

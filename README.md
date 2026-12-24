@@ -5,7 +5,7 @@ Database of banks, fintechs and public institutions in Morocco, with their websi
 | Folder or file | Content | Edit by hand? |
 |---|---|---|
 | `data/institutions/` | One file per group of institutions | Yes |
-| `data/careers/` | Careers page of each institution, one file per group | Yes |
+| `data/careers/` | Job sources of each institution (careers page and LinkedIn jobs), one file per group | Yes |
 | `data/all.json` | All institutions together, read by the skills | No, built by the script |
 | `data/candidates.json` | Names found but not yet reviewed | Yes |
 | `data/rejected.json` | Names reviewed and left out, with the reason | Yes |
@@ -15,7 +15,7 @@ Database of banks, fintechs and public institutions in Morocco, with their websi
 | `skills/` | Copy of each Claude skill | When a skill changes |
 | `docs/fields.md` | Field definitions | When the format changes |
 | `docs/social-activity.md` | Latest post on each social page, with quiet pages flagged | No, built by the script |
-| `docs/careers.md` | Careers pages with their latest job offer | No, built by the script |
+| `docs/careers.md` | Careers pages and LinkedIn jobs, with their latest job offer | No, built by the script |
 
 ## Add or change an institution
 

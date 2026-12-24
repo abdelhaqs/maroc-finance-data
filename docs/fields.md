@@ -36,17 +36,20 @@ LinkedIn can also have `other_pages` (extra pages of the same institution).
 
 ## Careers page
 
-`data/careers/<group>.json` holds the careers (recruitment) page of institutions, one file per group, with the same group names as `data/institutions/`. An institution goes in the file of its own group. A group with no careers page yet has `[]`.
+`data/careers/<group>.json` holds the job sources of institutions, one file per group: their careers (recruitment) page and their LinkedIn Jobs tab, with the same group names as `data/institutions/`. An institution goes in the file of its own group. A group with no careers page yet has `[]`.
 
 | Field | Meaning |
 |---|---|
 | `code` | Institution code, as in `data/institutions/` |
 | `name` | Same name as in `data/institutions/` |
-| `careers` | The careers page: `{url, verified}` plus the optional fields below |
+| `careers` | The careers page on the institution's own site: `{url, verified}` plus the optional fields below, or `null` |
+| `linkedin_jobs` | Second source: the Jobs tab of the institution's LinkedIn page, `{url, verified}` plus the same optional fields, or `null` |
 | `note` | Short remark, such as where the offers really are, or `null` |
 | `last_update` | Last change, `YYYY-MM-DD` |
 
-`careers` can also have:
+An entry needs `careers`, `linkedin_jobs` or both. The `linkedin_jobs` URL is always the LinkedIn page in `data/institutions/` plus `/jobs/`, and its `verified` follows that page: the build fails if the two drift apart, so update both when a LinkedIn page changes.
+
+`careers` and `linkedin_jobs` can also have:
 
 | Field | Meaning |
 |---|---|
