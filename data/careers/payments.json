@@ -1,0 +1,25 @@
+[
+  {
+    "code": "BARCSH",
+    "name": "Barid Cash",
+    "careers": {
+      "url": "https://www.baridcash.ma/nous-rejoindre/",
+      "verified": true
+    },
+    "note": "Application form, no list of offers",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CSHPLS",
+    "name": "Cash Plus",
+    "careers": {
+      "url": "https://careers.cashplus.ma/fr",
+      "verified": true,
+      "last_post": "undated",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 5
+    },
+    "note": "Offers show no publication date",
+    "last_update": "2026-12-24"
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "code": "ABB",
+    "name": "Al Barid Bank",
+    "careers": {
+      "url": "https://recrutement-ext.albaridbank.ma/recrutement-externe/public/display/list-offers",
+      "verified": true,
+      "last_post": "no posts",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 0
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ASSAFA",
+    "name": "Bank Assafa",
+    "careers": {
+      "url": "https://recrutement.bankassafa.com/",
+      "verified": true,
+      "offers_url": "https://recrutement.bankassafa.com/offers/",
+      "last_post": "no posts",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 0
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "BCP",
+    "name": "Banque Centrale Populaire (Groupe BCP)",
+    "careers": {
+      "url": "https://www.groupebcp.com/fr/carri%C3%A8res",
+      "verified": false
+    },
+    "note": "Page held behind a security check, not read on 2026-12-24",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "BMCEK",
+    "name": "BMCE Capital",
+    "careers": {
+      "url": "https://www.bmcecapital.com/carrieres/espace-candidat-et-stagiaire",
+      "verified": true
+    },
+    "note": "Candidate and intern page, no list of offers",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "BMCI",
+    "name": "BMCI",
+    "careers": {
+      "url": "https://www.bmci.ma/recrutement/",
+      "verified": true,
+      "offers_url": "https://carriere.bmci.ma/",
+      "last_post": "no posts",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 0
+    },
+    "note": "Offers are on carriere.bmci.ma",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CFG",
+    "name": "CFG Bank",
+    "careers": {
+      "url": "https://carrieres.cfgbank.com/",
+      "verified": true,
+      "offers_url": "https://carrieres.cfgbank.com/jobs",
+      "last_post": "undated",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 17
+    },
+    "note": "Offers show no publication date",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CAM",
+    "name": "Crédit Agricole du Maroc",
+    "careers": {
+      "url": "https://www.creditagricole.ma/fr/capital-humain",
+      "verified": true,
+      "offers_url": "https://www.creditagricole.ma/fr/capital-humain/offres-emploi",
+      "last_post": "2026-07-24",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 9
+    },
+    "note": "HR section; offers are on the offres-emploi page",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CDM",
+    "name": "Crédit du Maroc",
+    "careers": {
+      "url": "https://www.creditdumaroc.ma/institutionnel/pourquoi-nous-rejoindre",
+      "verified": true
+    },
+    "note": "Offers are on the group's MyTalent platform, not on this page",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SAHAM",
+    "name": "Saham Bank (ex Société Générale Maroc)",
+    "careers": {
+      "url": "https://www.sahambank.com/nous-connaitre/nous-rejoindre/",
+      "verified": true
+    },
+    "note": "HR page with an application form, no list of offers",
+    "last_update": "2026-12-24"
+  }
+]
