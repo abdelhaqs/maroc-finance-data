@@ -77,12 +77,15 @@
   {
     "code": "DMNCSH",
     "name": "Damane Cash",
-    "careers": null,
+    "careers": {
+      "url": "https://damanecash.ma/recrutement/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/damane-cash/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -99,23 +102,29 @@
   {
     "code": "LANAC",
     "name": "Lana Cash",
-    "careers": null,
+    "careers": {
+      "url": "https://lanacash.ma/nous-recrutons/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/lana-cash/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "MTT",
     "name": "M2T (Maroc Traitement de Transactions)",
-    "careers": null,
+    "careers": {
+      "url": "https://m2t.ma/nous-rejoindre/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/maroc-traitement-de-transactions/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -143,23 +152,29 @@
   {
     "code": "NAPS",
     "name": "NAPS",
-    "careers": null,
+    "careers": {
+      "url": "https://naps.ma/carrieres/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/naps-maroc-officiel/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "PAYTEN",
     "name": "Pay10",
-    "careers": null,
+    "careers": {
+      "url": "https://www.pay10.ma/carrieres",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/pay10-maroc/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {

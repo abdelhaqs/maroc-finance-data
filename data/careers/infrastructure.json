@@ -2,12 +2,16 @@
   {
     "code": "CASBOU",
     "name": "Casablanca Bourse",
-    "careers": null,
+    "careers": {
+      "url": "https://www.casablanca-bourse.com/apropos/jobs",
+      "verified": false,
+      "offers_url": "https://www.casablanca-bourse.com/carrieres/jobs"
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/casablancabourse/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -46,12 +50,15 @@
   {
     "code": "HPS",
     "name": "HPS",
-    "careers": null,
+    "careers": {
+      "url": "https://www.hps-worldwide.com/careers",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/hps/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -68,12 +75,15 @@
   {
     "code": "MARCLR",
     "name": "Maroclear",
-    "careers": null,
+    "careers": {
+      "url": "https://www.maroclear.com/fr/capital-humain",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/maroclear/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "HR page. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -90,12 +100,15 @@
   {
     "code": "S2M",
     "name": "S2M",
-    "careers": null,
+    "careers": {
+      "url": "https://s2m.global/fr/carrieres/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/s2m/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "On another domain than the recorded website. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
