@@ -2,12 +2,15 @@
   {
     "code": "AKHDAR",
     "name": "Al Akhdar Bank",
-    "careers": null,
+    "careers": {
+      "url": "https://www.alakhdarbank.ma/carrieres",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/al-akhdar-bank/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -30,23 +33,29 @@
   {
     "code": "AWB",
     "name": "Attijariwafa bank",
-    "careers": null,
+    "careers": {
+      "url": "https://www.attijariwafabank.com/fr/emploi-carrieres",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/attijariwafa-bank/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "ATTBAN",
     "name": "Attijariwafa bank CIB",
-    "careers": null,
+    "careers": {
+      "url": "https://corporate.attijariwafa.net/recrutement/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/attijari-cib/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "On another domain than the recorded website. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -92,12 +101,15 @@
   {
     "code": "BOA",
     "name": "Bank of Africa (ex BMCE Bank)",
-    "careers": null,
+    "careers": {
+      "url": "https://www.bankofafrica.ma/fr/groupe/nos-metiers",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/bank-of-africa-bmce-group/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Jobs overview page; some offers are on bankofafrica.csod.com. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -117,12 +129,15 @@
   {
     "code": "BANPOP",
     "name": "Banque Populaire du Maroc (Groupe)",
-    "careers": null,
+    "careers": {
+      "url": "https://www.groupebcp.com/fr/carri%C3%A8res/nos-opportunit%C3%A9s-de-carri%C3%A8re",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/banque-populaire-maroc/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Page of Groupe BCP. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -211,12 +226,15 @@
   {
     "code": "CIH",
     "name": "CIH Bank",
-    "careers": null,
+    "careers": {
+      "url": "https://recrutement.cihbank.ma/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/cihbank/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -279,12 +297,15 @@
   {
     "code": "UMNIA",
     "name": "Umnia Bank",
-    "careers": null,
+    "careers": {
+      "url": "https://recrutement.umniabank.ma/front-offres.html",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/umniabank/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -296,6 +317,17 @@
       "verified": false
     },
     "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "FEC",
+    "name": "Fonds d'Équipement Communal",
+    "careers": {
+      "url": "https://www.fec.ma/Rejoindre-notre-Banque-7-126.html",
+      "verified": false
+    },
+    "linkedin_jobs": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   }
 ]

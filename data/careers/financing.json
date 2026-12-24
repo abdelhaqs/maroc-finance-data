@@ -16,12 +16,15 @@
   {
     "code": "KARAMA",
     "name": "Al Karama",
-    "careers": null,
+    "careers": {
+      "url": "https://alkarama-mc.org.ma/recrutement/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/fondation-al-karama/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -53,12 +56,16 @@
   {
     "code": "CDGINV",
     "name": "CDG Invest",
-    "careers": null,
+    "careers": {
+      "url": "https://cdginvest.ma/espace-talent/",
+      "verified": false,
+      "offers_url": "https://cdginvest.ma/espace-talent/offres-demploi/"
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/cdg-invest/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -108,12 +115,15 @@
   {
     "code": "FINEA",
     "name": "Finéa (ex CMM)",
-    "careers": null,
+    "careers": {
+      "url": "https://www.finea.ma/offre-emploi",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/finea-groupe-cdg/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -130,23 +140,30 @@
   {
     "code": "ARWAJ",
     "name": "Fondation Arrawaj",
-    "careers": null,
+    "careers": {
+      "url": "https://fondation-arrawaj.ma/espace-carriere/",
+      "verified": false,
+      "offers_url": "https://carrieres.fondation-arrawaj.ma/offres"
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/fondation-arrawaj/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "FMVI",
     "name": "Fonds Mohammed VI pour l'Investissement",
-    "careers": null,
+    "careers": {
+      "url": "https://www.fm6i.ma/fr/carrieres",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/fonds-mohammed-vi-pour-l-investissement/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -181,12 +198,15 @@
   {
     "code": "MARFAC",
     "name": "Maroc Factoring",
-    "careers": null,
+    "careers": {
+      "url": "https://marocfactoring.com/carrieres/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/maroc-factoring-sa/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -276,23 +296,29 @@
   {
     "code": "VIVAL",
     "name": "Vivalis (ex Assalaf Chaabi)",
-    "careers": null,
+    "careers": {
+      "url": "https://www.vivalis.ma/formulaire-de-candidature",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/vivalis-salaf---groupe-banque-populaire/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Application form. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "WAFIMM",
     "name": "Wafa Immobilier (Attijari Immobilier)",
-    "careers": null,
+    "careers": {
+      "url": "https://recrutement.wafaimmobilier.com/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/wafa-immobilier-officiel/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -312,12 +338,27 @@
   {
     "code": "WAFSLF",
     "name": "Wafasalaf",
-    "careers": null,
+    "careers": {
+      "url": "https://www.wafasalaf.ma/fr/carrieres",
+      "verified": false,
+      "offers_url": "https://recrutement.wafasalaf.ma/jobseeker/preview/offers/"
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/wafasalaf/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SOGLSE",
+    "name": "Sogelease Maroc (Saham Leasing)",
+    "careers": {
+      "url": "https://www.sahamleasing.com/carrieres",
+      "verified": false
+    },
+    "linkedin_jobs": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   }
 ]

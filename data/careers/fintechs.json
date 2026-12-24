@@ -90,12 +90,15 @@
   {
     "code": "ALYA",
     "name": "Alya (Alya Pay)",
-    "careers": null,
+    "careers": {
+      "url": "https://www.alyapay.com/fr/careers",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/alyapay/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -376,12 +379,15 @@
   {
     "code": "FANTAS",
     "name": "Fantastic",
-    "careers": null,
+    "careers": {
+      "url": "https://jobs.fantastic.ma/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/fantastic.app/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -431,12 +437,15 @@
   {
     "code": "GTS",
     "name": "Global Transactions Solutions (GTS)",
-    "careers": null,
+    "careers": {
+      "url": "https://www.gtx-solutions.com/a-propos-de-global-transactions-solutions/nous-rejoindre/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/trainvestment/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -508,12 +517,15 @@
   {
     "code": "INYAD",
     "name": "inyad",
-    "careers": null,
+    "careers": {
+      "url": "https://inyad.com/fr/carrieres",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/inyad/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -530,12 +542,15 @@
   {
     "code": "KENZUP",
     "name": "Kenz’up",
-    "careers": null,
+    "careers": {
+      "url": "https://www.kenzup.com/careers",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/kenz-up/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -651,12 +666,15 @@
   {
     "code": "MYLEG",
     "name": "MyLegal",
-    "careers": null,
+    "careers": {
+      "url": "https://mylegal.ma/rejoignez-nous",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/mylegal-maroc/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -695,12 +713,15 @@
   {
     "code": "ORA",
     "name": "ORA Technologies",
-    "careers": null,
+    "careers": {
+      "url": "https://oratechnologies.io/careers",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/ora-technologies-sas/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "On another domain than the recorded website. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -761,12 +782,15 @@
   {
     "code": "SAHLF",
     "name": "Sahl Financial",
-    "careers": null,
+    "careers": {
+      "url": "https://sahlfinancial.com/fr/careers",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/sahl-financial/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -959,12 +983,15 @@
   {
     "code": "WOLIZ",
     "name": "WOLIZ",
-    "careers": null,
+    "careers": {
+      "url": "https://career.woliz.com/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/woliz/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -1014,12 +1041,15 @@
   {
     "code": "ZIRYA",
     "name": "Zirya",
-    "careers": null,
+    "careers": {
+      "url": "https://zirya.ai/careers",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/zirya/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {

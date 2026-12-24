@@ -2,23 +2,29 @@
   {
     "code": "AFMGRO",
     "name": "AFMA Group",
-    "careers": null,
+    "careers": {
+      "url": "https://afma.ma/carrieres-chez-afma/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/afmagroup/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "AFRFIR",
     "name": "Africa First Assist",
-    "careers": null,
+    "careers": {
+      "url": "https://www.africafirstassist.com/devenir-collaborateur/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/saham-assistance/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -35,12 +41,15 @@
   {
     "code": "ALLITM",
     "name": "Allianz Trade au Maroc",
-    "careers": null,
+    "careers": {
+      "url": "https://www.allianz-trade.com/fr_MA/decouvrir_allianz_trade/careers.html",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/eulerhermesacmar/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -57,34 +66,43 @@
   {
     "code": "ATLASS",
     "name": "AtlantaSanad Assurance",
-    "careers": null,
+    "careers": {
+      "url": "https://www.atlantasanad.ma/apropos-atlantasanad/recrutement",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/atlantasanad/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "ATLRE",
     "name": "Atlantic Re",
-    "careers": null,
+    "careers": {
+      "url": "https://www.atlanticre.ma/opportunites-de-carrieres/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/atlanticre/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "AXAASS",
     "name": "AXA Assurance Maroc",
-    "careers": null,
+    "careers": {
+      "url": "https://axa.ma/carrieres",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/axa-assurance-maroc/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -101,12 +119,15 @@
   {
     "code": "CATASS",
     "name": "CAT Assurance et Réassurance",
-    "careers": null,
+    "careers": {
+      "url": "https://www.cat.co.ma/fr/a-propos/capital-humain",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/catassuranceetreassurance/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "HR page. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -156,12 +177,15 @@
   {
     "code": "MARASS",
     "name": "Maroc Assistance Internationale",
-    "careers": null,
+    "careers": {
+      "url": "https://mai.co.ma/depot-d-une-candidature-spontanee",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/maroc-assistanceinternationale/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Spontaneous application form. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
@@ -189,34 +213,43 @@
   {
     "code": "RMAROY",
     "name": "RMA - Royale Marocaine d'Assurance",
-    "careers": null,
+    "careers": {
+      "url": "https://rma-recrutement.ma/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/rma-assurance/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "On another domain than the recorded website. Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "SANMAR",
     "name": "SanlamAllianz Maroc",
-    "careers": null,
+    "careers": {
+      "url": "https://sanlamallianz.ma/fr/offres-d-emploi/",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/sanlammaroc/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   },
   {
     "code": "WAFASS",
     "name": "Wafa Assurance",
-    "careers": null,
+    "careers": {
+      "url": "https://www.wafaassurance.ma/fr/compagnie-assurance-maroc/emploi-recrutement",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/wafa-assurance/jobs/",
       "verified": false
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   }
 ]

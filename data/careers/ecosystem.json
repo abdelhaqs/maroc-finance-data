@@ -13,12 +13,15 @@
   {
     "code": "MFC",
     "name": "Morocco Fintech Center",
-    "careers": null,
+    "careers": {
+      "url": "https://www.mfc.ma/offres-recrutement",
+      "verified": false
+    },
     "linkedin_jobs": {
       "url": "https://www.linkedin.com/company/morocco-fintech-center/jobs/",
       "verified": true
     },
-    "note": null,
+    "note": "Found by Google search on 2026-12-24, page not opened",
     "last_update": "2026-12-24"
   }
 ]
