@@ -1,0 +1,86 @@
+[
+  {
+    "code": "AMANA",
+    "name": "Al Amana Microfinance",
+    "careers": {
+      "url": "https://recrutement.alamana.org.ma/AgirhCV/ihmg/Mycv/Login/GRecrut_Offres2.aspx",
+      "verified": false
+    },
+    "note": "Linked from alamana.org.ma, but the address did not load on 2026-12-24",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CDG",
+    "name": "Caisse de Dépôt et de Gestion",
+    "careers": {
+      "url": "https://www.cdg.ma/fr/rejoignez-nous",
+      "verified": true,
+      "offers_url": "https://recrutement.cdg.ma/Agirhcv/ihmg/Mycv/Login/GRecrut_Offres2.aspx"
+    },
+    "note": "Offers are on recrutement.cdg.ma, which showed a maintenance notice",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MGRBL",
+    "name": "Maghrebail",
+    "careers": {
+      "url": "https://www.maghrebail.ma/recrutement/",
+      "verified": true,
+      "offers_url": "https://www.maghrebail.ma/recrutement/offres-d-emploi/",
+      "last_post": "2026-03-09",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 6
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SALFIN",
+    "name": "Salafin",
+    "careers": {
+      "url": "https://www.salafin.com/corporate/carrieres/nos-offres",
+      "verified": true,
+      "last_post": "no posts",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 0
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SOFAC",
+    "name": "Sofac Crédit",
+    "careers": {
+      "url": "https://recrutement.sofac.ma/",
+      "verified": true,
+      "last_post": "undated",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 5
+    },
+    "note": "Offers show an expiry date, not a publication date",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "TMWLC",
+    "name": "Tamwilcom (ex CCG)",
+    "careers": {
+      "url": "https://www.tamwilcom.ma/carrieres",
+      "verified": true,
+      "last_post": "2026-12-02",
+      "last_post_checked": "2026-12-24",
+      "open_offers": 3
+    },
+    "note": "The 3 offers closed on 2026-12-17",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "WAFBL",
+    "name": "Wafabail",
+    "careers": {
+      "url": "https://www.wafabail.ma/talents-carriere",
+      "verified": true
+    },
+    "note": "No list of offers; applications go by email",
+    "last_update": "2026-12-24"
+  }
+]

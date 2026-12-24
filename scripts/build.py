@@ -1,6 +1,7 @@
-"""Check data/institutions/*.json, build data/all.json and docs/social-activity.md.
+"""Check data/institutions/*.json and data/careers/*.json, build data/all.json,
+docs/social-activity.md and docs/careers.md.
 
-python scripts/build.py          check, then write data/all.json and docs/social-activity.md
+python scripts/build.py          check, then write the built files
 python scripts/build.py --check  check only (fails if a built file is out of date)
 """
 import calendar, json, re, sys
@@ -11,11 +12,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 REPORT = ROOT / "docs" / "social-activity.md"
+CAREERS_REPORT = ROOT / "docs" / "careers.md"
 cfg = json.loads((DATA / "categories.json").read_text(encoding="utf-8"))
 REQUIRED = {"code", "name", "category", "parent", "status", "activity", "monitor",
             "website", "socials", "verified", "last_update"}
 NETWORKS = {"linkedin", "x", "facebook", "instagram"}
 LAST_POST = re.compile(r"\d{4}-\d{2}(-\d{2})?|no posts")
+CAREERS_LAST_POST = re.compile(r"\d{4}-\d{2}(-\d{2})?|no posts|undated")
+CAREERS_REQUIRED = {"code", "name", "careers", "note", "last_update"}
 DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
 errors, rows = [], []
 
@@ -32,7 +36,7 @@ def latest_day(value):
     return date(y, m, d[0] if d else calendar.monthrange(y, m)[1])
 
 
-def check_activity(who, network, page):
+def check_activity(who, network, page, pattern=LAST_POST, allowed="YYYY-MM-DD, YYYY-MM or 'no posts'"):
     """last_post and last_post_checked are optional on every page, but go together."""
     post, checked = page.get("last_post"), page.get("last_post_checked")
     if post is None and checked is None:
@@ -40,14 +44,14 @@ def check_activity(who, network, page):
     if post is None or checked is None:
         errors.append(f"{who}: {network} needs both last_post and last_post_checked")
         return
-    if not isinstance(post, str) or not LAST_POST.fullmatch(post):
-        errors.append(f"{who}: {network} last_post '{post}' must be YYYY-MM-DD, YYYY-MM or 'no posts'")
+    if not isinstance(post, str) or not pattern.fullmatch(post):
+        errors.append(f"{who}: {network} last_post '{post}' must be {allowed}")
         return
     if not isinstance(checked, str) or not DAY.fullmatch(checked):
         errors.append(f"{who}: {network} last_post_checked '{checked}' must be YYYY-MM-DD")
         return
     try:
-        if post != "no posts" and earliest_day(post) > date.fromisoformat(checked):
+        if post not in ("no posts", "undated") and earliest_day(post) > date.fromisoformat(checked):
             errors.append(f"{who}: {network} last_post {post} is after last_post_checked {checked}")
     except ValueError as e:
         errors.append(f"{who}: {network} bad date ({e})")
@@ -84,6 +88,50 @@ pages = Counter(r["socials"]["linkedin"]["url"].lower() for r in rows if r["soci
 errors += [f"code {c} is used {n} times" for c, n in codes.items() if n > 1]
 errors += [f"LinkedIn page {u} is used {n} times" for u, n in pages.items() if n > 1]
 errors += [f"{r['code']}: parent '{r['parent']}' does not exist" for r in rows if r["parent"] and r["parent"] not in codes]
+
+# ---------- Careers pages: data/careers/<group>.json ----------
+
+by_code = {r["code"]: r for r in rows}
+careers = []
+for group in cfg["groups"]:
+    path = DATA / "careers" / f"{group}.json"
+    if not path.exists():
+        errors.append(f"data/careers/{group}.json is missing (use [] when the group has no careers page yet)")
+        continue
+    for c in json.loads(path.read_text(encoding="utf-8")):
+        who = f"careers/{group}.json / {c.get('code')} {c.get('name')}"
+        missing = CAREERS_REQUIRED - c.keys()
+        if missing:
+            errors.append(f"{who}: missing {sorted(missing)}")
+            continue
+        inst = by_code.get(c["code"])
+        if not inst:
+            errors.append(f"{who}: code does not exist in data/institutions/")
+            continue
+        if inst["group"] != group:
+            errors.append(f"{who}: institution is in {inst['group']}.json, so its careers page goes in careers/{inst['group']}.json")
+        if c["name"] != inst["name"]:
+            errors.append(f"{who}: name must be '{inst['name']}', as in data/institutions/")
+        page = c["careers"]
+        if not isinstance(page, dict) or not re.match(r"https?://\S+$", page.get("url", "")):
+            errors.append(f"{who}: careers needs a url")
+            continue
+        if not isinstance(page.get("verified"), bool):
+            errors.append(f"{who}: careers verified must be true or false")
+        if page.get("offers_url") and not re.match(r"https?://\S+$", page["offers_url"]):
+            errors.append(f"{who}: bad offers_url {page['offers_url']}")
+        check_activity(who, "careers", page, CAREERS_LAST_POST, "YYYY-MM-DD, YYYY-MM, 'no posts' or 'undated'")
+        offers = page.get("open_offers")
+        if offers is not None and (not isinstance(offers, int) or isinstance(offers, bool) or offers < 0):
+            errors.append(f"{who}: open_offers must be a whole number or null")
+        if offers is not None and "last_post_checked" not in page:
+            errors.append(f"{who}: open_offers needs last_post and last_post_checked")
+        if not DAY.fullmatch(str(c["last_update"])):
+            errors.append(f"{who}: last_update must be YYYY-MM-DD")
+        careers.append({"group": group, **c})
+
+career_codes = Counter(c["code"] for c in careers)
+errors += [f"careers: code {c} is used {n} times" for c, n in career_codes.items() if n > 1]
 
 if errors:
     print("\n".join(errors))
@@ -173,14 +221,69 @@ lines += [
 ]
 report = "\n".join(lines) + "\n"
 
+
+
+# ---------- Careers report: docs/careers.md ----------
+
+def careers_cell(page):
+    if "last_post" not in page:
+        return "not checked", "–"
+    offers = "?" if page.get("open_offers") is None else str(page["open_offers"])
+    return page["last_post"], offers
+
+
+group_names = list(cfg["groups"])
+careers.sort(key=lambda c: (group_names.index(c["group"]), c["name"].lower()))
+counts = Counter(c["group"] for c in careers)
+unverified = [c for c in careers if not c["careers"]["verified"]]
+clines = [
+    "# Careers pages",
+    "",
+    "Built by `python scripts/build.py` from `data/careers/`. Do not edit by hand.",
+    "",
+    f"Careers (recruitment) page of {len(careers)} institutions, with the latest job offer seen on the day "
+    "the page was checked. `undated` means the page lists offers without a publication date, and "
+    "`not checked` means the offers have not been looked at yet.",
+    "",
+    "| Group | Careers pages |",
+    "|---|---|",
+    *[f"| {g} | {counts[g]} |" for g in group_names],
+    "",
+    f"## Not verified ({len(unverified)})",
+    "",
+]
+if unverified:
+    clines += ["| Institution | Code | Group | Page | Note |", "|---|---|---|---|---|"]
+    clines += [f"| {cell(c['name'])} | `{c['code']}` | {c['group']} | [careers]({c['careers']['url']}) "
+               f"| {cell(c['note'] or '')} |" for c in unverified]
+else:
+    clines.append("None.")
+clines += [
+    "",
+    "## All careers pages",
+    "",
+    "| Institution | Code | Group | Careers page | Offers page | Latest offer | Open offers | Checked | Note |",
+    "|---|---|---|---|---|---|---|---|---|",
+]
+for c in careers:
+    page = c["careers"]
+    latest, offers = careers_cell(page)
+    offers_link = f"[offers]({page['offers_url']})" if page.get("offers_url") else "–"
+    mark = "" if page["verified"] else " (not verified)"
+    clines.append(f"| {cell(c['name'])} | `{c['code']}` | {c['group']} | [careers]({page['url']}){mark} "
+                  f"| {offers_link} | {latest} | {offers} | {page.get('last_post_checked', '–')} "
+                  f"| {cell(c['note'] or '')} |")
+careers_report = "\n".join(clines) + "\n"
+
 text = json.dumps(rows, ensure_ascii=False, indent=2) + "\n"
 target = DATA / "all.json"
+built = ((target, text), (REPORT, report), (CAREERS_REPORT, careers_report))
 if "--check" in sys.argv:
-    stale = [str(p.relative_to(ROOT)) for p, t in ((target, text), (REPORT, report))
-             if not p.exists() or p.read_text(encoding="utf-8") != t]
+    stale = [str(p.relative_to(ROOT)) for p, t in built if not p.exists() or p.read_text(encoding="utf-8") != t]
     if stale:
         sys.exit(f"{' and '.join(stale)} out of date: run python scripts/build.py")
 else:
-    target.write_text(text, encoding="utf-8", newline="\n")
-    REPORT.write_text(report, encoding="utf-8", newline="\n")
-print(f"OK: {len(rows)} institutions, {len(monitored)} in the social activity report")
+    for p, t in built:
+        p.write_text(t, encoding="utf-8", newline="\n")
+print(f"OK: {len(rows)} institutions, {len(monitored)} in the social activity report, "
+      f"{len(careers)} careers pages")

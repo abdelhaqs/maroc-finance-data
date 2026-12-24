@@ -34,6 +34,29 @@ LinkedIn can also have `other_pages` (extra pages of the same institution).
 
 `python scripts/build.py` also writes [docs/social-activity.md](social-activity.md): the latest post of every social page of the institutions whose `monitor` is not `off`. A page is *quiet* when its latest post is `social_quiet_months` (in `data/categories.json`, 6 by default) or more months older than `last_post_checked`, or when it has `no posts`.
 
+## Careers page
+
+`data/careers/<group>.json` holds the careers (recruitment) page of institutions, one file per group, with the same group names as `data/institutions/`. An institution goes in the file of its own group. A group with no careers page yet has `[]`.
+
+| Field | Meaning |
+|---|---|
+| `code` | Institution code, as in `data/institutions/` |
+| `name` | Same name as in `data/institutions/` |
+| `careers` | The careers page: `{url, verified}` plus the optional fields below |
+| `note` | Short remark, such as where the offers really are, or `null` |
+| `last_update` | Last change, `YYYY-MM-DD` |
+
+`careers` can also have:
+
+| Field | Meaning |
+|---|---|
+| `offers_url` | Page that lists the offers, when `url` only links to it |
+| `last_post` | Publication date of the latest job offer: `YYYY-MM-DD`, `YYYY-MM`, `no posts` (no offer listed) or `undated` (offers listed without a date) |
+| `last_post_checked` | Day the offers were last looked at, `YYYY-MM-DD` |
+| `open_offers` | Number of offers listed that day, or `null` |
+
+`last_post` and `last_post_checked` go together, as on social pages. A page with neither shows as *not checked* in [careers.md](careers.md), which `python scripts/build.py` also writes.
+
 ## Post
 
 Every skill writes a JSON list to `posts/YYYY-MM/<source>.json`, where the month is that of the post and the source is `website`, `linkedin`, `facebook`, `instagram` or `x`.
