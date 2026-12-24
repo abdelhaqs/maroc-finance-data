@@ -1,5 +1,16 @@
 [
   {
+    "code": "AKHDAR",
+    "name": "Al Akhdar Bank",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/al-akhdar-bank/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
     "code": "ABB",
     "name": "Al Barid Bank",
     "careers": {
@@ -8,6 +19,54 @@
       "last_post": "no posts",
       "last_post_checked": "2026-12-24",
       "open_offers": 0
+    },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/al-barid-bank/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AWB",
+    "name": "Attijariwafa bank",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/attijariwafa-bank/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ATTBAN",
+    "name": "Attijariwafa bank CIB",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/attijari-cib/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "BTI",
+    "name": "Bank Al Karam (ex BTI Bank)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/bankalkaram/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "YOUSR",
+    "name": "Bank Al Yousr",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/bank-al-yousr-recrutement/jobs/",
+      "verified": false
     },
     "note": null,
     "last_update": "2026-12-24"
@@ -23,6 +82,21 @@
       "last_post_checked": "2026-12-24",
       "open_offers": 0
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/bank-assafa/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "BOA",
+    "name": "Bank of Africa (ex BMCE Bank)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/bank-of-africa-bmce-group/jobs/",
+      "verified": true
+    },
     "note": null,
     "last_update": "2026-12-24"
   },
@@ -33,7 +107,33 @@
       "url": "https://www.groupebcp.com/fr/carri%C3%A8res",
       "verified": false
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/bcp-bank/jobs/",
+      "verified": true
+    },
     "note": "Page held behind a security check, not read on 2026-12-24",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "BANPOP",
+    "name": "Banque Populaire du Maroc (Groupe)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/banque-populaire-maroc/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "BCPSS",
+    "name": "BCP Securities Services (ex Mediafinance)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/mediafinance/jobs/",
+      "verified": false
+    },
+    "note": null,
     "last_update": "2026-12-24"
   },
   {
@@ -42,6 +142,10 @@
     "careers": {
       "url": "https://www.bmcecapital.com/carrieres/espace-candidat-et-stagiaire",
       "verified": true
+    },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/bmce-capital/jobs/",
+      "verified": false
     },
     "note": "Candidate and intern page, no list of offers",
     "last_update": "2026-12-24"
@@ -57,7 +161,22 @@
       "last_post_checked": "2026-12-24",
       "open_offers": 0
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/bmciofficiel/jobs/",
+      "verified": false
+    },
     "note": "Offers are on carriere.bmci.ma",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CDGK",
+    "name": "CDG Capital",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cdg-capital/jobs/",
+      "verified": true
+    },
+    "note": null,
     "last_update": "2026-12-24"
   },
   {
@@ -71,7 +190,33 @@
       "last_post_checked": "2026-12-24",
       "open_offers": 17
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cfg-bank/jobs/",
+      "verified": true
+    },
     "note": "Offers show no publication date",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CIBO",
+    "name": "Chaabi International Bank Offshore",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/chaabi-international-bank-offshore/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CIH",
+    "name": "CIH Bank",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cihbank/jobs/",
+      "verified": true
+    },
+    "note": null,
     "last_update": "2026-12-24"
   },
   {
@@ -85,6 +230,10 @@
       "last_post_checked": "2026-12-24",
       "open_offers": 9
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/credit-agricole-du-maroc/jobs/",
+      "verified": true
+    },
     "note": "HR section; offers are on the offres-emploi page",
     "last_update": "2026-12-24"
   },
@@ -95,7 +244,22 @@
       "url": "https://www.creditdumaroc.ma/institutionnel/pourquoi-nous-rejoindre",
       "verified": true
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/credit-du-maroc/jobs/",
+      "verified": true
+    },
     "note": "Offers are on the group's MyTalent platform, not on this page",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "DAMANE",
+    "name": "Dar Al Amane",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/dar-al-amane/jobs/",
+      "verified": false
+    },
+    "note": null,
     "last_update": "2026-12-24"
   },
   {
@@ -105,7 +269,33 @@
       "url": "https://www.sahambank.com/nous-connaitre/nous-rejoindre/",
       "verified": true
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/saham-bank-officiel/jobs/",
+      "verified": true
+    },
     "note": "HR page with an application form, no list of offers",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "UMNIA",
+    "name": "Umnia Bank",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/umniabank/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "UMB",
+    "name": "Union Marocaine de Banques",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/union-marocaine-de-banques-s-a-/jobs/",
+      "verified": false
+    },
+    "note": null,
     "last_update": "2026-12-24"
   }
 ]

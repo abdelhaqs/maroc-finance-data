@@ -1,1 +1,123 @@
-[]
+[
+  {
+    "code": "CASBOU",
+    "name": "Casablanca Bourse",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/casablancabourse/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CMI",
+    "name": "Centre Monétique Interbancaire",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cmimaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CHKINF",
+    "name": "Check Info (SCCI, Creditinfo Checks)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/checkinfo/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CRDINF",
+    "name": "Creditinfo Maroc (ex Experian Services)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/creditinfomaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "HPS",
+    "name": "HPS",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/hps/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MMGRP",
+    "name": "M2M Group",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/m2mgroup/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MARCLR",
+    "name": "Maroclear",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/maroclear/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "QNTIK",
+    "name": "Quantik (D&B)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/quantik-dbcb/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "S2M",
+    "name": "S2M",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/s2m/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SWAM",
+    "name": "Switch Al Maghrib",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/switch-al-maghrib/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "VALEND",
+    "name": "Valendir",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/valendirofficial/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  }
+]

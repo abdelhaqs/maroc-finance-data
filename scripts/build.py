@@ -19,7 +19,7 @@ REQUIRED = {"code", "name", "category", "parent", "status", "activity", "monitor
 NETWORKS = {"linkedin", "x", "facebook", "instagram"}
 LAST_POST = re.compile(r"\d{4}-\d{2}(-\d{2})?|no posts")
 CAREERS_LAST_POST = re.compile(r"\d{4}-\d{2}(-\d{2})?|no posts|undated")
-CAREERS_REQUIRED = {"code", "name", "careers", "note", "last_update"}
+CAREERS_REQUIRED = {"code", "name", "careers", "linkedin_jobs", "note", "last_update"}
 DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
 errors, rows = [], []
 
@@ -112,20 +112,32 @@ for group in cfg["groups"]:
             errors.append(f"{who}: institution is in {inst['group']}.json, so its careers page goes in careers/{inst['group']}.json")
         if c["name"] != inst["name"]:
             errors.append(f"{who}: name must be '{inst['name']}', as in data/institutions/")
-        page = c["careers"]
-        if not isinstance(page, dict) or not re.match(r"https?://\S+$", page.get("url", "")):
-            errors.append(f"{who}: careers needs a url")
-            continue
-        if not isinstance(page.get("verified"), bool):
-            errors.append(f"{who}: careers verified must be true or false")
-        if page.get("offers_url") and not re.match(r"https?://\S+$", page["offers_url"]):
-            errors.append(f"{who}: bad offers_url {page['offers_url']}")
-        check_activity(who, "careers", page, CAREERS_LAST_POST, "YYYY-MM-DD, YYYY-MM, 'no posts' or 'undated'")
-        offers = page.get("open_offers")
-        if offers is not None and (not isinstance(offers, int) or isinstance(offers, bool) or offers < 0):
-            errors.append(f"{who}: open_offers must be a whole number or null")
-        if offers is not None and "last_post_checked" not in page:
-            errors.append(f"{who}: open_offers needs last_post and last_post_checked")
+        if c["careers"] is None and c["linkedin_jobs"] is None:
+            errors.append(f"{who}: needs careers, linkedin_jobs or both")
+        li = inst["socials"].get("linkedin")
+        if c["linkedin_jobs"] is not None and not li:
+            errors.append(f"{who}: linkedin_jobs needs a LinkedIn page in data/institutions/")
+        elif c["linkedin_jobs"] is not None and c["linkedin_jobs"].get("url") != li["url"].rstrip("/") + "/jobs/":
+            errors.append(f"{who}: linkedin_jobs url must be {li['url'].rstrip('/')}/jobs/, the LinkedIn page plus /jobs/")
+        elif c["linkedin_jobs"] is not None and c["linkedin_jobs"].get("verified") != li["verified"]:
+            errors.append(f"{who}: linkedin_jobs verified must be {str(li['verified']).lower()}, as on the LinkedIn page")
+        for source in ("careers", "linkedin_jobs"):
+            page = c[source]
+            if page is None:
+                continue
+            if not isinstance(page, dict) or not re.match(r"https?://\S+$", page.get("url", "")):
+                errors.append(f"{who}: {source} needs a url")
+                continue
+            if not isinstance(page.get("verified"), bool):
+                errors.append(f"{who}: {source} verified must be true or false")
+            if page.get("offers_url") and not re.match(r"https?://\S+$", page["offers_url"]):
+                errors.append(f"{who}: bad offers_url {page['offers_url']}")
+            check_activity(who, source, page, CAREERS_LAST_POST, "YYYY-MM-DD, YYYY-MM, 'no posts' or 'undated'")
+            offers = page.get("open_offers")
+            if offers is not None and (not isinstance(offers, int) or isinstance(offers, bool) or offers < 0):
+                errors.append(f"{who}: {source} open_offers must be a whole number or null")
+            if offers is not None and "last_post_checked" not in page:
+                errors.append(f"{who}: {source} open_offers needs last_post and last_post_checked")
         if not DAY.fullmatch(str(c["last_update"])):
             errors.append(f"{who}: last_update must be YYYY-MM-DD")
         careers.append({"group": group, **c})
@@ -226,6 +238,8 @@ report = "\n".join(lines) + "\n"
 # ---------- Careers report: docs/careers.md ----------
 
 def careers_cell(page):
+    if not page:
+        return "–", "–"
     if "last_post" not in page:
         return "not checked", "–"
     offers = "?" if page.get("open_offers") is None else str(page["open_offers"])
@@ -234,22 +248,25 @@ def careers_cell(page):
 
 group_names = list(cfg["groups"])
 careers.sort(key=lambda c: (group_names.index(c["group"]), c["name"].lower()))
-counts = Counter(c["group"] for c in careers)
-unverified = [c for c in careers if not c["careers"]["verified"]]
+counts = Counter(c["group"] for c in careers if c["careers"])
+li_counts = Counter(c["group"] for c in careers if c["linkedin_jobs"])
+unverified = [c for c in careers if c["careers"] and not c["careers"]["verified"]]
 clines = [
     "# Careers pages",
     "",
     "Built by `python scripts/build.py` from `data/careers/`. Do not edit by hand.",
     "",
-    f"Careers (recruitment) page of {len(careers)} institutions, with the latest job offer seen on the day "
-    "the page was checked. `undated` means the page lists offers without a publication date, and "
+    f"Job sources of {len(careers)} institutions: the careers (recruitment) page on their own site, and "
+    "the Jobs tab of their LinkedIn page (the LinkedIn page plus `/jobs/`). Each shows the latest job offer "
+    "seen on the day it was checked. `undated` means offers are listed without a publication date, and "
     "`not checked` means the offers have not been looked at yet.",
     "",
-    "| Group | Careers pages |",
-    "|---|---|",
-    *[f"| {g} | {counts[g]} |" for g in group_names],
+    "| Group | Careers pages | LinkedIn jobs |",
+    "|---|---|---|",
+    *[f"| {g} | {counts[g]} | {li_counts[g]} |" for g in group_names],
+    f"| **Total** | {sum(counts.values())} | {sum(li_counts.values())} |",
     "",
-    f"## Not verified ({len(unverified)})",
+    f"## Careers pages not verified ({len(unverified)})",
     "",
 ]
 if unverified:
@@ -260,18 +277,30 @@ else:
     clines.append("None.")
 clines += [
     "",
-    "## All careers pages",
+    "## All job sources",
     "",
-    "| Institution | Code | Group | Careers page | Offers page | Latest offer | Open offers | Checked | Note |",
-    "|---|---|---|---|---|---|---|---|---|",
+    "A LinkedIn jobs link marked *not verified* comes from a LinkedIn page that is not verified yet.",
+    "",
+    "| Institution | Code | Group | Careers page | Offers page | Latest offer | Open offers | Checked "
+    "| LinkedIn jobs | LinkedIn latest | Note |",
+    "|---|---|---|---|---|---|---|---|---|---|---|",
 ]
+
+
+def link(page, label):
+    if not page:
+        return "–"
+    return f"[{label}]({page['url']})" + ("" if page["verified"] else " (not verified)")
+
+
 for c in careers:
-    page = c["careers"]
+    page, lj = c["careers"], c["linkedin_jobs"]
     latest, offers = careers_cell(page)
-    offers_link = f"[offers]({page['offers_url']})" if page.get("offers_url") else "–"
-    mark = "" if page["verified"] else " (not verified)"
-    clines.append(f"| {cell(c['name'])} | `{c['code']}` | {c['group']} | [careers]({page['url']}){mark} "
-                  f"| {offers_link} | {latest} | {offers} | {page.get('last_post_checked', '–')} "
+    li_latest, _ = careers_cell(lj)
+    offers_link = f"[offers]({page['offers_url']})" if page and page.get("offers_url") else "–"
+    checked = page.get("last_post_checked", "–") if page else "–"
+    clines.append(f"| {cell(c['name'])} | `{c['code']}` | {c['group']} | {link(page, 'careers')} "
+                  f"| {offers_link} | {latest} | {offers} | {checked} | {link(lj, 'jobs')} | {li_latest} "
                   f"| {cell(c['note'] or '')} |")
 careers_report = "\n".join(clines) + "\n"
 
@@ -286,4 +315,4 @@ else:
     for p, t in built:
         p.write_text(t, encoding="utf-8", newline="\n")
 print(f"OK: {len(rows)} institutions, {len(monitored)} in the social activity report, "
-      f"{len(careers)} careers pages")
+      f"{sum(counts.values())} careers pages, {sum(li_counts.values())} LinkedIn jobs pages")

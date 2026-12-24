@@ -1,12 +1,1193 @@
 [
   {
+    "code": "ACAPS",
+    "name": "ACAPS (Autorité de Contrôle des Assurances et de la Prévoyance Sociale)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/acaps-officiel/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ADD",
+    "name": "Agence de Développement du Digital",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-de-developpement-du-digital/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGEPRO",
+    "name": "Agence de Développement du Nord",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-pour-la-promotion-et-le-d%C3%A9veloppement-du-nord-du-royaume-du-maroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGEDEV",
+    "name": "Agence de Développement Social",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-de-d%C3%A9veloppement-social/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGEBAS",
+    "name": "Agence du Bassin Hydraulique du Loukkos",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/abhloukkos/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGEPAR",
+    "name": "Agence du Partenariat pour le Progrès",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-du-partenariat-pour-le-progres/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGENMA",
+    "name": "Agence Marocaine Antidopage",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-marocaine-antidopage/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGENMC",
+    "name": "Agence Marocaine de Coopération Internationale",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-marocaine-de-coop%C3%A9ration-internationale/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AMMPS",
+    "name": "Agence Marocaine du Médicament",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-marocaine-du-m%C3%A9dicaments-et-des-produits-de-sant%C3%A9-ammps/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGEMAR",
+    "name": "Agence Marocaine du Sang",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/amsd-gov-ma/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AMEE",
+    "name": "Agence Marocaine pour l’Efficacité Énergétique",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ameeofficiel/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ANLCA",
+    "name": "Agence Nationale de Lutte contre l'Analphabétisme",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-nationale-de-lutte-contre-l-analphab%C3%A9tisme/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGENNE",
+    "name": "Agence Nationale des Eaux et Forêts",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/anef-maroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGENNP",
+    "name": "Agence Nationale des Ports",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-nationale-des-ports-maroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGENNS",
+    "name": "Agence Nationale du Soutien Social",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/anssmaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGENAT",
+    "name": "Agence pour le Développement de l'Aquaculture",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/andamaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGEURB",
+    "name": "Agence Urbaine d'Essaouira",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-urbaine-d%27essaouira/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGUTET",
+    "name": "Agence Urbaine de Tétouan",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-urbaine-de-t%C3%A9touan-aut/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AMDIE",
+    "name": "AMDIE",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/amdie-agency/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AMSSNU",
+    "name": "AMSSNuR - Sûreté nucléaire",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/amssnur/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ANRE",
+    "name": "ANRE - Régulation de l'électricité",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/anre-maroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AGENNR",
+    "name": "ANRUR - Rénovation urbaine",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/anrur/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ARETTA",
+    "name": "AREP Tanger-Tétouan-Al Hoceima",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/agence-r%C3%A9gionale-d-ex%C3%A9cution-des-projets/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "AMMC",
+    "name": "Autorité Marocaine du Marché des Capitaux",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ammc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "BAM",
+    "name": "Bank Al-Maghrib",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/bank-al-maghrib/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "POSTE",
+    "name": "Barid Al-Maghrib (Poste Maroc)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/groupe-poste-maroc/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CMR",
+    "name": "Caisse Marocaine des Retraites",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cmrmaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CAISNS",
+    "name": "Caisse Nationale de Sécurité Sociale",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cnssmaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CASBAI",
+    "name": "Casablanca Baia",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/casabaiasdl/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CASISK",
+    "name": "Casablanca Iskane et Equipements",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/casablanca-iskane-et-equipements/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CENANT",
+    "name": "Centre Antipoison et de Pharmacovigilance",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/centre-antipoison-et-de-pharmacovigilance-du-maroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CENCIN",
+    "name": "Centre Cinématographique Marocain",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/centrecinematographiquemarocain/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "REGINV",
+    "name": "Centre Régional d'Investissement Rabat-Salé-Kénitra",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/crirsk/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CHAAGR",
+    "name": "Chambre d'Agriculture Tanger-Tétouan-Al Hoceima",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cartth/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CCISCS",
+    "name": "Chambre de Commerce Casablanca-Settat",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cciscs/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CCISRS",
+    "name": "Chambre de Commerce Rabat-Salé-Kénitra",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ccis-rsk/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CCISTT",
+    "name": "Chambre de Commerce Tanger-Tétouan-Al Hoceima",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ccis-tta/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CHUMOH",
+    "name": "CHU Mohammed VI Marrakech",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/chumohammedvi/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CNDP",
+    "name": "CNDP - Protection des données",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cndp/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CAINAT",
+    "name": "CNOPS",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cnops/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "RCAR",
+    "name": "CNRA - RCAR",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cnra-rcar/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CNRST",
+    "name": "CNRST",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cnrst/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "COLTER",
+    "name": "Collectivités Territoriales",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/collectivites-territoriales/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CNEA",
+    "name": "Comité national de l'environnement des affaires",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cnea1/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CSMD",
+    "name": "Commission Spéciale sur le Modèle de Développement",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/csmd-maroc/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "COMFES",
+    "name": "Commune de Fès",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/si%C3%A8ge-de-la-commune-de-f%C3%A8s/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CCME",
+    "name": "Conseil de la communauté marocaine à l'étranger",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/conseil-de-la-communaut%C3%A9-marocaine-%C3%A0-l-%C3%A9tranger/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CONSRT",
+    "name": "Conseil de la Région Tanger-Tétouan-Al Hoceima",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/conseil-r%C3%A9gional-tanger-t%C3%A9touan-al-hoceima/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ECOSOC",
+    "name": "Conseil Economique, Social et Environnemental",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cesemaroc/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CONREG",
+    "name": "Conseil régional de Rabat-Salé-Kénitra",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/regionrsk/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CONSUP",
+    "name": "Conseil Supérieur de l'Education",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/csefrs/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "COUCON",
+    "name": "Cour Constitutionnelle",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cour-constitutionnelle/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CRICAS",
+    "name": "CRI Casablanca-Settat",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/centre-r-gional-d%27investissement-du-grand-casablanca-cri-/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CRIFES",
+    "name": "CRI Fès-Meknès",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/centre-r%C3%A9gional-d-investissement-f%C3%A8s-mekn%C3%A8s/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CRIMAR",
+    "name": "CRI Marrakech-Safi",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/crimarrakechsafi/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CRITTA",
+    "name": "CRI Tanger-Tétouan-Al Hoceima",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/critta/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ENA",
+    "name": "Ecole Nationale de l'Administration",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/craapena/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SOLFUN",
+    "name": "Fonds de Solidarité contre les Evénements Catastrophiques",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/fonds-de-solidarit%C3%A9-contre-les-ev%C3%A9nements-catastrophiques/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "FEDCHA",
+    "name": "Fédération des Chambres de Commerce",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/fcmcis/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "GROAL",
+    "name": "Groupe Al Omrane",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/groupe-al-omrane/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "HAUTCP",
+    "name": "Haut Commissariat au Plan",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/hcp-maroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "INSTNH",
+    "name": "Institut National d'Hygiène",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/institut-national-d-hygi%C3%A8ne/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "INSNAT",
+    "name": "Institut National des Conditions de Vie au Travail",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/institut-national-des-conditions-de-vie-au-travail/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "INSPAS",
+    "name": "Institut Pasteur du Maroc",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/institut-pasteur-du-maroc-ipm/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "INSMED",
+    "name": "Institution du Médiateur du Royaume",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/imediateurmaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "IRCMAR",
+    "name": "IRCAM",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ircammaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MAIART",
+    "name": "Maison de l'Artisan",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/maison-de-l-artisan-maroc/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MARPME",
+    "name": "Maroc PME",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/maroc-pme/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MARPRO",
+    "name": "MarocPME Pro",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/marocpmepro/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MILCHA",
+    "name": "Millennium Challenge Account-Morocco",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/mca-morocco/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MICEPP",
+    "name": "Ministry of Investment, Convergence and Evaluation of Public Policies",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/micepp/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MENPFP",
+    "name": "Ministère de l'Education nationale",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/menpfpqgov/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINEQU",
+    "name": "Ministère de l'Equipement, de l'Eau et des Forêts",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ministere-equipement-eau/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINII",
+    "name": "Ministère de l'Intérieur",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/minist%C3%A8re-de-lint%C3%A9rieur/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
     "code": "MEF",
     "name": "Ministère de l'Économie et des Finances (DTFE)",
     "careers": {
       "url": "https://e-recrutement.finances.gov.ma/",
       "verified": true
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/financesmaroc/jobs/",
+      "verified": true
+    },
     "note": "Portal for the ministry's recruitment competitions; offers not counted",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINJUS",
+    "name": "Ministère de la Justice",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/justice.gov.ma/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINSAN",
+    "name": "Ministère de la Santé et de la Protection Sociale",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/msps_gov_ma/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MTNRA",
+    "name": "Ministère de la Transition Numérique et de la Réforme de l'Administration",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/reformeadministration/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINIET",
+    "name": "Ministère de la Transition énergétique et du Développement durable",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/mtedd/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINLEM",
+    "name": "Ministère de l’Emploi",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/miepeec/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINLIN",
+    "name": "Ministère de l’Industrie et du Commerce",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/miicen/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINHAB",
+    "name": "Ministère des Habous et des Affaires Islamiques",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/minist%C3%A8re-des-habous-et-des-affaires-islamiques-royaume-du-maroc/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINTOU",
+    "name": "Ministère du Tourisme, de l'Artisanat et de l'ESS",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ministere-tourisme-artisanat-ess/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MINTRA",
+    "name": "Ministère du Transport et de la Logistique",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/minist%C3%A8re-du-transport-et-de-la-logistique/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MORNOW",
+    "name": "Morocco Now",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/morocconow/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "NARSA",
+    "name": "NARSA - Sécurité routière",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/narsa-maroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "OBSNAT",
+    "name": "Observatoire National du Développement Humain",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ondh/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ORVSIT",
+    "name": "Observatoire Régional de Veille (ORVSIT-TTA)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/orvsit-tta/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "OFFDEV",
+    "name": "Office du Développement de la Coopération",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/odco-officiel/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "OFFNAT",
+    "name": "Office National du Conseil Agricole",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/onca2024/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "OFPPT",
+    "name": "OFPPT",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ofpptpageofficielle/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "OFPTET",
+    "name": "OFPPT Tétouan",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ofppttetoaun/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "OMPIC",
+    "name": "OMPIC",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/ompic/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ONEBRA",
+    "name": "ONEE - Branche Eau",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/office-national-de-l%E2%80%99%C3%A9lectricit%C3%A9-et-de-l%E2%80%99eau-potable-onee/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ONEE",
+    "name": "ONEE - Programme National d'Assainissement Liquide",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/onee-pna/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ONSSA",
+    "name": "ONSSA",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/onssamaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "PARCHA",
+    "name": "Parlement - Chambre des Représentants",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/parlement-chambre-des-repr%C3%A9sentants-maroc/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "PORTAN",
+    "name": "Port de Tanger Ville",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/tangier-city-port-management-company/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SECETA",
+    "name": "Pêche maritime (ministère délégué)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/secr%C3%A9tariat-d-etat-charg%C3%A9-de-la-p%C3%AAche-maritime-mpm/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "RABPAR",
+    "name": "Rabat Parking SA",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/rabat-parking-sa/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "RABREG",
+    "name": "Rabat Région Aménagements",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/rabat-region-amenagements/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "RADEEM",
+    "name": "RADEEMA",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/la-radeema/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SETTAT",
+    "name": "Région Casablanca-Settat",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/r%C3%A9gion-casablanca-settat/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "REGRAB",
+    "name": "Région Rabat-Salé-Kénitra",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/r%C3%A9gion-rabat-sal%C3%A9-kenitra-%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%B3%D9%84%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SONARG",
+    "name": "SONARGES",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/sonarges/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SRMMAR",
+    "name": "SRM Marrakech-Safi",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/srmmarrakech-safi/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "TMSA",
+    "name": "TMSA - Tanger Med",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/tmsa/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "TGR",
+    "name": "Trésorerie Générale du Royaume",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/tgrmaroc/jobs/",
+      "verified": true
+    },
+    "note": null,
     "last_update": "2026-12-24"
   }
 ]

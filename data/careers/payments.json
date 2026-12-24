@@ -1,9 +1,24 @@
 [
   {
+    "code": "ATTPAY",
+    "name": "Attijari Payment",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/attijaripayment/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
     "code": "BARCSH",
     "name": "Barid Cash",
     "careers": {
       "url": "https://www.baridcash.ma/nous-rejoindre/",
+      "verified": true
+    },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/baridcashofficiel/jobs/",
       "verified": true
     },
     "note": "Application form, no list of offers",
@@ -19,7 +34,165 @@
       "last_post_checked": "2026-12-24",
       "open_offers": 5
     },
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/cash-plus/jobs/",
+      "verified": false
+    },
     "note": "Offers show no publication date",
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CHBCSH",
+    "name": "Chaabi Cash",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/chaabi-cash/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CHBPAY",
+    "name": "Chaabi Payment",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/chaabi-payment/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "CHARIM",
+    "name": "Chari Money",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/chari-pay/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "DMNCSH",
+    "name": "Damane Cash",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/damane-cash/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "ESPCAS",
+    "name": "Espace Cash",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/espace-cash/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "LANAC",
+    "name": "Lana Cash",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/lana-cash/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MTT",
+    "name": "M2T (Maroc Traitement de Transactions)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/maroc-traitement-de-transactions/jobs/",
+      "verified": true
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MAYMNA",
+    "name": "Maymouna Services Financiers",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/maymouna-services-financiers/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "MTCSH",
+    "name": "MT Cash",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/mtcash-morocco/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "NAPS",
+    "name": "NAPS",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/naps-maroc-officiel/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "PAYTEN",
+    "name": "Pay10",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/pay10-maroc/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "SAHAMP",
+    "name": "Saham Paiements",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/saham-paiements/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "VPS",
+    "name": "Vantage Payment Systems (Payzone)",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/vantage-payment-systems/jobs/",
+      "verified": false
+    },
+    "note": null,
+    "last_update": "2026-12-24"
+  },
+  {
+    "code": "WAFCSH",
+    "name": "Wafacash",
+    "careers": null,
+    "linkedin_jobs": {
+      "url": "https://www.linkedin.com/company/wafacash/jobs/",
+      "verified": false
+    },
+    "note": null,
     "last_update": "2026-12-24"
   }
 ]
